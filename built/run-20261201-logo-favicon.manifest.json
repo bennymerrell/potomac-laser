@@ -35,7 +35,7 @@
   "verified": {
     "curl (logged out)": "/, /project-quote/, /blog/laser-micromachining-prototype-iteration/, /services/: 200, 0 refs to old logo/icon, new logo present",
     "chrome (logged in, 1792 wide)": "header logo 291x75, undistorted; footer logo 213x75 on blue, transparent padding; icon links 32/192/180 point at gf-microfabrication-site-icon-*; admin bar shows new G",
-    "not checked": "mobile width"
+    "mobile (375px, same-origin iframe; Chrome window minimum is 606px)": "header logo 291x75 undistorted, clear of the menu button, no horizontal overflow; footer logo 280x75 undistorted. Also fine at 606px."
   },
   "rollback": "set_theme_mod('custom_logo', 11930); update_option('site_icon', 11028); rocket_clean_domain(). Old attachments were left untouched."
 }
