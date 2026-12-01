@@ -1,0 +1,73 @@
+{
+  "run": "20261201-blog-prototype-iteration",
+  "purpose": "New blog post 'How Laser Micromachining Speeds Up Prototype Iteration' from the Design canvas, in the site's existing blog look (theme Single template + core blocks)",
+  "source": {
+    "artifact": "https://claude.ai/artifact/T26Ha5qCSmU6Pita9UE194",
+    "file": "project/Main.dc.html",
+    "version": "1796110071-87c1"
+  },
+  "authorized_by": "user, in session 2026-12-01",
+  "backup": {
+    "timestamp": 1796110339,
+    "when": "2026-12-01 02:32 UTC",
+    "nonce": "a65cccceade4",
+    "file": "backup_2026-12-01-0232_Potomac_Laser_a65cccceade4-db.gz.crypt",
+    "service": "dropbox"
+  },
+  "created": [
+    {
+      "file": "wp-content/uploads/novamira-drafts/blog-20261201/bundle.json",
+      "md5": "6fcbec6d7b4c7b6dd6c9ecc7e561f5f9"
+    },
+    {
+      "attachment_id": 12538,
+      "file": "pl-auto-laser-micromachining-workstation.jpg",
+      "role": "featured image (the blog layout shows it above the body; not repeated in the body)"
+    },
+    {
+      "attachment_id": 12539,
+      "file": "pl-auto-laser-vs-photolithography-revision-diagram.png",
+      "role": "body diagram"
+    },
+    {
+      "post_id": 12540,
+      "post_type": "blog",
+      "status": "publish",
+      "slug": "laser-micromachining-prototype-iteration",
+      "author": "Elizabeth Chopak (174)",
+      "post_date": "2026-12-01 02:44:03",
+      "blog_category": [
+        "Articles"
+      ],
+      "blog_tag": [
+        "Laser Micromachining"
+      ],
+      "aioseo": "title + description from canvas notes",
+      "url": "https://www.potomac-laser.com/blog/laser-micromachining-prototype-iteration/",
+      "post_excerpt": "canvas standfirst (the blog layout prints it under the title)"
+    },
+    {
+      "file": "wp-content/uploads/novamira-drafts/blog-20261201/post_content-v2.html"
+    },
+    {
+      "file": "wp-content/uploads/novamira-drafts/blog-20261201/post_content-v3.html",
+      "md5": "92eea8c088d2dfe0798b6361eb6016c0",
+      "note": "live content"
+    }
+  ],
+  "modified": [
+    {
+      "what": "WP Rocket per-URL cache cleaned: the post, /blog/, / (no global clear)"
+    }
+  ],
+  "rollback": "trash post 12540, delete attachments 12538 and 12539, remove novamira-drafts/blog-20261201/",
+  "notes": [
+    "Style-rule breaches in canvas copy, kept verbatim and reported: en dash in 'is why prototyping exists – what matters', and '24–48 hours' in the meta description/excerpt",
+    "The diagram PNG has its caption baked in; the canvas also shows it as a caption below - both kept as designed",
+    "Only one keyword tag exists on the site (Laser Micromachining); no new tags were created",
+    "User 2026-12-01: CTA uses /project-quote/#projectForm (not the canvas note's /en-uk/), and the post is dated the publish day (canvas said Nov 27)",
+    "Blog layout (pl-art__) prints excerpt + featured image + author/date/read time above the body, so the body drops the canvas's standfirst and hero image to avoid repeats",
+    "Comparison cards: padded geyser columns with bold paragraph titles (theme styles h4 as light uppercase); CTA button forced white, no underline (article link styles otherwise override it)",
+    "Not verified at phone width: the Chrome window would not resize; core columns stack below 782px"
+  ]
+}

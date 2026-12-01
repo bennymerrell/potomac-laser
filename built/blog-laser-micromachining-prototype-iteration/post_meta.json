@@ -1,0 +1,25 @@
+{
+  "post_type": "blog",
+  "post_title": "How Laser Micromachining Speeds Up Prototype Iteration",
+  "post_name": "laser-micromachining-prototype-iteration",
+  "post_excerpt": "A lot of the time between prototype iterations is spent waiting, not making. Here's where that time goes, and how laser micromachining can help you get it back.",
+  "author_login": "elizabeth.chopak@goodfellow.com",
+  "post_date": null,
+  "blog_category": [
+    "Articles"
+  ],
+  "blog_tag_candidates": [
+    "Laser Micromachining",
+    "Prototyping",
+    "Rapid Prototyping",
+    "Microfabrication",
+    "Microfluidics",
+    "Photolithography",
+    "Prototype Iteration"
+  ],
+  "aioseo_title": "How Laser Micromachining Speeds Up Prototype Iteration | Goodfellow Microfabrication",
+  "aioseo_description": "Laser micromachining needs no masks or molds, so prototype revisions turn around in 24–48 hours and several design variants can be tested in one run.",
+  "aioseo_keyphrase": "laser micromachining prototyping",
+  "hero_alt": "Laser micromachining workstation: a microscope objective focuses the beam onto a metal plate clamped on a precision stage, drilling rows of fine holes.",
+  "diag_alt": "Flow diagram comparing one design revision. Photolithography or molding: edit CAD file, new mask, master or mold, make and inspect parts, test option A; the next revision repeats all four steps to test B. Laser micromachining: edit CAD file, no tooling step, make and inspect parts, test options A, B and C together; the next revision is three steps."
+}
