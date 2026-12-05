@@ -1,0 +1,73 @@
+{
+  "run": "20261201-gallery-images",
+  "request": "Replace images per 'v1 Potomac_Gallery_Images_updated images_ MAG 1-12-26 - Copy (1).xlsx' (Services page gallery review)",
+  "source_sheet": {
+    "columns": "D = current image (thumbnail), F = current file URL, H = updated image (embedded, full size), I/J = status/comment",
+    "replaced": "rows with status Done: #1 #3 #4 #5 #6 #7 #8 #10 #11 #12 #14 #15 #16",
+    "held": {
+      "#2 Rapid Prototyping Services": "In progress; comment says no stent work, and the new image is a stent",
+      "#9 Laser Micro Welding Services": "In progress; welding is polymer-only, and the new image shows metal welding",
+      "#13 Glass 'Machining an amorphous solid'": "In progress; comment wants a leak-testing/CCIT image"
+    },
+    "processing": "embedded PNGs (1536x1024; #16 1254x1254) -> sips JPEG q82; zip md5 2ba0c5f8fd570cfdf04a29fd04dd62ec"
+  },
+  "backup": {
+    "when": "2026-12-01 10:00 UTC",
+    "nonce": "568822592605",
+    "file": "backup_2026-12-01-1000_Potomac_Laser_568822592605-db.gz.crypt",
+    "service": "dropbox"
+  },
+  "created_attachments": {
+    "12550": "pl-svc-3d-printing-contract-services.jpg",
+    "12551": "pl-svc-micro-hole-drilling.jpg",
+    "12552": "pl-svc-laser-micromachining.jpg",
+    "12553": "pl-svc-cnc-micromachining.jpg",
+    "12554": "pl-svc-laser-cutting.jpg",
+    "12555": "pl-svc-bonding-assembly.jpg",
+    "12556": "pl-svc-laser-patterning.jpg",
+    "12557": "pl-svc-laser-marking.jpg",
+    "12558": "pl-svc-micro-3d-printing.jpg",
+    "12559": "pl-svc-card-bonding-assembly.jpg",
+    "12560": "pl-mat-glass-types.jpg",
+    "12561": "pl-mat-pressure-sensitive-adhesives.jpg",
+    "12562": "pl-app-small-hole-drilling.jpg",
+    "path": "wp-content/uploads/2026/12/, alt text set on each"
+  },
+  "changes": {
+    "featured_image (_thumbnail_id), drives /services/ cards and header mega-menu": {
+      "#1 12243 3d-printing-contract-services": "10823 -> 12550",
+      "#3 12241 micro-hole-drilling": "10894 -> 12551",
+      "#4 12240 laser-micromachining": "6270 -> 12552",
+      "#5 12239 cnc-micro-machining-services": "11906 -> 12553",
+      "#6 8003 laser-cutting": "8189 -> 12554",
+      "#7 8025 bonding-assembly": "8173 -> 12555",
+      "#8 8010 laser-patterning": "8791 -> 12556",
+      "#10 1705 laser-marking-applications": "5713 -> 12557",
+      "#11 4958 3d-printing": "8178 -> 12558"
+    },
+    "_elementor_data image widgets": {
+      "#12 Bonding & Assembly related-services card (image 12229 pl-auto-service-bonding-assembly.jpg -> 12559)": [12239, 12240, 12241, 12242, 12243],
+      "#14 12398 glass, widget ccabcd2": "12374 -> 12560",
+      "#15 12397 pressure-sensitive-adhesives, widget c20596a": "12304 -> 12561"
+    },
+    "post_content": {
+      "#16 1456 laser-hole-drilling, first wp:media-text": "mediaId 6364 MH_Lit2.webp -> 12562 (alt added; mediaLink left pointing at the old attachment page)"
+    }
+  },
+  "not_changed_on_purpose": [
+    "Old attachments: still used by historic blog/news/case-study posts, left as they were",
+    "/project-gallery/ (12357) also uses pl-auto-gal-02; not in the sheet",
+    "Small-Hole Drilling related 'Backlighting holes' case-study card still shows MH_Lit2 (its own featured image)",
+    "Bonding card image 12229 left in place on any page not listed above (none found)"
+  ],
+  "rollback": {
+    "server_copies": "wp-content/uploads/novamira-drafts/rollback-20261201-gallery/ (<id>._elementor_data.json for 12239-12243, 12397, 12398; 1456.post_content.html)",
+    "featured_images": "update_post_meta(pid, '_thumbnail_id', old) per the map above",
+    "then": "delete _elementor_element_cache/_elementor_css for those posts; rocket_clean_domain()"
+  },
+  "cache": "rocket_clean_domain() + clean_post_cache; no wp_cache_flush (it 500'd Redis in the logo run)",
+  "verified": {
+    "curl logged out (incl. /en-uk/ Weglot copies)": "every target page serves the new file, with no old reference in the replaced slot",
+    "chrome": "/services/ grid shows 9 new cards; Rapid Prototyping, Welding and Hot Embossing unchanged; laser-hole-drilling image 612x612 beside the text"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "run": "20261201-logo-favicon",
+  "request": "Replace the site logo and favicon with the two images downloaded 2026-12-01",
+  "sources": {
+    "logo": "~/Downloads/GF Linear logo_Micro_Fab (1).png (6929x1529, 'goodfellow MICROFABRICATION' lockup)",
+    "favicon": "~/Downloads/GF-SOLID-All-Colour-G.png (1701x1701, dotted G mark)"
+  },
+  "processing": {
+    "logo": "sips resample to 1200 wide (1200x265), then transparent pad to 1200x309 (3.88:1). The theme forces .wp-block-site-logo img to height 75-84px, width 100% (header box 291x75) with object-fit: fill, sized for the old 388x100 file; padding to the same ratio avoids horizontal squashing without a CSS change. md5 70aefa4710aa5d44c22cf73904b886fc",
+    "favicon": "sips -Z 512 (512x512). md5 3c4330d46b9dc5bc841f5f6b2f49b0c0"
+  },
+  "backup": {
+    "when": "2026-12-01 09:53 UTC",
+    "nonce": "f1dfd1d5eedb",
+    "file": "backup_2026-12-01-0953_Potomac_Laser_f1dfd1d5eedb-db.gz.crypt",
+    "service": "dropbox"
+  },
+  "created": {
+    "attachments": [
+      {"id": 12548, "file": "wp-content/uploads/2026/12/gf-microfabrication-logo.png", "alt": "Goodfellow Microfabrication"},
+      {"id": 12549, "file": "wp-content/uploads/2026/12/gf-microfabrication-site-icon.png", "context": "site-icon", "sizes": ["site_icon-32", "site_icon-64", "site_icon-180", "site_icon-192", "site_icon-270"]}
+    ],
+    "drafts": "wp-content/uploads/novamira-drafts/brand-20261201/ (upload staging copies)"
+  },
+  "changed": {
+    "theme_mod custom_logo (theme potomac2023)": {"from": 11930, "to": 12548},
+    "option site_icon": {"from": 11028, "to": 12549}
+  },
+  "consumers": [
+    "Header: wp_template_part 11276 'header', core/site-logo block (width 388)",
+    "Footer: inc/theme-menu.php dinkuminteractive_footer_nav() reads get_theme_mod('custom_logo')",
+    "Favicon / apple-touch-icon / admin bar: site_icon option"
+  ],
+  "cache": "rocket_clean_domain() + rocket_clean_minify() + wp_cache_flush(). The flush returned a Redis 'Error establishing a Redis connection' 500 on the MCP call and one public request 500'd; the next requests were 200 and redis_status() was true.",
+  "verified": {
+    "curl (logged out)": "/, /project-quote/, /blog/laser-micromachining-prototype-iteration/, /services/: 200, 0 refs to old logo/icon, new logo present",
+    "chrome (logged in, 1792 wide)": "header logo 291x75, undistorted; footer logo 213x75 on blue, transparent padding; icon links 32/192/180 point at gf-microfabrication-site-icon-*; admin bar shows new G",
+    "mobile (375px, same-origin iframe; Chrome window minimum is 606px)": "header logo 291x75 undistorted, clear of the menu button, no horizontal overflow; footer logo 280x75 undistorted. Also fine at 606px."
+  },
+  "rollback": "set_theme_mod('custom_logo', 11930); update_option('site_icon', 11028); rocket_clean_domain(). Old attachments were left untouched."
+}
