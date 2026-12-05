@@ -81,6 +81,26 @@ imports fail, breaking the whole compile.
 **Rollback:** disable the snippet and restore the old `siteurl` from the manifest; restore the entries from `rollback-windpress.json` with `Volume::save_entries`,
 clear the same caches, trash the probe page. The fonts can stay.
 
+## Rebuilding the WindPress cache
+
+WindPress runs in **`cached` mode** on staging (`windpress_options` → `performance.mode`):
+visitors get one prebuilt `uploads/windpress/cache/tailwind.css` in `<head>`, no in-browser
+compiler. (In the default hybrid mode, with no cache file, every visitor's browser compiled the
+CSS after first paint, so pages showed unstyled for a moment.) The Elementor editor still uses
+the live compiler. **Rebuild after any volume-entry change or any new Tailwind class in content:**
+
+1. Entries: `novamira --site <profile> --json run windpress/get-volume-entries > entries.json`.
+2. Content: with `novamira/execute-php`, write every published post's `post_content`, the
+   `_elementor_data` of published posts and the `_menu_item_classes` to a temporary file under
+   `uploads/gf2027/`, download it, then **delete it** (it is publicly readable while it exists).
+3. `python3 framework/gf2027/build_cache.py entries.json content.txt <out>`; deterministic, and
+   check that every class in `pages/` and `header-footer/` is present.
+4. Upload `<out>/tailwind.css` to `wp-content/uploads/windpress/cache/tailwind.css`
+   (create-upload-link, `overwrite: true`), compare bytes, then clear WP Rocket: it serves a
+   minified copy from `wp-content/cache/min/`.
+
+Rollback: delete the file and the `windpress_options` row (hybrid mode, in-browser compiler).
+
 ## Design vs design system
 
 `tokens.json` is the source of truth; where the canvas and the DS disagree the canvas

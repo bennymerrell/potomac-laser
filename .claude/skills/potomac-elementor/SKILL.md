@@ -68,6 +68,11 @@ framework (`framework/gf2027/README.md`) and nothing else:
   included — after the full entry set is saved to `built/run-<ts>.rollback-windpress.json`.
   `wizard.css` stays untouched.
 - **Uploads under `wp-content/uploads/gf2027/`** (framework fonts and assets).
+- **WindPress's compiled cache file** (`uploads/windpress/cache/tailwind.css`, built from the
+  volume entries plus every published post's content and Elementor data) and WindPress's own
+  `windpress_options` row (`performance.mode` = `cached`), so visitors get prebuilt CSS instead of
+  the in-browser compiler (which painted pages unstyled first). Rebuild the cache after any
+  entry or class change. (Approved by the user 2026-12-05.)
 - **Global cache clears:** WindPress's compiled cache,
   `\Elementor\Plugin::$instance->files_manager->clear_cache()`, `rocket_clean_domain()`.
 - **Sitewide styling changes** made through those WindPress entries — never by editing theme

@@ -1,0 +1,42 @@
+{
+  "run": "20261205-windpress-cache",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "reported": "2026-12-05: pages load with the header unstyled for a moment; not smooth",
+  "cause": "WindPress in default hybrid mode with no cache file: every visitor's browser downloaded the Tailwind compiler and built the CSS after first paint (empty windpress-cached-inline-css, 'should not be used in production' console warning)",
+  "approved": "2026-12-05 by the user: install the cache + cached mode, record in STAGING MODE, commit",
+  "gates": {
+    "right_site": "pass",
+    "entries_unchanged_since_compile": true
+  },
+  "created": {
+    "files": [
+      "wp-content/uploads/windpress/cache/tailwind.css (45,863 B, framework/gf2027/build_cache.py from the volume entries + 1,166 published posts + 46 Elementor documents)"
+    ],
+    "options": {
+      "windpress_options": {
+        "before": "(absent)",
+        "after": {
+          "performance": {
+            "mode": "cached"
+          }
+        }
+      }
+    }
+  },
+  "temporary": [
+    "uploads/gf2027/scan/content.txt (content dump for the scan) deleted; 404 confirmed"
+  ],
+  "verified": {
+    "coverage": "all 261 classes used by pages/ and header-footer/ present; 4 Poppins @font-face; unlayered vendor rules outside the layers",
+    "pages": "/, /contact/, /project-quote/, /thank-you/: cache stylesheet linked in <head> (render-blocking), no compiler/observer/VFS, 1 header + 1 footer, no fatal",
+    "chrome_warm": "TTFB 95 ms, CSS 201 ms, first contentful paint 284 ms already styled, load 1.3 s",
+    "chrome_cold": "after a cache clear the server took 5.7 s to produce the HTML (uncached PHP render on this host); CSS then 175 ms"
+  },
+  "notes": [
+    "the first upload was a manual build that also picked up class names from scratch files (47,529 B); replaced by the deterministic script build (45,863 B), same coverage",
+    "a Tailwind class newly typed in Elementor reaches the front end only after a cache rebuild (README: Rebuilding the WindPress cache)"
+  ],
+  "rollback": "delete uploads/windpress/cache/tailwind.css and the windpress_options row; clear WP Rocket"
+}
