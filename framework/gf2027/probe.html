@@ -1,0 +1,48 @@
+<!-- Goodfellow DS 2027 framework probe. Pasted into ONE Elementor HTML widget on a
+     staging DRAFT page; WindPress compiles its classes. Every block names what it checks,
+     so a screenshot shows at a glance which part of the framework failed. Copy is
+     placeholder by design: this page never ships. -->
+<div class="font-sans text-fg-2 bg-page">
+  <section class="gf-grid text-white">
+    <div class="gf-wrap py-20 flex flex-col gap-6">
+      <p class="text-caption text-white/70">Probe 1 · dark surface, display type, ghost and primary buttons</p>
+      <h1 class="text-display-1 text-white m-0">Framework probe <span class="text-brand-magenta-on-dark">accent</span></h1>
+      <p class="text-body-lg font-light text-white/80 max-w-[60ch] m-0">Poppins Light lede on the near-black navy surface.</p>
+      <div class="flex flex-wrap gap-3"><a class="gf-btn gf-btn--primary" href="#">Primary button</a><a class="gf-btn gf-btn--ghost-light" href="#">Ghost light</a></div>
+    </div>
+  </section>
+
+  <section class="bg-subtle border-t-[3px] border-accent">
+    <div class="gf-wrap py-16 flex flex-col gap-8">
+      <p class="text-caption text-fg-4">Probe 2 · type scale (tokens.json t-* styles), accent rule above</p>
+      <div class="flex flex-col gap-3">
+        <div class="text-display-2 text-fg-1">Display 2</div>
+        <div class="text-h1 text-fg-1">Heading 1</div>
+        <div class="text-h2 text-fg-1">Heading 2</div>
+        <div class="text-h3 text-fg-1">Heading 3</div>
+        <div class="text-h4 text-fg-1">Heading 4</div>
+        <p class="text-body m-0">Body copy at 16px with a <a href="#">classless prose link</a> and a part number <code>CU000400</code>.</p>
+        <p class="text-body-sm text-fg-3 m-0">Small secondary copy.</p>
+        <div class="flex gap-12"><div><div class="text-stat-num text-brand-tertiary">75+</div><div class="text-stat-label text-fg-3">Years of materials expertise</div></div><div><div class="text-stat-num text-brand-tertiary">ISO 9001</div><div class="text-stat-label text-fg-3">Quality assured</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-page">
+    <div class="gf-wrap py-16 flex flex-col gap-8">
+      <p class="text-caption text-fg-4">Probe 3 · cards (hover lifts), buttons, chips, FAQ toggle</p>
+      <div class="grid gap-6 md:grid-cols-3">
+        <a class="gf-card p-6 flex flex-col gap-2" href="#"><span class="text-h3 text-fg-1">Card one</span><span class="text-body-sm text-fg-3">Resting shadow-1, hover shadow-2 and CTA border.</span></a>
+        <a class="gf-card p-6 flex flex-col gap-2" href="#"><span class="text-h3 text-fg-1">Card two</span><span class="text-body-sm text-fg-3">rounded-md is 8px.</span></a>
+        <div class="rounded-lg bg-brand-soft p-6 shadow-1"><span class="text-h3 text-fg-1">Brand-soft panel</span><p class="text-body-sm text-fg-3 m-0">rounded-lg is 16px.</p></div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3"><a class="gf-btn gf-btn--primary" href="#">Primary</a><a class="gf-btn gf-btn--secondary" href="#">Secondary</a><a class="gf-btn gf-btn--tertiary" href="#">Tertiary →</a></div>
+      <div class="flex flex-wrap gap-2"><button class="chip" type="button" aria-pressed="true">Selected chip</button><button class="chip" type="button" aria-pressed="false">Chip</button></div>
+      <div class="border-t border-line-2"><button class="faq-q" type="button">FAQ question toggle<span aria-hidden="true">+</span></button></div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white border-t-[3px] border-accent">
+    <div class="gf-wrap py-10 flex flex-wrap gap-6 text-[13px]"><span>Probe 4 · footer</span><a class="foot-link" href="#">Footer link</a><a class="foot-link" href="#">Another link</a></div>
+  </footer>
+</div>

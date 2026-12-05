@@ -1,0 +1,85 @@
+# Goodfellow DS 2027 framework (Tailwind v4 via WindPress)
+
+The base styling layer that replaces the site's current front-end styling. It is built
+from **Goodfellow Design System 2027** and the **Goodfellow Microfabrication website**
+Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
+
+| File | What it is | Edited by |
+| --- | --- | --- |
+| `source/tokens.json` | The design system's token file, copied verbatim (DS v1.8) | Re-copy from the DS on a DS update |
+| `source/canvas-shared.css` | The style rules shared by the canvas artboards, as exported | Re-extract on a canvas update |
+| `theme.css` | `@theme`: DS colours, fonts, type styles, radii, shadows → Tailwind utilities | **Generated**: `tools/build_framework.py` |
+| `base.css` | Self-hosted Poppins, element defaults, prose links, focus ring | Hand |
+| `components.css` | The canvas's shared layer (`gf-btn`, `gf-card`, `gf-grid`, `gfh-*` header, `ab-sub`, `faq-q`, `chip`, `foot-link`) on DS tokens | Hand |
+| `fonts/` | Poppins 300/400/500/700 woff2 from the DS | DS |
+| `probe.html` | One-widget test page exercising every layer | Hand |
+
+## Utility names
+
+Tailwind's default palette, radii and shadows are reset: only DS values exist.
+
+- **Colour:** semantic first: `text-fg-1`…`fg-4`, `bg-page`, `bg-subtle`, `bg-sunken`,
+  `bg-brand`, `bg-brand-soft`, `bg-dark`, `bg-cta` / `hover:bg-cta-hover`, `text-on-brand`,
+  `border-line-1`, `border-line-2`, `border-line-strong`, `text-link`, `bg-accent`. Raw
+  ramps keep DS names: `ink-0`…`ink-1000`, `brand-*`, `gf-navy-*`, `logo-*`, status
+  colours. Retired aliases (teal, sky, `gf-blue*`, `gf-red*`) exist only as variables.
+- **Type:** `text-display-1`, `text-display-2`, `text-h1`…`text-h4`, `text-body-lg`,
+  `text-body`, `text-body-sm`, `text-stat-num`, `text-stat-label`, `text-caption`; each
+  sets size, line height, tracking and weight. `font-sans`, `font-display`, `font-mono`.
+- **Spacing:** Tailwind's own 4px unit equals the DS ramp (`sp-6` = 24px = `p-6`).
+- **Radius:** `rounded-sm` 4px, `rounded-md` 8px, `rounded-lg` 16px, `rounded-pill`.
+- **Shadow:** `shadow-1` resting, `shadow-2` hover, `shadow-3` modal, `shadow-focus`.
+- **Width:** `max-w-narrow` 880px, `max-w-content` 1200px, `max-w-wide` 1440px; `.gf-wrap`
+  is the canvas container (1440px, 32px gutters, 24px on phones).
+- DS variable names (`--fg-1`, `--cta`, `--sp-4`, `--r-md`) are also defined, so markup
+  copied from the design system resolves.
+
+## Applying it to staging (runbook)
+
+Staging line only, under SKILL.md **STAGING MODE**, from a session in the staging
+worktree (the only checkout whose `.mcp.json` reaches wptest). Record everything in
+`built/run-<timestamp>.manifest.json` as it happens.
+
+1. **Right site.** `tools/site_target.py` → `staging`; read `home_url()` through the
+   staging server; `tools/site_target.py --home <url>` exits 0.
+2. **Backup.** SKILL.md §0 database backup, verified.
+3. **Snapshot WindPress.** Confirm WindPress is active and record its version. Read every
+   volume entry (`\WindPress\WindPress\Core\Volume::get_entries()`) and save the full set
+   to `built/run-<ts>.rollback-windpress.json` BEFORE any write. This is the rollback.
+4. **Fonts.** Upload `fonts/*.woff2` to `wp-content/uploads/gf2027/fonts/` (create-upload-link)
+   and confirm each URL returns 200 with a font content type.
+5. **Entries.** Add `gf2027/theme.css`, `gf2027/base.css` and `gf2027/components.css` with
+   these files' exact contents. Rewrite `main.css` to import Tailwind in full (preflight
+   ON) followed by the three entries, and drop the `brand.css` import. Leave `brand.css`
+   and `wizard.css` themselves untouched. Show the old and new `main.css` in the manifest.
+6. **Caches.** Clear WindPress's compiled cache, `\Elementor\Plugin::$instance->files_manager->clear_cache()`,
+   `rocket_clean_domain()`.
+7. **Probe page.** Create one DRAFT page, `pl-auto-framework-probe`, holding `probe.html`
+   in a single HTML widget (SKILL.md §4 invalidation after the write).
+8. **Verify in the user's Chrome** (wptest, logged in): the probe page's four blocks
+   render; `getComputedStyle(document.body).fontFamily` starts with Poppins and the font
+   files load; `.gf-btn--primary` is `rgb(23, 96, 172)`. Then screenshot the homepage
+   and one service page: the old styling is expected to break (preflight on, old tokens
+   gone); list what broke for the rebuild.
+
+**Rollback:** restore the entries from `rollback-windpress.json` with `Volume::save_entries`,
+clear the same caches, trash the probe page. The fonts can stay.
+
+## Design vs design system
+
+`tokens.json` is the source of truth; where the canvas and the DS disagree the canvas
+wins on look (it is the approved design), and the gap goes back to the DS owner rather
+than being fixed here.
+
+- **Accent orange.** Every artboard's `accent` defaults to `#F5821F` (footer rule, 404
+  digits, About sub-nav underline). The DS has no such colour (nearest `logo-orange`
+  `#F08423`, chips and data only). Kept as `accent` in `build_framework.py` `CANVAS_EXTRAS`.
+- **Prose links.** The canvas colours links CTA blue `#1760AC` (hover `#155E92`); the DS
+  `fg-link` is navy `#1D4159`. Base layer follows the canvas, on classless anchors only
+  (the canvas's blanket `a{}` rule would recolour buttons, which the DS warns against).
+- **Dark hero.** The canvas `gf-grid` is a flat `#0B1A2C`; the DS's dark-surface law calls
+  for the 80px keyline grid on heroes.
+- **DS README vs tokens.json:** default radius 6px vs 8px; image radius 10px vs 16px; CTA
+  `#1A71AB` (changelog 1.1) vs `#1760AC`; `bg-brand-soft` `#F2F8FC` vs `#F0F4F8`; README still
+  asks for a red utility strip (the canvas uses navy) and loads Lucide from `unpkg@latest`.
+- **JetBrains Mono** is named by the DS but not shipped; mono falls back to the system stack.

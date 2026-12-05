@@ -210,7 +210,7 @@ Then set a one-line pointer as the worktree comment — `orca worktree set --wor
 - Only the Novamira server `tools/site_target.py` resolves for this checkout (`novamira-potomac-laser-co` on the `main` line, `novamira-potomac-laser-staging` on the `staging` line), in the skill's PRODUCTION MODE, after SKILL.md §0's right-site gate passes. A run never touches the other line's site. Localhost/dev servers must NOT be connected during a run (SKILL.md §0 gate).
 - Honour SKILL.md §0 before any write: a database backup verified less than 24h old — verified, not assumed. If none exists, §0 TAKES one (`do_action('updraft_backupnow_backup_database')`, poll to success, 10-minute cap) and records its timestamp as the run's recovery floor. If that produces no successful set, abort the entire run, marking pending pages "failed: no-verified-backup". This is the one condition that stops the whole run rather than one page, and the backup trigger is the one global operation the run may perform.
 - Record every post_id, attachment_id, and uploaded file path in `built/run-<timestamp>.manifest.json` AS IT IS CREATED. It is the rollback map, and SKILL.md §1 requires checking it before any update call.
-- Never global cache clear. Never touch Kit 11259, `wp_options`, users, roles, plugins, themes, widgets, menus, or any Elementor global.
+- Never global cache clear. Never touch Kit 11259, `wp_options`, users, roles, plugins, themes, widgets, menus, or any Elementor global. (Staging line only: SKILL.md STAGING MODE lists the framework exceptions — WindPress entries, `uploads/gf2027/`, global cache clears. None apply on live.)
 - Drafts only. Publishing is human-only.
 - Never modify a published page in place.
 - Never commit to the project-zip branch.

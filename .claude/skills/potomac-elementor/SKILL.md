@@ -50,9 +50,30 @@ pre-extracted section fragments, then writing them through the Novamira WordPres
 # potomac-elementor skill — BUILD CHECKLIST (PRODUCTION MODE)
 
 Every rule below assumes real visitors and real data on the other side. This applies on BOTH
-lines: staging (`wptest.potomac-laser.com`) runs under the same production rules until a human
-decides otherwise. Where the text says "production" or names potomac-laser.com, read it as "the
-site `tools/site_target.py` resolves for this checkout".
+lines, with the staging exceptions listed under STAGING MODE just below and nothing else. Where
+the text says "production" or names potomac-laser.com, read it as "the site
+`tools/site_target.py` resolves for this checkout".
+
+## STAGING MODE — staging line only (decided 2026-12-05)
+
+Applies only when `tools/site_target.py` resolves **`staging`** AND §0's `--home` check has
+passed in this run. On the live line none of it applies, whatever the task. Everything in this
+checklist still holds on staging except these, which are allowed there for the DS 2027
+framework (`framework/gf2027/README.md`) and nothing else:
+
+- **WindPress volume entries** may be added and edited (`Volume::save_entries`), `main.css`
+  included — after the full entry set is saved to `built/run-<ts>.rollback-windpress.json`.
+  `wizard.css` stays untouched.
+- **Uploads under `wp-content/uploads/gf2027/`** (framework fonts and assets).
+- **Global cache clears:** WindPress's compiled cache,
+  `\Elementor\Plugin::$instance->files_manager->clear_cache()`, `rocket_clean_domain()`.
+- **Sitewide styling changes** made through those WindPress entries — never by editing theme
+  or plugin files.
+
+Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
+widgets, Kit 11259, any `wp_options` row other than WindPress's and the caches', modifying a
+post this run did not create, and publishing. §0's backup gate runs first, as on live. Carrying
+the framework to live is a separate, human-approved go-live, never part of a run.
 
 ## 0. Pre-flight gates — before ANY write in a run
 
