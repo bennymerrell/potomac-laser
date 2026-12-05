@@ -215,9 +215,23 @@
       "not_checked": "phone/tablet layout; real-mouse dropdown hover (opened via SmartMenus API in the check)"
     },
     "open_issues": [
-      "Newsletter band shows the raw [gravityform ...] shortcode: Gravity Forms + add-ons are INACTIVE on staging (Novamira's site summary lists them active). Renders on live, where Gravity Forms is active.",
       "Header location reads 'Baltimore, MD, USA' (canvas copy); the old footer's address is Columbia, MD.",
       "Send a Drawing and Request a Quote both go to /project-quote/ (canvas has one form artboard for both)."
-    ]
+    ],
+    "newsletter_form": {
+      "approved": "2026-12-05: hide the newsletter form on staging only",
+      "snippet": {
+        "id": 19,
+        "name": "gf2027 staging: hide inactive Gravity Forms shortcode",
+        "scope": "global",
+        "guards": [
+          "host wptest.potomac-laser.com",
+          "Gravity Forms inactive (no GFForms, no registered gravityform shortcode)"
+        ]
+      },
+      "footer_template": "unchanged: form widget kept in 12550, so live (Gravity Forms active) renders the form",
+      "verified": "/ and /contact/: raw [gravityform] 0, newsletter heading present, form widget present, no fatal",
+      "rollback": "deactivate snippet 19"
+    }
   }
 }

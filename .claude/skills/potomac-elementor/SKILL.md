@@ -92,10 +92,16 @@ framework (`framework/gf2027/README.md`) and nothing else:
   overridden (Tailwind v4 output is layered; those sheets are unlayered and always win). Its
   first line returns unless the host is `wptest.potomac-laser.com`, so a copied database can
   never apply it to live. Disable it, never edit theme files. (Approved 2026-12-05.)
+- **One Code Snippet, `gf2027 staging: hide inactive Gravity Forms shortcode`**: on wptest only,
+  and only while Gravity Forms is inactive there, registers `[gravityform]` as an empty
+  shortcode so the footer's newsletter form shows nothing instead of raw shortcode text. The
+  footer template keeps its form widget, so live (Gravity Forms active) still renders the form.
+  (Approved 2026-12-05.)
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and
-`active_plugins` (Code Snippets only) as above, editing or deleting any existing Code Snippet,
+`active_plugins` (Code Snippets only) as above, any Code Snippet other than the two above,
+editing or deleting any snippet that existed before them,
 modifying a post this run did not create (the two template parts aside, as above), and
 publishing pages. Theme Builder header/footer templates are published, as Theme Builder needs. §0's backup gate runs first, as on live. Carrying
 the framework to live is a separate, human-approved go-live, never part of a run.
