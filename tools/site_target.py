@@ -3,9 +3,15 @@
 
 The line of work comes from the branch: `main` -> live, `staging` -> staging. Any other
 branch belongs to whichever of the two it descends from (a branch off staging is staging
-work until staging is merged into main). The checkout's gitignored `.mcp.json` must
-configure that line's Novamira server, pointed at that line's site, and must NOT
-configure the other line's server.
+work until staging is merged into main).
+
+Two routes reach a site, and at least one must reach this line's site:
+- MCP: the checkout's gitignored `.mcp.json` configures the line's Novamira server, pointed
+  at the line's host. Configuring the other line's server is refused on either line.
+- CLI: a `novamira` CLI profile whose siteUrl is the line's host. CLI profiles are
+  machine-wide, so every checkout sees all of them: on the staging line a profile for the
+  LIVE host is refused (staging work must have no route to live); on the live line a
+  staging profile is only a warning (a stray write to staging harms nobody).
 
 Usage:
   tools/site_target.py                 # print the target as JSON; exit 1 on any mismatch
@@ -57,31 +63,63 @@ def _host(url: str) -> str:
     return host
 
 
-def check(targets: dict, line: str, mcp_servers: dict, home: str | None = None) -> dict:
-    """Validate the configured servers against the resolved line; return the target."""
+def check(
+    targets: dict, line: str, mcp_servers: dict, cli_profiles: list | None = None, home: str | None = None
+) -> dict:
+    """Validate both routes against the resolved line; return the line's usable routes."""
     target = targets[line]
+    host = _host(target["site_url"])
+    warnings: list[str] = []
+
     others = [t["server"] for k, t in targets.items() if k != line and t["server"] in mcp_servers]
     if others:
         raise TargetError(
             f"this is {line} work, but .mcp.json also configures {', '.join(others)}; "
             f"remove it so a {line} session cannot reach the other site"
         )
+    mcp = None
     server = mcp_servers.get(target["server"])
-    if server is None:
-        raise TargetError(f"this is {line} work, but .mcp.json does not configure {target['server']}")
-    api_url = (server.get("env") or {}).get("WP_API_URL", "")
-    if _host(api_url) != _host(target["site_url"]):
+    if server is not None:
+        api_url = (server.get("env") or {}).get("WP_API_URL", "")
+        if _host(api_url) != host:
+            raise TargetError(
+                f"{target['server']} points at {api_url or '(no WP_API_URL)'}, expected {target['site_url']}"
+            )
+        mcp = {"server": target["server"], "tool": f"mcp__{target['server']}__mcp-adapter-execute-ability"}
+
+    cli = None
+    for profile in cli_profiles or []:
+        p_host = _host(profile.get("siteUrl", ""))
+        other = next((k for k, t in targets.items() if k != line and _host(t["site_url"]) == p_host), None)
+        if other == "live":
+            raise TargetError(
+                f"this is {line} work, but the novamira CLI is logged in to the live site "
+                f"(profile {profile.get('name')}); log it out before staging work"
+            )
+        if other:
+            warnings.append(f"novamira CLI profile {profile.get('name')} reaches the {other} site; always pass --site")
+        if p_host == host:
+            cli = {"site": profile["name"], "command": f"novamira --site {profile['name']}"}
+
+    if mcp is None and cli is None:
         raise TargetError(
-            f"{target['server']} points at {api_url or '(no WP_API_URL)'}, expected {target['site_url']}"
+            f"no route to {target['site_url']}: .mcp.json lacks {target['server']} and the novamira CLI "
+            f"has no profile for it (novamira auth login '{target['site_url']}/' --name {target['cli_site']})"
         )
-    if home is not None and _host(home) != _host(target["site_url"]):
+    if home is not None and _host(home) != host:
         raise TargetError(f"WordPress reports home_url {home}, expected {target['site_url']}; wrong site, stop")
-    return {
-        "line": line,
-        "server": target["server"],
-        "site_url": target["site_url"],
-        "tool": f"mcp__{target['server']}__mcp-adapter-execute-ability",
-    }
+    return {"line": line, "site_url": target["site_url"], "mcp": mcp, "cli": cli, "warnings": warnings}
+
+
+def cli_profiles() -> list:
+    """The novamira CLI's site profiles; empty when the CLI is not installed."""
+    try:
+        out = subprocess.run(["novamira", "sites", "list", "--json"], capture_output=True, text=True, timeout=60)
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return []
+    if out.returncode != 0:
+        raise TargetError(f"novamira sites list failed: {out.stderr.strip() or out.stdout.strip()}")
+    return json.loads(out.stdout).get("data", [])
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -97,11 +135,9 @@ def main(argv: list[str] | None = None) -> int:
     try:
         targets = json.loads((root / "site-targets.json").read_text())["targets"]
         mcp_path = root / ".mcp.json"
-        if not mcp_path.exists():
-            raise TargetError("no .mcp.json in this checkout, so it has no WordPress access (build worktrees never do)")
-        servers = json.loads(mcp_path.read_text()).get("mcpServers", {})
+        servers = json.loads(mcp_path.read_text()).get("mcpServers", {}) if mcp_path.exists() else {}
         branch = _git(root, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
-        result = check(targets, resolve_line(root, branch, targets), servers, args.home)
+        result = check(targets, resolve_line(root, branch, targets), servers, cli_profiles(), args.home)
     except TargetError as exc:
         print(f"site_target: {exc}", file=sys.stderr)
         return 1

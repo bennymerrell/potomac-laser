@@ -23,7 +23,8 @@ STAGING = {"novamira-potomac-laser-staging": server("https://wptest.potomac-lase
 class CheckTests(unittest.TestCase):
     def test_live_line_with_live_server_passes(self):
         result = site_target.check(TARGETS, "live", LIVE)
-        self.assertEqual(result["tool"], "mcp__novamira-potomac-laser-co__mcp-adapter-execute-ability")
+        self.assertEqual(result["mcp"]["tool"], "mcp__novamira-potomac-laser-co__mcp-adapter-execute-ability")
+        self.assertIsNone(result["cli"])
 
     def test_staging_line_with_staging_server_passes(self):
         result = site_target.check(TARGETS, "staging", STAGING, home="https://wptest.potomac-laser.com/")
@@ -33,9 +34,9 @@ class CheckTests(unittest.TestCase):
         with self.assertRaisesRegex(site_target.TargetError, "also configures novamira-potomac-laser-co"):
             site_target.check(TARGETS, "staging", {**STAGING, **LIVE})
 
-    def test_live_line_refuses_missing_server(self):
-        with self.assertRaisesRegex(site_target.TargetError, "does not configure"):
-            site_target.check(TARGETS, "live", {})
+    def test_no_route_at_all_fails(self):
+        with self.assertRaisesRegex(site_target.TargetError, "no route to https://www.potomac-laser.com"):
+            site_target.check(TARGETS, "live", {}, [])
 
     def test_server_pointed_at_wrong_site_fails(self):
         crossed = {"novamira-potomac-laser-staging": server("https://www.potomac-laser.com")}
@@ -49,6 +50,34 @@ class CheckTests(unittest.TestCase):
     def test_unrelated_localhost_server_is_ignored(self):
         extra = {"novamira-localhost": server("http://localhost:8080")}
         site_target.check(TARGETS, "live", {**LIVE, **extra})
+
+
+def profile(name, url):
+    return {"name": name, "siteUrl": url}
+
+
+WPTEST = profile("wptest.potomac-laser.com", "https://wptest.potomac-laser.com")
+WWW = profile("www.potomac-laser.com", "https://www.potomac-laser.com")
+
+
+class CliRouteTests(unittest.TestCase):
+    def test_staging_reached_by_cli_alone(self):
+        result = site_target.check(TARGETS, "staging", {}, [WPTEST], home="https://wptest.potomac-laser.com")
+        self.assertEqual(result["cli"]["command"], "novamira --site wptest.potomac-laser.com")
+        self.assertIsNone(result["mcp"])
+
+    def test_staging_refuses_a_live_cli_profile(self):
+        with self.assertRaisesRegex(site_target.TargetError, "logged in to the live site"):
+            site_target.check(TARGETS, "staging", {}, [WPTEST, WWW])
+
+    def test_live_tolerates_a_staging_cli_profile_with_warning(self):
+        result = site_target.check(TARGETS, "live", LIVE, [WPTEST])
+        self.assertEqual(len(result["warnings"]), 1)
+        self.assertIsNone(result["cli"])
+
+    def test_profile_matched_by_host_not_name(self):
+        result = site_target.check(TARGETS, "staging", {}, [profile("stg", "https://wptest.potomac-laser.com/")])
+        self.assertEqual(result["cli"]["site"], "stg")
 
 
 class ResolveLineTests(unittest.TestCase):
