@@ -11,7 +11,7 @@ This doc is a **repeatable, staged plan with paste-ready prompts**. Run the **Ma
 | Thing | Value |
 |---|---|
 | Site | potomac-laser.com — theme "Potomac 2023", **Elementor Pro (legacy v3 containers; atomic experiment OFF)** |
-| MCP | `mcp__novamira-potomac-laser-co__mcp-adapter-execute-ability` (+ `-discover-abilities`, `-get-ability-info`). **Subagents can't use it — run from the main session.** |
+| MCP | `mcp__<server>__mcp-adapter-execute-ability`: `novamira-potomac-laser-co` (live, `main`) or `novamira-potomac-laser-staging` (wptest, `staging`); `tools/site_target.py` resolves it per checkout (+ `-discover-abilities`, `-get-ability-info`). **Subagents can't use it — run from the main session.** |
 | Key abilities | `novamira/execute-php`, `novamira/elementor-{add,edit,delete,get,set}-content-element`, `novamira/create-upload-link`, `novamira/code-snippets-{create,edit,enable,validate,get-types-schema}-snippet`, `novamira/aioseo-edit-post-seo`, `novamira/skill-get` |
 | Tailwind | **WindPress 3.2.85** (Tailwind **v4**, CSS-first). **Configured ✅** — brand tokens live in the `brand.css` volume entry, imported by `main.css`; compiles via a DOM **observer** (`windpress:observer-js`) + cached inline CSS. See Stage C. |
 | Other plugins | Gravity Forms + **GF HubSpot add-on**, **GTM4WP** (`GTM-KVRK6DFF`), Rank Math (SEO + GA), WP Rocket (cache), Code Snippets Pro |

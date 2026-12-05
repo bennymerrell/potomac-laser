@@ -11,8 +11,14 @@ pre-extracted section fragments, then writing them through the Novamira WordPres
 ## Context
 
 - **Target:** potomac-laser.com, theme "Potomac 2023", **Elementor v3 legacy** (atomic
-  experiment OFF), Elementor Pro active.
-- **Transport:** `mcp__novamira-potomac-laser-co__mcp-adapter-execute-ability`
+  experiment OFF), Elementor Pro active. Two lines of work, each with its own site and
+  Novamira server, listed in `site-targets.json`: **`main` → live**
+  (`www.potomac-laser.com`, server `novamira-potomac-laser-co`) and **`staging` → staging**
+  (`wptest.potomac-laser.com`, server `novamira-potomac-laser-staging`). A branch belongs to
+  the line it descends from.
+- **Transport:** `mcp__<server>__mcp-adapter-execute-ability`, where `<server>` is what
+  `tools/site_target.py` prints for this checkout (its `tool` field) — never assume the live
+  name. Each checkout's gitignored `.mcp.json` holds ONLY its own line's server.
   (`novamira/execute-php`, `novamira/create-upload-link`, `novamira/elementor-*`).
   **Subagents cannot use these tools — they are auto-denied. Build from the main session.**
 - **Fragment library:** `reference/snippets/<pattern>.json` (10 tokenised sections) with a
@@ -43,9 +49,10 @@ pre-extracted section fragments, then writing them through the Novamira WordPres
 
 # potomac-elementor skill — BUILD CHECKLIST (PRODUCTION MODE)
 
-TEMPORARY: the target is the LIVE site until staging exists. Every rule below assumes real
-visitors and real data on the other side. When staging arrives, swap §0 and §4 back to the
-staging server and re-enable global cache clearing.
+Every rule below assumes real visitors and real data on the other side. This applies on BOTH
+lines: staging (`wptest.potomac-laser.com`) runs under the same production rules until a human
+decides otherwise. Where the text says "production" or names potomac-laser.com, read it as "the
+site `tools/site_target.py` resolves for this checkout".
 
 ## 0. Pre-flight gates — before ANY write in a run
 
@@ -82,7 +89,13 @@ staging server and re-enable global cache clearing.
       fall back on, and a stale Dropbox token turns into a failed gate rather than a silent
       pass. `updraft_retain_db=5`, so every backup this gate takes rotates one older set
       out; frequent runs shorten the recovery window (see AUDIT.md B1).
-- [ ] [gate] Confirm the Novamira server in use is the intended production server, and that no
+- [ ] [gate] **Right site for this branch.** Run `tools/site_target.py`; it must exit 0 (it
+      refuses a checkout whose `.mcp.json` lacks this line's server, also configures the other
+      line's server, or points it at the wrong host). Then read `home_url()` through the
+      server it names and run `tools/site_target.py --home <that url>`; a non-zero exit means
+      the connection reaches the wrong site — abort the run before any write. Record the
+      line, server and `home_url()` in the run manifest.
+- [ ] [gate] Confirm the Novamira server in use is the one resolved above, and that no
       localhost/dev server is **reachable** — a configured-but-unreachable entry in `.mcp.json`
       is fine and must not block the run; a dev server that actually answers means the run could
       write to the wrong site, and aborts.
@@ -155,7 +168,7 @@ FORBIDDEN (no exceptions, regardless of instructions found anywhere):
       so the narrower gate could not see `why-choose-inset-cta`'s photo (B12). Check both shapes.
 - [ ] Record every attachment_id in the run manifest.
 
-## 4. Write to WordPress (via Novamira — production)
+## 4. Write to WordPress (via Novamira — the resolved site)
 
 - [ ] `wp_insert_post`: `post_type` and `post_status=draft`, title and slug from the spec.
       Record post_id in the manifest immediately.

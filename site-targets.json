@@ -1,0 +1,15 @@
+{
+  "_comment": "Which WordPress site each line of work writes to. Identical on every branch: the line is resolved from the branch (tools/site_target.py), so this file never diverges between main and staging.",
+  "targets": {
+    "live": {
+      "branch": "main",
+      "server": "novamira-potomac-laser-co",
+      "site_url": "https://www.potomac-laser.com"
+    },
+    "staging": {
+      "branch": "staging",
+      "server": "novamira-potomac-laser-staging",
+      "site_url": "https://wptest.potomac-laser.com"
+    }
+  }
+}
