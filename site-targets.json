@@ -1,15 +1,17 @@
 {
-  "_comment": "Which WordPress site each line of work writes to. Identical on every branch: the line is resolved from the branch (tools/site_target.py), so this file never diverges between main and staging.",
+  "_comment": "Which WordPress site each line of work writes to, and through what: the line's Novamira MCP server (per-checkout .mcp.json) and/or its Novamira CLI profile (machine-wide). Identical on every branch: the line is resolved from the branch (tools/site_target.py), so this file never diverges between main and staging.",
   "targets": {
     "live": {
       "branch": "main",
       "server": "novamira-potomac-laser-co",
-      "site_url": "https://www.potomac-laser.com"
+      "site_url": "https://www.potomac-laser.com",
+      "cli_site": "www.potomac-laser.com"
     },
     "staging": {
       "branch": "staging",
       "server": "novamira-potomac-laser-staging",
-      "site_url": "https://wptest.potomac-laser.com"
+      "site_url": "https://wptest.potomac-laser.com",
+      "cli_site": "wptest.potomac-laser.com"
     }
   }
 }
