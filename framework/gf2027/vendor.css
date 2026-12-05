@@ -1,0 +1,40 @@
+/* Goodfellow DS 2027: vendor overrides. UNLAYERED on purpose: third-party plugin CSS (Weglot)
+   is unlayered, and unlayered CSS beats every cascade layer, so a rule in components.css could
+   never override it. Keep this file to plugin overrides only; everything else belongs in the
+   layers. Imported last in WindPress main.css, outside any layer. */
+
+/* Language switcher in the header utility bar: Weglot replaces <div id="weglot_here"> in
+   header-top.html with its dropdown (aside.country-selector.weglot-dropdown). */
+.gfh .gfh-ub .gfh-lang { display: flex; align-items: center; height: 36px; }
+.gfh .gfh-ub .country-selector.weglot-dropdown { background: transparent; z-index: 70; }
+.gfh .gfh-ub .country-selector.weglot-dropdown .wgcurrent { border: 0; background: transparent; }
+.gfh .gfh-ub .country-selector.weglot-dropdown .wgcurrent span {
+  height: 36px; line-height: 36px; padding: 0 22px 0 0;
+  font-family: var(--font-sans); font-size: 13px; font-weight: 500; color: var(--color-white);
+}
+.gfh .gfh-ub .country-selector.weglot-dropdown .wgcurrent:after { top: 15px; right: 2px; filter: brightness(0) invert(1); }
+.gfh .gfh-ub .country-selector.weglot-dropdown ul {
+  left: auto; right: 0; top: 100%; min-width: 240px; padding: 8px;
+  background: var(--color-page); border: 1px solid var(--color-line-1); border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgb(11 26 44 / .14), 0 2px 6px rgb(11 26 44 / .06);
+}
+.gfh .gfh-ub .country-selector.weglot-dropdown li a {
+  height: auto; line-height: 1.4; padding: 10px 14px; border-radius: 6px;
+  font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: var(--color-fg-1);
+}
+.gfh .gfh-ub .country-selector.weglot-dropdown li a:hover { background: var(--color-subtle); color: var(--color-brand-tertiary); text-decoration: none; }
+
+/* Elementor resets every image it renders (`.elementor img { height: auto; max-width: 100%;
+   border-radius: 0; ... }`, unlayered), which overrides the Tailwind sizing on framework images
+   (h-[320px], rounded-lg, logo heights). For classed images in HTML widgets, roll those
+   properties back to the layers, so the image's own utilities apply. */
+.elementor .elementor-widget-html img[class] {
+  height: revert-layer; max-width: revert-layer; border: revert-layer;
+  border-radius: revert-layer; box-shadow: revert-layer;
+}
+/* Same for links: `.elementor a { box-shadow: none; text-decoration: none }` strips the card
+   shadows (gf-card resting/hover, the accent inset bar) and utility underlines. */
+.elementor .elementor-widget-html a[class] { box-shadow: revert-layer; text-decoration: revert-layer; }
+
+/* The header switcher replaces Weglot's floating one wherever the header is on the page. */
+body:has(.gfh-lang .country-selector) .weglot-container.wg-default { display: none !important; }

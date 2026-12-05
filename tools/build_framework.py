@@ -50,6 +50,11 @@ NO_UTILITY = re.compile(r"^(gf-blue|gf-red|gf-magenta$|logo-teal|logo-sky|brand-
 # update can absorb them; see framework/gf2027/README.md "Design vs design system".
 CANVAS_EXTRAS = {
     "accent": "#f5821f",  # the canvas's `accent` prop default on all 25 artboards
+    # Form states from the ProjectQuote / Contact artboards' scripts:
+    "success-line": "#9fd8b6",  # border of a completed quote step
+    "success-soft": "#e7f5ec",  # ground of the "Complete" pill and file chip
+    "success-ink": "#1f7a45",   # text on success-soft
+    "error-ink": "#b42318",     # inline field error text
 }
 
 LAYOUT = {

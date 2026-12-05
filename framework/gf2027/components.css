@@ -26,12 +26,62 @@
   .gf-btn--ghost-light { background: transparent; color: var(--color-white); border: 1px solid rgb(255 255 255 / .32); }
   .gf-btn--ghost-light:hover { background: rgb(255 255 255 / .08); color: var(--color-white); border-color: rgb(255 255 255 / .6); }
 
+  /* ---------- Page type styles used across the canvas pages ----------
+     The canvas sets these at 1440px; clamp() reaches that size from ~800px wide and scales
+     down on phones. Colour comes from context (text-white on dark surfaces). */
+  .gf-h1 { margin: 0; font-family: var(--font-display); font-size: clamp(2.25rem, 5vw + 1rem, 3.5rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; text-wrap: pretty; }
+  .gf-h2 { margin: 0; font-family: var(--font-display); font-size: clamp(1.75rem, 2vw + 1rem, 2.25rem); line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; color: var(--color-fg-1); }
+  .gf-h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: var(--color-fg-1); }
+  .gf-lede { margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; }
+  .gf-hero-lede { margin: 0; font-size: 19px; line-height: 1.6; font-weight: 300; color: rgb(255 255 255 / .78); max-width: 60ch; }
+
   /* ---------- Card ---------- */
   .gf-card {
     background: var(--color-page); border: 1px solid var(--color-line-1); border-radius: var(--radius-md);
     box-shadow: var(--shadow-1); transition: all var(--dur-med) var(--ease-out);
   }
   .gf-card:hover { transform: translateY(-2px); border-color: var(--color-cta); box-shadow: var(--shadow-2); text-decoration: none; }
+
+  /* ---------- Form fields (contact, project quote, newsletter) ---------- */
+  .gf-label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500; color: var(--color-fg-1); }
+  .gf-req { color: var(--color-cta); }
+  .gf-input {
+    width: 100%; height: 48px; padding: 0 14px; box-sizing: border-box;
+    border: 1px solid var(--color-line-1); border-radius: 6px; background: var(--color-page);
+    font: inherit; font-weight: 400; font-size: 16px; color: var(--color-fg-1);
+  }
+  textarea.gf-input { height: auto; padding: 12px 14px; resize: vertical; }
+  .gf-input:focus { outline: none; border-color: var(--color-cta); box-shadow: var(--shadow-focus); }
+  .gf-field-error { font-size: 13px; font-weight: 400; color: var(--color-error-ink); }
+  .gf-form-error { padding: 12px 14px; border-radius: var(--radius-md); background: var(--color-danger-bg); color: var(--color-danger); font-size: 14px; }
+
+  /* ---------- Guided quote steps (canvas ProjectQuote: locked / now / done) ---------- */
+  .gf-step {
+    margin: 0; min-width: 0; padding: 28px; border-radius: var(--radius-md); display: flex; flex-direction: column; gap: 16px;
+    border: 1px solid var(--color-success-line); background: var(--color-page); box-shadow: inset 0 4px 0 var(--color-success);
+    transition: opacity var(--dur-med) var(--ease-out), border-color var(--dur-med);
+  }
+  .gf-step[data-state="now"] { border-color: var(--color-cta); box-shadow: inset 0 4px 0 var(--color-accent); }
+  .gf-step[data-state="locked"] { border-color: var(--color-line-2); background: var(--color-subtle); box-shadow: none; opacity: .55; }
+  .gf-step-num {
+    flex: 0 0 auto; width: 40px; height: 40px; border-radius: var(--radius-pill); display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 700; background: var(--color-brand-tertiary); color: var(--color-white);
+  }
+  .gf-step-num[data-state="locked"] { background: var(--color-line-1); color: var(--color-fg-3); }
+  .gf-step-num[data-state="done"] { background: var(--color-success); }
+  .gf-step-num .gf-tick { display: none; }
+  .gf-step-num[data-state="done"] .gf-tick { display: block; }
+  .gf-step-num[data-state="done"] .gf-n { display: none; }
+  .gf-pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: var(--radius-pill);
+    font-size: 13px; font-weight: 600; background: var(--color-sunken); color: var(--color-fg-3); border: 1px solid transparent;
+  }
+  .gf-pill[data-state="done"] { background: var(--color-success-soft); color: var(--color-success-ink); }
+  .gf-pill[data-state="now"] { background: var(--color-gf-navy-50); color: var(--color-brand-tertiary); }
+  .gf-pill[data-state="next"] { background: var(--color-page); color: var(--color-brand-tertiary); border-color: var(--color-line-1); }
+  .gf-pill svg { display: none; }
+  .gf-pill[data-state="locked"] .gf-lock, .gf-pill[data-state="done"] .gf-tick { display: block; }
+  .gf-btn[disabled] { cursor: not-allowed; opacity: .5; box-shadow: none; }
 
   /* ---------- Dark surfaces ---------- */
   .gf-grid { background-color: var(--color-dark); }

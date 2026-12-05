@@ -97,6 +97,10 @@ framework (`framework/gf2027/README.md`) and nothing else:
   shortcode so the footer's newsletter form shows nothing instead of raw shortcode text. The
   footer template keeps its form widget, so live (Gravity Forms active) still renders the form.
   (Approved 2026-12-05.)
+- **DS 2027 page go-live on wptest** (approved 2026-12-05): publish drafts 12555-12558; move the
+  pages they replace (Contact 12302, Project Quote 12525) to draft with a `-pre-ds2027` slug, kept
+  for rollback; set `page_on_front` to 12555 (old homepage 7921 untouched). Snapshot every value
+  first; repoint a menu item only if it targets a replaced page by ID.
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and

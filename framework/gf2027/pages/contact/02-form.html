@@ -1,0 +1,33 @@
+<!-- Contact 2/6 · Form + headquarters (canvas). Submits to HubSpot "[Potomac] Contact Form"
+     54d0ec75 (forms/contact.js, reference/HUBSPOT-FORMS.md); on success, goes to the thank-you page
+     named in data-thanks. Map: the live Contact page's Google embed, in place of the canvas placeholder. -->
+<section class="bg-subtle">
+  <div class="gf-wrap py-16 lg:py-24">
+    <div class="flex flex-wrap items-start gap-8">
+      <form class="gf-card gf-contact-form flex min-w-0 flex-[999_1_640px] flex-col gap-6 p-6 sm:p-10" data-thanks="/thank-you/" novalidate>
+        <div class="flex flex-col gap-2"><h2 class="gf-h2 text-[28px]">Tell us about your project</h2><p class="m-0 text-[15px] text-fg-3">Required fields are marked *. Our engineers review every enquiry for manufacturability; no redesign needed to start.</p></div>
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(min(240px,100%),1fr))] gap-x-5 gap-y-4">
+          <label class="gf-label"><span>First name <span class="gf-req" aria-hidden="true">*</span></span><input class="gf-input" type="text" name="first" required autocomplete="given-name"></label>
+          <label class="gf-label"><span>Last name <span class="gf-req" aria-hidden="true">*</span></span><input class="gf-input" type="text" name="last" required autocomplete="family-name"></label>
+          <label class="gf-label"><span>Email <span class="gf-req" aria-hidden="true">*</span></span><input class="gf-input" type="email" name="email" required autocomplete="email"></label>
+          <label class="gf-label"><span>Phone <span class="gf-req" aria-hidden="true">*</span></span><input class="gf-input" type="tel" name="phone" required autocomplete="tel"></label>
+          <label class="gf-label"><span>Company <span class="gf-req" aria-hidden="true">*</span></span><input class="gf-input" type="text" name="company" required autocomplete="organization"></label>
+          <label class="gf-label"><span>Website <span class="font-normal text-fg-3">(optional)</span></span><input class="gf-input" type="url" name="website" autocomplete="url"></label>
+          <label class="gf-label col-span-full"><span>Message <span class="gf-req" aria-hidden="true">*</span></span><textarea class="gf-input" name="message" rows="6" required></textarea></label>
+        </div>
+        <div class="gf-form-error hidden" role="alert"></div>
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-3"><button class="gf-btn gf-btn--primary" type="submit">Send Message →</button><span class="text-sm text-fg-3">No commitment. We reply within 24 hours.</span></div>
+      </form>
+      <aside class="gf-card flex flex-[1_1_320px] flex-col gap-3.5 self-start p-7 shadow-[inset_0_4px_0_var(--color-accent)]">
+        <h3 class="gf-h3">Headquarters</h3>
+        <dl class="m-0 flex flex-col gap-3">
+          <div class="flex flex-col gap-0.5"><dt class="text-[13px] text-fg-3">Address</dt><dd class="m-0 text-[15px] font-medium text-fg-1">8920 Old Annapolis Road, Suite D<br>Columbia, MD 21045, USA</dd></div>
+          <div class="flex flex-col gap-0.5"><dt class="text-[13px] text-fg-3">Phone</dt><dd class="m-0 text-[15px] font-medium text-fg-1"><a class="text-fg-1 hover:text-cta" href="tel:+18008212870">800-821-2870</a></dd></div>
+          <div class="flex flex-col gap-0.5"><dt class="text-[13px] text-fg-3">Email</dt><dd class="m-0 text-[15px] font-medium text-fg-1"><a class="text-fg-1 hover:text-cta" href="mailto:inq@goodfellow.com">inq@goodfellow.com</a></dd></div>
+        </dl>
+        <iframe class="block h-[220px] w-full rounded-lg border-0" title="Map: 8920 Old Annapolis Road, Columbia, MD" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3090.6402932601077!2d-76.82412632348026!3d39.22833447165524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7e0010a5ef70f%3A0xa2b3f22edad70d45!2s8920%20Old%20Annapolis%20Rd%20d%2C%20Columbia%2C%20MD%2021045%2C%20USA!5e0!3m2!1sen!2suk!4v1793869532459!5m2!1sen!2suk" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </aside>
+    </div>
+  </div>
+</section>
+<script data-gf-src="forms/contact.js"></script>

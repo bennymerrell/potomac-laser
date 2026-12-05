@@ -1,0 +1,274 @@
+[
+ {
+  "id": "g7home01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7home01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 1/8 · Hero (canvas Main.dc.html). Photo: the design's own, uploaded to uploads/gf2027/. -->\n<section class=\"relative overflow-hidden bg-dark text-white\">\n  <div class=\"hero-media absolute inset-y-0 right-0 w-full lg:w-[68%]\" role=\"img\" aria-label=\"Laser cutting head machining a metal sheet, with sparks\" style=\"background-image: url('/wp-content/uploads/gf2027/hero-laser-cutting.jpg')\"></div>\n  <div class=\"absolute inset-0 bg-[linear-gradient(90deg,#0B1A2C_34%,rgba(11,26,44,.72)_52%,rgba(11,26,44,.25)_78%,rgba(11,26,44,.1)_100%)]\" aria-hidden=\"true\"></div>\n  <div class=\"gf-wrap relative py-20 lg:py-[120px]\">\n    <div class=\"flex max-w-[600px] flex-col gap-6\">\n      <h1 class=\"gf-h1 max-w-[16ch] text-white\">Precision <span class=\"text-accent\">microfabrication</span>, from prototype to production.</h1>\n      <p class=\"gf-hero-lede\">Laser micromachining, micro-hole drilling and microfluidic devices from our Baltimore facility, with more than 170,000 materials from across the Goodfellow Group.</p>\n      <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Request a Quote</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/project-quote/\">Send a Drawing</a></div>\n      <p class=\"mt-2 border-t border-white/16 pt-5 text-[15px] text-white/78\">Formerly Potomac Photonics, now Goodfellow Microfabrication, part of the <a class=\"strip-link underline\" href=\"/about-our-group/\">Goodfellow Group</a>.</p>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-stats"
+  },
+  "elements": [
+   {
+    "id": "g7home02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 2/8 · At a glance (canvas copy). -->\n<section class=\"bg-brand-tertiary text-white\" aria-label=\"Goodfellow Microfabrication at a glance\">\n  <div class=\"gf-wrap grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-8 py-14\">\n    <div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1982</div><div class=\"mt-2 text-sm text-white/78\">Engineering at micro scale since</div></div>\n    <div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1 µm</div><div class=\"mt-2 text-sm text-white/78\">Micro-holes as small as</div></div>\n    <div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">170,000+</div><div class=\"mt-2 text-sm text-white/78\">Materials available through the Goodfellow Group</div></div>\n    <div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">Baltimore</div><div class=\"mt-2 text-sm text-white/78\">Maryland, USA</div></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-services"
+  },
+  "elements": [
+   {
+    "id": "g7home03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 3/8 · Services (canvas copy; links to the live service pages. The microfluidics\n     service page is still a draft, so that card goes to the Microfluidics application page). -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex max-w-[720px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Services</h2>\n      <p class=\"gf-lede\">From a single prototype to full-scale production, in one facility.</p>\n    </div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6\">\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/services/laser-micromachining/\"><h3 class=\"gf-h3\">Laser Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Cutting, drilling and patterning of polymers, glass, ceramics and metals at micron scale.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/services/micro-hole-drilling/\"><h3 class=\"gf-h3\">Laser Micro-Hole Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micro-holes as small as 1 micron, from single prototypes to production volumes.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/application/microfluidics/\"><h3 class=\"gf-h3\">Microfluidic Device Fabrication</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Channels, wells and through-holes for lab-on-a-chip and diagnostic devices.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/services/cnc-micro-machining-services/\"><h3 class=\"gf-h3\">CNC Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precision milled micro-features where laser processing is not the right fit.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/services/rapid-prototyping-services/\"><h3 class=\"gf-h3\">Rapid Prototyping</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Fast turnaround from your drawing to a first part you can test.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n      <a class=\"gf-card flex flex-col gap-2.5 p-7 text-fg-2\" href=\"/services/3d-printing-contract-services/\"><h3 class=\"gf-h3\">3D Printing Contract Services</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Additive parts and fixtures alongside laser and CNC work.</p><span class=\"mt-auto font-medium text-cta\">Learn More →</span></a>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-applications"
+  },
+  "elements": [
+   {
+    "id": "g7home04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 4/8 · Applications (canvas copy; each item links to its application page). -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap gap-x-20 gap-y-10 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_360px] flex-col gap-4\">\n      <h2 class=\"gf-h2\">Applications</h2>\n      <p class=\"gf-lede\">Medical device manufacturing, biotech and electronics fabrication teams rely on our micro-scale features.</p>\n      <a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/services-applications/\">View All Applications →</a>\n    </div>\n    <ul class=\"m-0 flex-[1_1_480px] list-none border-t border-line-1 p-0\">\n      <li class=\"border-b border-line-1\"><a class=\"flex items-baseline gap-3 py-4 text-[17px] font-medium text-fg-1 hover:text-brand-tertiary\" href=\"/application/leak-test-hole-drilling/\"><span class=\"size-2 flex-none rounded-pill bg-brand-tertiary\" aria-hidden=\"true\"></span>CCIT leak-test calibration</a></li>\n      <li class=\"border-b border-line-1\"><a class=\"flex items-baseline gap-3 py-4 text-[17px] font-medium text-fg-1 hover:text-brand-tertiary\" href=\"/application/probe-cards/\"><span class=\"size-2 flex-none rounded-pill bg-brand-tertiary\" aria-hidden=\"true\"></span>Probe card micro-hole drilling</a></li>\n      <li class=\"border-b border-line-1\"><a class=\"flex items-baseline gap-3 py-4 text-[17px] font-medium text-fg-1 hover:text-brand-tertiary\" href=\"/application/catheter-hole-drilling/\"><span class=\"size-2 flex-none rounded-pill bg-brand-tertiary\" aria-hidden=\"true\"></span>Catheter hole drilling</a></li>\n      <li class=\"border-b border-line-1\"><a class=\"flex items-baseline gap-3 py-4 text-[17px] font-medium text-fg-1 hover:text-brand-tertiary\" href=\"/application/laser-hole-drilling/\"><span class=\"size-2 flex-none rounded-pill bg-brand-tertiary\" aria-hidden=\"true\"></span>Small-hole drilling in glass and polymer vials</a></li>\n      <li class=\"border-b border-line-1\"><a class=\"flex items-baseline gap-3 py-4 text-[17px] font-medium text-fg-1 hover:text-brand-tertiary\" href=\"/application/potomac-rd-notebook-invisible-hole-backlighting-applications/\"><span class=\"size-2 flex-none rounded-pill bg-brand-tertiary\" aria-hidden=\"true\"></span>Invisible backlighting for concealed displays</a></li>\n    </ul>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-materials"
+  },
+  "elements": [
+   {
+    "id": "g7home05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 5/8 · Materials (canvas copy). The canvas leaves the image as a placeholder (\"polymer\n     films, glass and thin metal foils\"); filled with the current homepage's Kapton film photo. -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-12 py-16 lg:py-24\">\n    <img class=\"h-[320px] min-w-0 flex-[1_1_420px] rounded-lg object-cover\" src=\"/wp-content/uploads/2024/05/TS_KAP-1224x816.webp\" alt=\"Engineer holding amber Kapton polyimide film\" width=\"1224\" height=\"816\" loading=\"lazy\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-4\">\n      <h2 class=\"gf-h2\">The best parts start with the best materials</h2>\n      <p class=\"m-0 text-[17px] leading-[1.6]\">As part of the Goodfellow Group, we source from more than 170,000 materials: stainless steel, polymers, glass, adhesives, thin metal foils and Kapton® polyimide. One order covers the material and the machining.</p>\n      <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--secondary\" href=\"/materials/\">Browse Materials</a><a class=\"gf-btn gf-btn--tertiary\" href=\"https://www.goodfellow.com/usa/\">Visit Goodfellow Advanced Materials →</a></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home06c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "06-group"
+  },
+  "elements": [
+   {
+    "id": "g7home06h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 6/8 · One partner (canvas copy and Group logos; real destinations). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex max-w-[760px] flex-col gap-3\">\n      <h2 class=\"gf-h2 text-white\">One partner from raw material to tested part</h2>\n      <p class=\"gf-lede text-white/78\">Need the raw material, or test data for your part? The Goodfellow Group covers every step, through one contact.</p>\n    </div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(240px,100%),1fr))] gap-5\">\n      <a class=\"flex flex-col gap-2.5 rounded-md border border-white/16 bg-white/3 p-6 text-white hover:border-white/40\" href=\"https://www.goodfellow.com/usa/\"><img class=\"mb-1 block h-[34px] w-auto self-start\" src=\"/wp-content/uploads/gf2027/gf-advanced-materials-white.png\" alt=\"Goodfellow Advanced Materials\" width=\"154\" height=\"34\"><h3 class=\"m-0 text-[19px] font-bold text-white\">Materials From Stock</h3><p class=\"m-0 text-[15px] leading-[1.6] text-white/78\">170,000+ metals, alloys, polymers and ceramics, ready to machine.</p></a>\n      <a class=\"flex flex-col gap-2.5 rounded-md border border-white/16 bg-white/3 p-6 text-white shadow-[inset_0_4px_0_var(--color-accent)]\" href=\"/\" aria-current=\"page\"><img class=\"mb-1 block h-[34px] w-auto self-start\" src=\"/wp-content/uploads/gf2027/gfm-logo-white.png\" alt=\"Goodfellow Microfabrication\" width=\"154\" height=\"34\"><h3 class=\"m-0 text-[19px] font-bold text-white\">Precision Parts and Microfabrication</h3><p class=\"m-0 text-[15px] leading-[1.6] text-white/78\">Laser and CNC micromachining, prototype to production.</p><span class=\"mt-auto inline-flex items-center gap-2 text-[13px] font-medium text-white\"><span class=\"size-2.5 rounded-pill bg-accent\" aria-hidden=\"true\"></span>You are here</span></a>\n      <a class=\"flex flex-col gap-2.5 rounded-md border border-white/16 bg-white/3 p-6 text-white hover:border-white/40\" href=\"https://suisse-tp.ch/\"><img class=\"mb-1 block h-[34px] w-auto self-start\" src=\"/wp-content/uploads/gf2027/gf-testing-analysis-white.png\" alt=\"Goodfellow Testing &amp; Analysis\" width=\"154\" height=\"34\"><h3 class=\"m-0 text-[19px] font-bold text-white\">Testing and Analysis</h3><p class=\"m-0 text-[15px] leading-[1.6] text-white/78\">Accredited materials, surface and chemical testing for your parts.</p></a>\n      <a class=\"flex flex-col gap-2.5 rounded-md border border-white/16 bg-white/3 p-6 text-white hover:border-white/40\" href=\"https://reference-materials.goodfellow.com/\"><img class=\"mb-1 block h-[34px] w-auto self-start\" src=\"/wp-content/uploads/gf2027/gf-reference-materials-white.png\" alt=\"Goodfellow Reference Materials\" width=\"154\" height=\"34\"><h3 class=\"m-0 text-[19px] font-bold text-white\">Certified Reference Materials</h3><p class=\"m-0 text-[15px] leading-[1.6] text-white/78\">ISO 17034 reference materials to calibrate your analysis.</p></a>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home07c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "07-trusted"
+  },
+  "elements": [
+   {
+    "id": "g7home07h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 7/8 · Trusted by. The canvas names NASA, LLNL and Baxter and flags logo permissions;\n     the current homepage already shows these logos (plus Airbus), so its files are used. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-10 gap-y-6 py-12\">\n    <span class=\"text-sm text-fg-3\">Trusted by</span>\n    <img class=\"h-9 w-auto object-contain\" src=\"/wp-content/uploads/2023/08/nasa-logo-wallpaper.webp\" alt=\"NASA\" width=\"1000\" height=\"847\" loading=\"lazy\">\n    <img class=\"h-7 w-auto object-contain\" src=\"/wp-content/uploads/2023/08/LLNL-logo.webp\" alt=\"Lawrence Livermore National Laboratory\" width=\"747\" height=\"144\" loading=\"lazy\">\n    <img class=\"h-7 w-auto object-contain\" src=\"/wp-content/uploads/2023/08/Baxter-Logo-PNG-Transparent.webp\" alt=\"Baxter\" width=\"800\" height=\"178\" loading=\"lazy\">\n    <img class=\"h-6 w-auto object-contain\" src=\"/wp-content/uploads/2023/08/58ee8cab3545163ec1942ccf.webp\" alt=\"Airbus\" width=\"700\" height=\"140\" loading=\"lazy\">\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7home08c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "08-cta"
+  },
+  "elements": [
+   {
+    "id": "g7home08h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Home 8/8 · Final CTA (canvas copy). -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Have a drawing? Send it to our engineers.</h2>\n      <p class=\"gf-lede\">We will review your part and come back with a quote and lead time.</p>\n    </div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--secondary\" href=\"/contact/\">Talk to an Engineer</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,149 @@
+{
+  "run": "20261205-ds2027-golive",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "approved": "2026-12-05 by the user: make the DS 2027 pages live on wptest (recorded in SKILL.md STAGING MODE)",
+  "gates": {
+    "right_site": "pass",
+    "backup_age_h": 2.9
+  },
+  "before": {
+    "show_on_front": "page",
+    "page_on_front": "7921",
+    "pages": {
+      "7921": {
+        "status": "publish",
+        "slug": "homepage",
+        "parent": 0,
+        "title": "Homepage",
+        "link": "/"
+      },
+      "12302": {
+        "status": "publish",
+        "slug": "contact",
+        "parent": 0,
+        "title": "Contact",
+        "link": "/contact/"
+      },
+      "12525": {
+        "status": "publish",
+        "slug": "project-quote",
+        "parent": 0,
+        "title": "Request a Project Quote",
+        "link": "/project-quote/"
+      },
+      "12555": {
+        "status": "draft",
+        "slug": "home-ds2027",
+        "parent": 0,
+        "title": "Home (DS 2027 draft)",
+        "link": "/?page_id=12555"
+      },
+      "12556": {
+        "status": "draft",
+        "slug": "contact-ds2027",
+        "parent": 0,
+        "title": "Contact (DS 2027 draft)",
+        "link": "/?page_id=12556"
+      },
+      "12557": {
+        "status": "draft",
+        "slug": "project-quote-ds2027",
+        "parent": 0,
+        "title": "Request a Project Quote (DS 2027 draft)",
+        "link": "/?page_id=12557"
+      },
+      "12558": {
+        "status": "draft",
+        "slug": "thank-you",
+        "parent": 0,
+        "title": "Thank You",
+        "link": "/?page_id=12558"
+      }
+    },
+    "menu_items": [
+      {
+        "menu": "Footer Menu",
+        "item": 9943,
+        "title": "Contact",
+        "type": "post_type",
+        "object": "page",
+        "object_id": 12302,
+        "url": "/contact/"
+      },
+      {
+        "menu": "Main Menu New",
+        "item": 10391,
+        "title": "Contact",
+        "type": "post_type",
+        "object": "page",
+        "object_id": 12302,
+        "url": "/contact/"
+      },
+      {
+        "menu": "Top Menu",
+        "item": 54,
+        "title": "Contact",
+        "type": "post_type",
+        "object": "page",
+        "object_id": 12302,
+        "url": "/contact/"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "post_id": 12302,
+      "was": "publish /contact/",
+      "now": "draft contact-pre-ds2027"
+    },
+    {
+      "post_id": 12525,
+      "was": "publish /project-quote/",
+      "now": "draft project-quote-pre-ds2027"
+    },
+    {
+      "post_id": 12556,
+      "now": "publish /contact/ (title Contact)"
+    },
+    {
+      "post_id": 12557,
+      "now": "publish /project-quote/ (title Request a Project Quote)"
+    },
+    {
+      "post_id": 12558,
+      "now": "publish /thank-you/"
+    },
+    {
+      "post_id": 12555,
+      "now": "publish, title Home; page_on_front 7921 -> 12555 (7921 still published at /homepage/)"
+    },
+    {
+      "menu_items": [
+        9943,
+        10391,
+        54
+      ],
+      "change": "_menu_item_object_id 12302 -> 12556 (Footer Menu, Main Menu New, Top Menu 'Contact')"
+    },
+    {
+      "elementor_pro_theme_builder_conditions": "regenerated: the footer (12550) was missing from the cache, so Full Width pages rendered no footer; now header 12549 + footer 12550, include/general"
+    }
+  ],
+  "caches": [
+    "Elementor CSS regenerated for 12555-12558",
+    "Elementor files_manager clear_cache",
+    "WP Rocket clean domain (x2)"
+  ],
+  "verified_anonymous": {
+    "/": "200 new Home",
+    "/contact/": "200 new Contact, 2 form bundles",
+    "/project-quote/": "200 new quote, 1 form bundle",
+    "/thank-you/": "200",
+    "header_footer": "exactly 1 header + 1 footer on the 4 new pages, /about-our-group/ and /services/laser-micromachining/",
+    "old": "/?page_id=12302 and 12525 404 for visitors; /homepage/ (7921) 200",
+    "menu": "header nav Contact -> /contact/"
+  },
+  "rollback": "page_on_front 7921; 12556/12557/12558/12555 to draft; 12302 -> publish slug contact; 12525 -> publish slug project-quote; menu items 9943/10391/54 object_id 12556 -> 12302; clear caches"
+}

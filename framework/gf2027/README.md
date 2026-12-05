@@ -11,6 +11,8 @@ Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
 | `theme.css` | `@theme`: DS colours, fonts, type styles, radii, shadows → Tailwind utilities | **Generated**: `tools/build_framework.py` |
 | `base.css` | Self-hosted Poppins, element defaults, prose links, focus ring | Hand |
 | `components.css` | The canvas's shared layer (`gf-btn`, `gf-card`, `gf-grid`, `gfh-*` header, `ab-sub`, `faq-q`, `chip`, `foot-link`) on DS tokens | Hand |
+| `vendor.css` | Plugin overrides (Weglot language switcher). **Unlayered on purpose**: plugin CSS is unlayered and beats any layer. Imported last in `main.css` | Hand |
+| `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON | Hand + generated |
 | `fonts/` | Poppins 300/400/500/700 woff2 from the DS | DS |
 | `probe.html` | One-widget test page exercising every layer | Hand |
 
@@ -97,3 +99,4 @@ than being fixed here.
   `#1A71AB` (changelog 1.1) vs `#1760AC`; `bg-brand-soft` `#F2F8FC` vs `#F0F4F8`; README still
   asks for a red utility strip (the canvas uses navy) and loads Lucide from `unpkg@latest`.
 - **JetBrains Mono** is named by the DS but not shipped; mono falls back to the system stack.
+- **Form state colours.** The quote/contact artboards use four colours with no DS token (completed-step border `#9FD8B6`, success pill `#E7F5EC` / `#1F7A45`, field error `#B42318`); kept as `CANVAS_EXTRAS` in `build_framework.py`.

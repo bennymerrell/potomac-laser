@@ -1,0 +1,99 @@
+{
+  "run": "20261205-ds2027-pages",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "requested": "2026-12-05: build the home page to the Design canvas (all blocks; current homepage content/imagery where it matches), plus the contact and project-quote pages (and the thank-you page they lead to)",
+  "decisions": {
+    "forms": "wired to the real HubSpot forms per reference/HUBSPOT-FORMS.md; NO live submissions (user)",
+    "hero_image": "the design's own photo (user); licence to confirm before go-live"
+  },
+  "gates": {
+    "right_site": "pass",
+    "backup": "UpdraftPlus set 223093734e12 taken 2026-12-05 (<24h)"
+  },
+  "created": {
+    "posts": [
+      {
+        "page": "home",
+        "post_id": 12555,
+        "slug": "home-ds2027",
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/home/",
+        "data_matches": true
+      },
+      {
+        "page": "contact",
+        "post_id": 12556,
+        "slug": "contact-ds2027",
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/contact/",
+        "data_matches": true
+      },
+      {
+        "page": "quote",
+        "post_id": 12557,
+        "slug": "project-quote-ds2027",
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/quote/",
+        "data_matches": true
+      },
+      {
+        "page": "thanks",
+        "post_id": 12558,
+        "slug": "thank-you",
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/thanks/",
+        "data_matches": true
+      }
+    ],
+    "files": [
+      "wp-content/uploads/gf2027/hero-laser-cutting.jpg",
+      "wp-content/uploads/gf2027/gf-advanced-materials-white.png",
+      "wp-content/uploads/gf2027/gf-testing-analysis-white.png",
+      "wp-content/uploads/gf2027/gf-reference-materials-white.png"
+    ]
+  },
+  "modified": {
+    "windpress": [
+      "gf2027-theme.css (form-state canvas colours)",
+      "gf2027-components.css (gf-h1/h2/h3/lede, form fields, quote steps)",
+      "gf2027-vendor.css: Elementor img/link resets rolled back to the layers (revert-layer) for classed images/links in HTML widgets"
+    ],
+    "posts": [
+      {
+        "post_id": 12555,
+        "change": "materials image gets min-w-0 (flex shrink beside the copy)"
+      }
+    ]
+  },
+  "not_done": [
+    "no page published: the live homepage (7921), Contact (12302) and Project Quote (12525) are unchanged; go-live is a human step",
+    "the drafts deliberately carry no _pl_auto_page stamp: Snippet #10 would force Inter !important on their content"
+  ],
+  "forms": {
+    "contact": "54d0ec75 [Potomac] Contact Form; success -> /thank-you/ (draft 12558 until published)",
+    "quote": "9dba7d36 [Potomac] Start a Project; file via /wp-json/cnc-quote/v1/upload; Service folded into potomac_project_description",
+    "newsletter": "986597b1 [Potomac] Subscribe - Newsletter; email + lifecyclestage subscriber"
+  },
+  "verification": {
+    "method": "this Chrome had no valid wptest login (no session reached the site on the first two attempts; a later session existed but the browser still lacked the cookie), so each draft's real Elementor output was rendered server-side (get_builder_content_for_display), loaded with its post CSS into the public site in one tab, and measured; verify copies were uploaded to uploads/gf2027/verify/ and deleted afterwards",
+    "home": "8 sections; hero 56/700 white + accent word, design photo + gradient; stats navy + accent rules; 6 cards 8px + shadow-1; h2 36/700; materials image 614x320 r16 beside copy; 4 Group logos 34px; trusted logos 24-36px; you-are-here inset accent",
+    "contact": "6 sections; form + HQ + map render; offices, region/follow, newsletter, CTA",
+    "quote": "3 sections; step states match the canvas script at every stage; side progress mirrors; sent state + reset",
+    "thanks": "4 sections; 3 card images 180px; links resolve",
+    "forms_intercepted": "window.fetch stubbed in the tab, so nothing reached HubSpot or the upload endpoint. contact -> 143181153/54d0ec75: email, firstname, lastname, phone, company, potomac_message, hs_lead_status NEW, lifecyclestage lead (website dropped when empty), context pageName/pageUri/hutk; validation blocks empty + bad email. newsletter -> 986597b1: email + lifecyclestage subscriber. quote -> upload (multipart) then 9dba7d36: email, firstname, lastname, company, potomac_project_name 'Project Quote: <service>', potomac_project_description '<text>\\n\\nService: <service>', potomac_file_submission, NEW, lead; bad file type rejected",
+    "found_and_fixed": [
+      "Elementor's unlayered `.elementor img` reset overrode image heights/radii (materials photo rendered 917px tall, square)",
+      "Elementor's `.elementor a` reset removed card shadows, the accent inset bar and utility underlines"
+    ],
+    "not_checked": [
+      "phone/tablet layouts",
+      "the drafts inside the real WordPress preview (login)"
+    ]
+  }
+}

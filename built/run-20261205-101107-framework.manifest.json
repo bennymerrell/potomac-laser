@@ -232,6 +232,17 @@
       "footer_template": "unchanged: form widget kept in 12550, so live (Gravity Forms active) renders the form",
       "verified": "/ and /contact/: raw [gravityform] 0, newsletter heading present, form widget present, no fatal",
       "rollback": "deactivate snippet 19"
+    },
+    "language_switcher": {
+      "requested": "2026-12-05: country switcher in the black bar next to Help",
+      "how": "Weglot placeholder <div id=\"weglot_here\"> in header-top.html (Weglot WP renders its dropdown server-side); Weglot cloud switcher settings untouched (shared with live)",
+      "windpress": {
+        "created": "gf2027-vendor.css (unlayered plugin overrides)",
+        "modified": "main.css imports it last, outside any layer",
+        "verified": "read back MATCH"
+      },
+      "template_parts_wrapper": "changed from core/shortcode to core/html: the shortcode block ran wpautop over the expanded Elementor HTML (14 <br />, stray </p> in the header); now 0",
+      "verified": "switcher right of Help (white Poppins 13px, transparent), dropdown white/line-1/8px with 7 languages, panel inside viewport, floating wg-default switcher display:none"
     }
   }
 }

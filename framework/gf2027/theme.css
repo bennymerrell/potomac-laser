@@ -70,6 +70,10 @@
   --color-line-2: #eceff4;
   --color-line-strong: #bac2d1;
   --color-accent: #f5821f;
+  --color-success-line: #9fd8b6;
+  --color-success-soft: #e7f5ec;
+  --color-success-ink: #1f7a45;
+  --color-error-ink: #b42318;
 
   --font-*: initial;
   --font-sans: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -212,6 +216,10 @@
   --border-2: #eceff4;
   --border-strong: #bac2d1;
   --accent: #f5821f;
+  --success-line: #9fd8b6;
+  --success-soft: #e7f5ec;
+  --success-ink: #1f7a45;
+  --error-ink: #b42318;
   --sp-1: 4px;
   --sp-2: 8px;
   --sp-3: 12px;

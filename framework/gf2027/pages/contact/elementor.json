@@ -1,0 +1,206 @@
+[
+ {
+  "id": "g7cont01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7cont01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 1/6 · Hero (canvas Artboard-4na5). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-col gap-5 pt-16 pb-[72px] lg:pt-20 lg:pb-[88px]\">\n    <nav class=\"flex flex-wrap items-center gap-2 text-sm text-white/72\" aria-label=\"Breadcrumb\"><a class=\"strip-link\" href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span class=\"text-white\" aria-current=\"page\">Contact</span></nav>\n    <h1 class=\"gf-h1 max-w-[20ch] text-white\">What can we help <span class=\"text-accent\">with today?</span></h1>\n    <p class=\"gf-hero-lede\">Ask our engineers about your project or request a rapid quote. Share your requirements and we will reply within one business day with answers, feasibility and a recommended process.</p>\n    <div class=\"flex flex-wrap gap-3 pt-2\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Request a Quote →</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"tel:+14435435737\">Call 443-543-5737</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cont02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-form"
+  },
+  "elements": [
+   {
+    "id": "g7cont02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 2/6 · Form + headquarters (canvas). Submits to HubSpot \"[Potomac] Contact Form\"\n     54d0ec75 (forms/contact.js, reference/HUBSPOT-FORMS.md); on success, goes to the thank-you page\n     named in data-thanks. Map: the live Contact page's Google embed, in place of the canvas placeholder. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"flex flex-wrap items-start gap-8\">\n      <form class=\"gf-card gf-contact-form flex min-w-0 flex-[999_1_640px] flex-col gap-6 p-6 sm:p-10\" data-thanks=\"/thank-you/\" novalidate>\n        <div class=\"flex flex-col gap-2\"><h2 class=\"gf-h2 text-[28px]\">Tell us about your project</h2><p class=\"m-0 text-[15px] text-fg-3\">Required fields are marked *. Our engineers review every enquiry for manufacturability; no redesign needed to start.</p></div>\n        <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(240px,100%),1fr))] gap-x-5 gap-y-4\">\n          <label class=\"gf-label\"><span>First name <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><input class=\"gf-input\" type=\"text\" name=\"first\" required autocomplete=\"given-name\"></label>\n          <label class=\"gf-label\"><span>Last name <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><input class=\"gf-input\" type=\"text\" name=\"last\" required autocomplete=\"family-name\"></label>\n          <label class=\"gf-label\"><span>Email <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n          <label class=\"gf-label\"><span>Phone <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><input class=\"gf-input\" type=\"tel\" name=\"phone\" required autocomplete=\"tel\"></label>\n          <label class=\"gf-label\"><span>Company <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><input class=\"gf-input\" type=\"text\" name=\"company\" required autocomplete=\"organization\"></label>\n          <label class=\"gf-label\"><span>Website <span class=\"font-normal text-fg-3\">(optional)</span></span><input class=\"gf-input\" type=\"url\" name=\"website\" autocomplete=\"url\"></label>\n          <label class=\"gf-label col-span-full\"><span>Message <span class=\"gf-req\" aria-hidden=\"true\">*</span></span><textarea class=\"gf-input\" name=\"message\" rows=\"6\" required></textarea></label>\n        </div>\n        <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n        <div class=\"flex flex-wrap items-center gap-x-5 gap-y-3\"><button class=\"gf-btn gf-btn--primary\" type=\"submit\">Send Message →</button><span class=\"text-sm text-fg-3\">No commitment. We reply within 24 hours.</span></div>\n      </form>\n      <aside class=\"gf-card flex flex-[1_1_320px] flex-col gap-3.5 self-start p-7 shadow-[inset_0_4px_0_var(--color-accent)]\">\n        <h3 class=\"gf-h3\">Headquarters</h3>\n        <dl class=\"m-0 flex flex-col gap-3\">\n          <div class=\"flex flex-col gap-0.5\"><dt class=\"text-[13px] text-fg-3\">Address</dt><dd class=\"m-0 text-[15px] font-medium text-fg-1\">8920 Old Annapolis Road, Suite D<br>Columbia, MD 21045, USA</dd></div>\n          <div class=\"flex flex-col gap-0.5\"><dt class=\"text-[13px] text-fg-3\">Phone</dt><dd class=\"m-0 text-[15px] font-medium text-fg-1\"><a class=\"text-fg-1 hover:text-cta\" href=\"tel:+18008212870\">800-821-2870</a></dd></div>\n          <div class=\"flex flex-col gap-0.5\"><dt class=\"text-[13px] text-fg-3\">Email</dt><dd class=\"m-0 text-[15px] font-medium text-fg-1\"><a class=\"text-fg-1 hover:text-cta\" href=\"mailto:inq@goodfellow.com\">inq@goodfellow.com</a></dd></div>\n        </dl>\n        <iframe class=\"block h-[220px] w-full rounded-lg border-0\" title=\"Map: 8920 Old Annapolis Road, Columbia, MD\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3090.6402932601077!2d-76.82412632348026!3d39.22833447165524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7e0010a5ef70f%3A0xa2b3f22edad70d45!2s8920%20Old%20Annapolis%20Rd%20d%2C%20Columbia%2C%20MD%2021045%2C%20USA!5e0!3m2!1sen!2suk!4v1793869532459!5m2!1sen!2suk\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n      </aside>\n    </div>\n  </div>\n</section>\n<script>/* gf2027 forms/contact.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgY29udGFjdCBmb3JtIC0+IEh1YlNwb3QgIltQb3RvbWFjXSBDb250YWN0IEZvcm0iIDU0ZDBlYzc1IChmZWVkICMxOCBwcm9wZXJ0aWVzKS4gKi8KdmFyIEZPUk0gPSAiNTRkMGVjNzUtMTA2ZC00M2ViLWE0MjAtMGZmMjJlNDQ4ZTZkIiwgRk9STV9JRCA9ICJjb250YWN0X2Zvcm0iOwp2YXIgZiA9IGdmRmluZEZvcm0oIi5nZi1jb250YWN0LWZvcm0iKTsKaWYgKGYpIHsgaWYgKGYuZGF0YXNldC5nZldpcmVkKSB7IGYgPSBudWxsOyB9IGVsc2UgeyBmLmRhdGFzZXQuZ2ZXaXJlZCA9ICIxIjsgfSB9CmlmIChmKSB7CiAgdmFyIGVyckJveCA9IGYucXVlcnlTZWxlY3RvcigiLmdmLWZvcm0tZXJyb3IiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKSwgc3RhcnRlZCA9IGZhbHNlOwogIHZhciB2ID0gZnVuY3Rpb24gKG4pIHsgdmFyIGUgPSBmLmVsZW1lbnRzW25dOyByZXR1cm4gZSA/IChlLnZhbHVlIHx8ICIiKS50cmltKCkgOiAiIjsgfTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoImlucHV0IiwgZnVuY3Rpb24gKCkgeyBpZiAoIXN0YXJ0ZWQpIHsgc3RhcnRlZCA9IHRydWU7IGdmVHJhY2soRk9STV9JRCwgImxlYWRfZm9ybV9zdGFydCIpOyB9IH0pOwogIGYuYWRkRXZlbnRMaXN0ZW5lcigic3VibWl0IiwgYXN5bmMgZnVuY3Rpb24gKGV2KSB7CiAgICBldi5wcmV2ZW50RGVmYXVsdCgpOyBnZkhpZGVFcnJvcihlcnJCb3gpOwogICAgdmFyIGQgPSB7IGVtYWlsOiB2KCJlbWFpbCIpLCBmaXJzdG5hbWU6IHYoImZpcnN0IiksIGxhc3RuYW1lOiB2KCJsYXN0IiksIHBob25lOiB2KCJwaG9uZSIpLCBjb21wYW55OiB2KCJjb21wYW55IiksIHdlYnNpdGU6IHYoIndlYnNpdGUiKSwgcG90b21hY19tZXNzYWdlOiB2KCJtZXNzYWdlIikgfTsKICAgIGlmICghZC5maXJzdG5hbWUgfHwgIWQubGFzdG5hbWUgfHwgIWQuZW1haWwgfHwgIWQucGhvbmUgfHwgIWQuY29tcGFueSB8fCAhZC5wb3RvbWFjX21lc3NhZ2UpIHsKICAgICAgZ2ZTaG93RXJyb3IoZXJyQm94LCAiUGxlYXNlIGZpbGwgaW4gZXZlcnkgZmllbGQgbWFya2VkICouIik7IGdmVHJhY2soRk9STV9JRCwgImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCB7IGVycm9yOiAidmFsaWRhdGlvbiIgfSk7IHJldHVybjsKICAgIH0KICAgIGlmICghZ2ZFbWFpbE9rKGQuZW1haWwpKSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIlRoYXQgZW1haWwgYWRkcmVzcyBkb2VzIG5vdCBsb29rIHJpZ2h0LiBQbGVhc2UgY2hlY2sgaXQuIik7IGdmVHJhY2soRk9STV9JRCwgImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCB7IGVycm9yOiAiZW1haWwiIH0pOyByZXR1cm47IH0KICAgIGQuaHNfbGVhZF9zdGF0dXMgPSAiTkVXIjsgZC5saWZlY3ljbGVzdGFnZSA9ICJsZWFkIjsKICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIGQsIHRydWUpOwogICAgICBpZiAoci5vaykgeyB2YXIgdG8gPSBmLmdldEF0dHJpYnV0ZSgiZGF0YS10aGFua3MiKTsgaWYgKHRvKSB7IGxvY2F0aW9uLmhyZWYgPSB0bzsgcmV0dXJuOyB9IGYucmVzZXQoKTsgfQogICAgICBlbHNlIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiV2UgY291bGQgbm90IHNlbmQgdGhhdCBqdXN0IG5vdy4gUGxlYXNlIHRyeSBhZ2Fpbiwgb3IgZW1haWwgaW5xQGdvb2RmZWxsb3cuY29tLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzZW5kIHRoYXQganVzdCBub3cuIFBsZWFzZSBjaGVjayB5b3VyIGNvbm5lY3Rpb24sIG9yIGVtYWlsIGlucUBnb29kZmVsbG93LmNvbS4iKTsgfQogICAgYnRuLmRpc2FibGVkID0gZmFsc2U7CiAgfSk7Cn0KCn0pKCk7'))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cont03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-offices"
+  },
+  "elements": [
+   {
+    "id": "g7cont03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 3/6 · Global offices (canvas copy). -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex max-w-[720px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Our global offices</h2>\n      <p class=\"gf-lede\">Part of the Goodfellow Group, with materials, microfabrication and analytics support across the US, Europe and Asia.</p>\n    </div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(220px,100%),1fr))] gap-6\">\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Cambridge</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Ermine Business Park, Huntingdon, Cambs, PE29 6WR, England</p><a class=\"mt-auto font-medium text-cta\" href=\"tel:+441480424800\">+44 (0) 1480 424800</a></div>\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Pittsburgh</h3><p class=\"m-0 text-[15px] leading-[1.6]\">301 Grant Street, Suite 270, Pittsburgh, PA 15219, USA</p><a class=\"mt-auto font-medium text-cta\" href=\"tel:+18008212870\">+1-800-821-2870</a></div>\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Hamburg</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Alstertwiete 3, D-20099, Hamburg, Germany</p><a class=\"mt-auto font-medium text-cta\" href=\"tel:+498001000579\">+49 (0) 800 1000 579</a></div>\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Lille</h3><p class=\"m-0 text-[15px] leading-[1.6]\">229 rue Solférino, 59000, Lille, France</p><a class=\"mt-auto font-medium text-cta\" href=\"tel:+33800917241\">+33 (0) 800 91 72 41</a></div>\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Shanghai</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Room 803, No. 568 Hengfeng Road, Jing'an District, Shanghai, 200070, China</p><a class=\"mt-auto font-medium text-cta\" href=\"tel:+862152997072\">+86 (0) 21-5299 7072</a></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cont04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-region-follow"
+  },
+  "elements": [
+   {
+    "id": "g7cont04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 4/6 · Region + follow (canvas copy; social URLs from the old footer). -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(400px,100%),1fr))] gap-6\">\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Can't find your region?</h3><p class=\"m-0 text-[15px] leading-[1.6]\">The Goodfellow Group serves more than 111 countries. Contact our Baltimore team and we will route your enquiry.</p><a class=\"gf-btn gf-btn--tertiary mt-auto self-start\" href=\"mailto:inq@goodfellow.com\">Email the Team →</a></div>\n      <div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Follow us</h3><div class=\"flex flex-wrap gap-x-5 gap-y-2 font-medium\"><a class=\"text-cta hover:text-cta-active\" href=\"https://www.linkedin.com/company/potomac-photonics/\">LinkedIn</a><a class=\"text-cta hover:text-cta-active\" href=\"https://www.instagram.com/potomacphotonic/\">Instagram</a><a class=\"text-cta hover:text-cta-active\" href=\"https://www.facebook.com/potomacphotonics\">Facebook</a><a class=\"text-cta hover:text-cta-active\" href=\"https://twitter.com/PotomacPhotonic\">X</a></div></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cont05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7cont05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 5/6 · Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cont06c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "06-cta"
+  },
+  "elements": [
+   {
+    "id": "g7cont06h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Contact 6/6 · Closing CTA (canvas copy). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\">\n      <h2 class=\"gf-h2 text-white\">Have a drawing ready?</h2>\n      <p class=\"gf-lede max-w-[60ch] text-white/78\">Send it straight to our engineers for a quote and a recommended process.</p>\n    </div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"tel:+14435435737\">Call 443-543-5737</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]
