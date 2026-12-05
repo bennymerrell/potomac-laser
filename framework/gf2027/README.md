@@ -62,7 +62,21 @@ worktree (the only checkout whose `.mcp.json` reaches wptest). Record everything
    and one service page: the old styling is expected to break (preflight on, old tokens
    gone); list what broke for the rebuild.
 
-**Rollback:** restore the entries from `rollback-windpress.json` with `Volume::save_entries`,
+### Follow-up run (approved 2026-12-05)
+
+9. **siteurl.** Record the current `siteurl`, set it to `home` (`https://wptest.potomac-laser.com`),
+   read it back. Fixes the wp-admin reauth loop and draft previews.
+10. **Unload the old styling.** Find the theme stylesheet's handle on a front-end page, then add
+    ONE active Code Snippet, `gf2027 staging: unload theme + global styles` (front-end scope,
+    host-guarded to wptest), dequeuing that handle and `global-styles`. Clear WP Rocket and
+    Elementor caches; re-run the probe checks: buttons, h1, links and the FAQ toggle must now
+    resolve to DS values.
+
+Volume entries live flat in the WindPress root (`gf2027-theme.css` etc.): wptest runs on a
+Windows host, where subfolder entries come back as `gf2027\x.css` and `./gf2027/x.css`
+imports fail, breaking the whole compile.
+
+**Rollback:** disable the snippet and restore the old `siteurl` from the manifest; restore the entries from `rollback-windpress.json` with `Volume::save_entries`,
 clear the same caches, trash the probe page. The fonts can stay.
 
 ## Design vs design system

@@ -16,10 +16,13 @@ pre-extracted section fragments, then writing them through the Novamira WordPres
   (`www.potomac-laser.com`, server `novamira-potomac-laser-co`) and **`staging` → staging**
   (`wptest.potomac-laser.com`, server `novamira-potomac-laser-staging`). A branch belongs to
   the line it descends from.
-- **Transport:** `mcp__<server>__mcp-adapter-execute-ability`, where `<server>` is what
-  `tools/site_target.py` prints for this checkout (its `tool` field) — never assume the live
-  name. Each checkout's gitignored `.mcp.json` holds ONLY its own line's server.
-  (`novamira/execute-php`, `novamira/create-upload-link`, `novamira/elementor-*`).
+- **Transport:** whichever route `tools/site_target.py` prints for this checkout — never
+  assume the live one. **MCP** (its `mcp.tool`): `mcp__<server>__mcp-adapter-execute-ability`;
+  each checkout's gitignored `.mcp.json` holds ONLY its own line's server. **CLI** (its
+  `cli.command`): `novamira --site <profile> run <ability> --input <file> --json`, always with
+  that `--site`, after `novamira guide get core` and `describe <ability>`; CLI profiles are
+  machine-wide, so the resolver refuses staging work while a live profile exists.
+  Same abilities either way (`novamira/execute-php`, `novamira/create-upload-link`, `novamira/elementor-*`).
   **Subagents cannot use these tools — they are auto-denied. Build from the main session.**
 - **Fragment library:** `reference/snippets/<pattern>.json` (10 tokenised sections) with a
   sibling `<pattern>.legend.json` per fragment. `reference/PATTERNS.md` documents each
@@ -69,10 +72,32 @@ framework (`framework/gf2027/README.md`) and nothing else:
   `\Elementor\Plugin::$instance->files_manager->clear_cache()`, `rocket_clean_domain()`.
 - **Sitewide styling changes** made through those WindPress entries — never by editing theme
   or plugin files.
+- **`siteurl` set to match `home`** (`https://wptest.potomac-laser.com`), and nothing else in that
+  row's neighbourhood: an `http://` siteurl under an `https://` home breaks wp-admin logins
+  (reauth loop) and draft previews. Snapshot the old value in the manifest first. (Approved
+  2026-12-05.)
+- **Activating the Code Snippets plugin** (installed but inactive on staging), which also starts
+  every snippet already marked active in `wp_snippets` (copied from live), so staging matches
+  live. Record `active_plugins` before and after, and check the front end and wp-admin answer
+  200 with no fatal right after. (Approved 2026-12-05.)
+- **Elementor Theme Builder header and footer** for the DS 2027 rebuild: one `elementor_library`
+  header and one footer template, display condition "Entire Site", nav from the existing
+  "Main Menu New" menu through Elementor's Nav Menu widget; the footer keeps the old footer's
+  links and items (newsletter form, menu columns, address, phone, email, social, copyright)
+  restyled to the design. If the block theme does not render Theme Builder locations, the
+  header/footer template parts may each be replaced by a single Elementor template shortcode,
+  after their current content is saved in the manifest. (Approved 2026-12-05.)
+- **One Code Snippet, `gf2027 staging: unload theme + global styles`**, front-end scope, that
+  dequeues the theme stylesheet and WordPress global styles so the DS 2027 layers are not
+  overridden (Tailwind v4 output is layered; those sheets are unlayered and always win). Its
+  first line returns unless the host is `wptest.potomac-laser.com`, so a copied database can
+  never apply it to live. Disable it, never edit theme files. (Approved 2026-12-05.)
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
-widgets, Kit 11259, any `wp_options` row other than WindPress's and the caches', modifying a
-post this run did not create, and publishing. §0's backup gate runs first, as on live. Carrying
+widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and
+`active_plugins` (Code Snippets only) as above, editing or deleting any existing Code Snippet,
+modifying a post this run did not create (the two template parts aside, as above), and
+publishing pages. Theme Builder header/footer templates are published, as Theme Builder needs. §0's backup gate runs first, as on live. Carrying
 the framework to live is a separate, human-approved go-live, never part of a run.
 
 ## 0. Pre-flight gates — before ANY write in a run
@@ -111,11 +136,12 @@ the framework to live is a separate, human-approved go-live, never part of a run
       pass. `updraft_retain_db=5`, so every backup this gate takes rotates one older set
       out; frequent runs shorten the recovery window (see AUDIT.md B1).
 - [ ] [gate] **Right site for this branch.** Run `tools/site_target.py`; it must exit 0 (it
-      refuses a checkout whose `.mcp.json` lacks this line's server, also configures the other
-      line's server, or points it at the wrong host). Then read `home_url()` through the
-      server it names and run `tools/site_target.py --home <that url>`; a non-zero exit means
-      the connection reaches the wrong site — abort the run before any write. Record the
-      line, server and `home_url()` in the run manifest.
+      refuses no route to this line's site, an `.mcp.json` that configures the other line's
+      server or points this one at the wrong host, and — on staging — any CLI profile for the
+      live host). Then read `home_url()` through the route you will use and run
+      `tools/site_target.py --home <that url>`; a non-zero exit means the connection reaches
+      the wrong site — abort the run before any write. Record the line, route and `home_url()`
+      in the run manifest.
 - [ ] [gate] Confirm the Novamira server in use is the one resolved above, and that no
       localhost/dev server is **reachable** — a configured-but-unreachable entry in `.mcp.json`
       is fine and must not block the run; a dev server that actually answers means the run could

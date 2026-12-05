@@ -1,0 +1,223 @@
+{
+  "run": "20261205-101107-framework",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": {
+    "cli": "novamira --site wptest.potomac-laser.com",
+    "mcp": null
+  },
+  "gates": {
+    "right_site": {
+      "home_url": "https://wptest.potomac-laser.com",
+      "result": "pass"
+    },
+    "backup": {
+      "plugin": "UpdraftPlus 2.26.16.26",
+      "set_ts": 1796465507,
+      "nonce": "223093734e12",
+      "file": "backup_2026-12-05-0511_Potomac_Laser_223093734e12-db.gz",
+      "db_bytes": 22423490,
+      "success": 1,
+      "errors": [],
+      "storage": "local only (updraft_service unset on staging)"
+    }
+  },
+  "rollback": "built/run-20261205-101107-framework.rollback-windpress.json",
+  "created": {
+    "files": [
+      "wp-content/uploads/gf2027/fonts/Poppins-Regular.woff2",
+      "wp-content/uploads/gf2027/fonts/Poppins-Light.woff2",
+      "wp-content/uploads/gf2027/fonts/Poppins-Medium.woff2",
+      "wp-content/uploads/gf2027/fonts/Poppins-Bold.woff2"
+    ],
+    "windpress_entries": [
+      "gf2027-theme.css",
+      "gf2027-base.css",
+      "gf2027-components.css"
+    ],
+    "posts": [
+      {
+        "post_id": 12548,
+        "type": "page",
+        "status": "draft",
+        "slug": "pl-auto-framework-probe",
+        "title": "pl-auto Framework probe (DS 2027)",
+        "content": "framework/gf2027/probe.html in one Elementor html widget",
+        "elementor_invalidation": [
+          "_elementor_element_cache deleted",
+          "_elementor_css deleted",
+          "Post CSS regenerated",
+          "rocket_clean_post"
+        ]
+      }
+    ],
+    "files_note": "uploaded via novamira/create-upload-link; endpoint answered HTTP 500 (HTML) on each PUT but every file landed, served 200 font/woff2, bytes identical to framework/gf2027/fonts/",
+    "windpress_entries_removed": [
+      {
+        "paths": [
+          "gf2027\\theme.css",
+          "gf2027\\base.css",
+          "gf2027\\components.css",
+          "gf2027/ (empty dir)"
+        ],
+        "why": "first write used a subfolder; on this Windows host the VFS keys come back as '/gf2027\\\\x.css', so './gf2027/x.css' imports failed"
+      }
+    ]
+  },
+  "modified": {
+    "windpress_entries": [
+      {
+        "path": "main.css",
+        "before_signature": "c642d6449e",
+        "before": "see rollback file",
+        "after": "@layer theme, base, components, utilities;\n\n@import \"tailwindcss/theme.css\" layer(theme) theme(static);\n@import \"tailwindcss/preflight.css\" layer(base);\n@import \"tailwindcss/utilities.css\" layer(utilities);\n\n/* Goodfellow DS 2027 framework: framework/gf2027/ in the repo (staging line).\n   Flat file names: the volume is on a Windows host, where subfolder paths do not resolve.\n   brand.css (old orange/Inter tokens) is no longer imported; kept for rollback. */\n@import \"./gf2027-theme.css\";\n@import \"./gf2027-base.css\";\n@import \"./gf2027-components.css\";\n@import \"./wizard.css\";\n"
+      }
+    ]
+  },
+  "caches_cleared": [
+    {
+      "what": "Elementor files_manager->clear_cache()",
+      "result": "ok"
+    },
+    {
+      "what": "WP Rocket clear-website-cache",
+      "result": "ok"
+    },
+    {
+      "what": "WindPress compiled cache",
+      "result": "none present: staging compiles in the browser (cache dir holds only theme.json)"
+    }
+  ],
+  "verification": {
+    "entries_readback": "theme/base/components/main.css match sent bytes; brand.css and wizard.css unchanged",
+    "fonts": "4 files 200 font/woff2, bytes identical",
+    "compile_public": "pass (homepage, logged out)",
+    "body_font": "still Inter: theme style.min.css v1.6.1 and WP global-styles set body font UNLAYERED, which beats Tailwind's @layer base; framework cannot take over until those are dequeued",
+    "probe_page": "draft 12548 not viewable: wptest login does not stick (siteurl http://, home https:// -> wp-admin reauth loop in every browser). Probe checked instead by inserting probe.html into the public homepage DOM in one Chrome tab (client-side only, nothing written)",
+    "upload_endpoint": "novamira upload returned HTTP 500 HTML after each successful PUT; bad-token requests get a clean 401",
+    "probe_results": {
+      "pass": [
+        "Poppins 400/500/700 load when used",
+        "text-display-1 56px / 61.6px / -1.12px / 600",
+        "text-h2 28px / 33.6px / 600",
+        "text-stat-num 48px 700 navy",
+        "gf-card border #dce1ea, 8px, shadow-1",
+        "rounded-lg 16px on bg-brand-soft #f0f4f8",
+        "chip selected navy, pill",
+        "gf-grid and footer #0b1a2c, accent rule #f5821f",
+        "code on bg-sunken"
+      ],
+      "fail": {
+        "gf-btn--primary": "transparent background, orange text: theme style.min.css `a{background-color:transparent}` and global-styles `a:where(:not(.wp-element-button)){color;font-size;font-weight}`",
+        "h1 (text-display-1 text-white)": "Inter, #243854: global-styles `h1{font-family;color}` beats even the text-white utility",
+        "prose link": "orange: global-styles link colour",
+        "faq-q": "16px not 18px: style.min.css `button{font-size:100%}`"
+      },
+      "cause": "Tailwind v4 output is layered; WordPress global styles and the theme stylesheet are unlayered and win regardless of specificity"
+    }
+  },
+  "incident": {
+    "what": "Tailwind compile failed sitewide on staging: 'Cannot find stylesheet ./gf2027/base.css on the Simple File System'",
+    "cause": "subfolder volume paths stored with backslashes on the Windows host",
+    "window": "from the first entry save until the flat-name save, roughly 10 minutes; staging only",
+    "fix": "flat entry names in the volume root, main.css repointed, broken entries deleted, WP Rocket cleared",
+    "verified": "plain homepage: VFS lists only flat entries, windpress-cached-inline-css compiled (~24KB), --color-cta resolves to #1760ac"
+  },
+  "follow_up": {
+    "approved": "2026-12-05 by the user: siteurl fix + unload theme/global styles via one Code Snippet",
+    "gates": {
+      "right_site": "pass",
+      "backup_age_h": 0.46
+    },
+    "siteurl": {
+      "before": "http://wptest.potomac-laser.com",
+      "after": "https://wptest.potomac-laser.com",
+      "verified": "read back; novamira doctor pass; wp-login 200; home 200"
+    },
+    "theme_unload": {
+      "status": "done",
+      "snippet_id": 18,
+      "name": "gf2027 staging: unload theme + global styles",
+      "scope": "front-end",
+      "host_guard": "wptest.potomac-laser.com",
+      "dequeues": [
+        "dinkuminteractive-style",
+        "global-styles (+ footer re-enqueue removed)"
+      ],
+      "verified": "fresh homepage HTML: dinkuminteractive-style-css 0, global-styles-inline-css 0, windpress present; caches: WP Rocket + Elementor cleared",
+      "rollback": "deactivate snippet 18"
+    },
+    "approved_2": "2026-12-05 by the user: activate Code Snippets (not an mu-plugin); header/footer via Elementor Theme Builder; nav from Main Menu New",
+    "code_snippets_activation": {
+      "active_plugins_before": 20,
+      "after": 21,
+      "added": [
+        "code-snippets/code-snippets.php"
+      ],
+      "removed": [],
+      "now_running": "every snippet marked active in wp_snippets (ids 5,8,9,10,12,13,14,15,16,17: copied from live)",
+      "health": "home, wp-login, /contact/, /services/ 200 with no fatal text; novamira doctor pass",
+      "php_warnings": "rmdir(): Directory not empty x131 during activation (wp-admin filesystem), suppressed"
+    }
+  },
+  "header_footer": {
+    "requested": "2026-12-05: rebuild header/footer to the canvas; footer keeps the old footer's links and items, restyled",
+    "method": "Elementor Theme Builder templates rendered through the block theme's template parts (Elementor Pro 4.4 only hooks get_header/get_footer, which block themes never call)",
+    "created": {
+      "files": [
+        "wp-content/uploads/gf2027/gfm-logo.png",
+        "wp-content/uploads/gf2027/gfm-logo-white.png"
+      ],
+      "posts": [
+        {
+          "post_id": 12549,
+          "type": "elementor_library",
+          "template": "header",
+          "status": "publish",
+          "conditions": [
+            "include/general"
+          ],
+          "source": "framework/gf2027/header-footer/header.json"
+        },
+        {
+          "post_id": 12550,
+          "type": "elementor_library",
+          "template": "footer",
+          "status": "publish",
+          "conditions": [
+            "include/general"
+          ],
+          "source": "framework/gf2027/header-footer/footer.json"
+        }
+      ]
+    },
+    "modified": {
+      "template_parts": [
+        {
+          "post_id": 11276,
+          "slug": "header",
+          "now": "[elementor-template id=\"12549\"] in a shortcode block"
+        },
+        {
+          "post_id": 10651,
+          "slug": "footer",
+          "now": "[elementor-template id=\"12550\"] in a shortcode block"
+        }
+      ],
+      "rollback": "built/run-20261205-101107-framework.rollback-template-parts.json",
+      "windpress": "gf2027-components.css updated (gfh-hd--top, sticky header wrapper, foot-social); read back MATCH"
+    },
+    "nav": "Elementor Nav Menu widget bound to 'main-menu-new' (dynamic, editable in Appearance > Menus)",
+    "verified": {
+      "destinations": "all 23 header/footer URLs 200",
+      "render": "header + footer on / and /contact/, old header-holder / foo-top gone, no fatal",
+      "measurements": "nav aligned to logo (208px), location item at right content edge (1580 vs 1584); nav Poppins 14/600 fg-1, pad 12/14; dropdown white, line-1 border, 8px, canvas shadow, 7 About items; CTA cta/on-brand; footer #0b1a2c, 3px #f5821f rule, links white/78 14px, headings white 16px, social 44px; newsletter band brand-soft",
+      "not_checked": "phone/tablet layout; real-mouse dropdown hover (opened via SmartMenus API in the check)"
+    },
+    "open_issues": [
+      "Newsletter band shows the raw [gravityform ...] shortcode: Gravity Forms + add-ons are INACTIVE on staging (Novamira's site summary lists them active). Renders on live, where Gravity Forms is active.",
+      "Header location reads 'Baltimore, MD, USA' (canvas copy); the old footer's address is Columbia, MD.",
+      "Send a Drawing and Request a Quote both go to /project-quote/ (canvas has one form artboard for both)."
+    ]
+  }
+}

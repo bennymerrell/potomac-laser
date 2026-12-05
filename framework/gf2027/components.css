@@ -100,6 +100,21 @@
     .gfh .gfh-navright { display: none; }
   }
 
+  /* Header as built in Elementor: the top part (utility bar + logo row) is one HTML widget and
+     the nav row is an Elementor container, so the top part carries no bottom border. */
+  .gfh .gfh-hd--top { border-bottom: 0; }
+  /* The block theme wraps the header template part in <header class="wp-block-template-part">:
+     stick it so the utility bar (36px + 1px border) scrolls away and the header stays. */
+  .wp-site-blocks > header.wp-block-template-part:has(.gfh) { position: sticky; top: -37px; z-index: 50; }
+
+  /* Footer social icon button (old footer item, design styling). */
+  .foot-social {
+    display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+    border-radius: var(--radius-md); border: 1px solid rgb(255 255 255 / .16); color: rgb(255 255 255 / .78);
+    transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  }
+  .foot-social:hover { color: var(--color-white); border-color: rgb(255 255 255 / .4); }
+
   /* ---------- About sub-navigation ---------- */
   .ab-sub { display: flex; gap: 4px; overflow-x: auto; }
   .ab-sub a { display: inline-flex; align-items: center; min-height: 56px; padding: 0 16px; font-size: 14px; font-weight: 500; color: var(--color-fg-2); white-space: nowrap; border-bottom: 2px solid transparent; text-decoration: none; }
