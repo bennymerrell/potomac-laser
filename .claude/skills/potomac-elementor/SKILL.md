@@ -125,6 +125,11 @@ framework (`framework/gf2027/README.md`) and nothing else:
   Re-parent only the other children of 12277 (78, 398, 595, 1624, 11235, 11290, 11321) to 12593
   and of 12300 (2251) to 12597, so their URLs stay the same; nothing else on them changes.
   Snapshot every value first; repoint a menu item only if it targets a replaced page by ID.
+- **DS 2027 project gallery go-live on wptest** (approved 2026-12-06): publish draft 12627 at the
+  slug, parent, menu order and title of the gallery page it replaces (12357), copying its featured
+  image and SEO meta; move 12357 to draft with a `-pre-ds2027` slug, kept for rollback. The
+  `work` post type keeps its own `project-gallery` rewrite; nothing on it changes. Snapshot every
+  value first; repoint a menu item only if it targets 12357 by ID.
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and

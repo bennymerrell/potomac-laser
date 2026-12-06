@@ -1,0 +1,75 @@
+{
+ "run": "20261206-ds2027-gallery-golive",
+ "line": "staging",
+ "site": "https://wptest.potomac-laser.com",
+ "route": "novamira --site wptest.potomac-laser.com",
+ "approved": "2026-12-06 by the user: make the gallery live on wptest (recorded in SKILL.md STAGING MODE)",
+ "gates": {
+  "right_site": "pass",
+  "backup_age_h": 23.39,
+  "last_backup_success": true
+ },
+ "before": {
+  "new": {
+   "status": "draft",
+   "slug": "project-gallery-ds2027",
+   "parent": 0,
+   "order": 0,
+   "title": "Project Gallery",
+   "link": "/?page_id=12627",
+   "meta": {
+    "_wp_page_template": "elementor_header_footer",
+    "_gf2027_replaces": "12357"
+   }
+  },
+  "old": {
+   "status": "publish",
+   "slug": "project-gallery",
+   "parent": 0,
+   "order": 0,
+   "title": "Project Gallery",
+   "link": "/project-gallery/",
+   "meta": {
+    "_wp_page_template": "default"
+   }
+  },
+  "children": [],
+  "menu_items": [
+   {
+    "menu": "Main Menu New",
+    "item": 10389,
+    "title": "Gallery",
+    "url": "/project-gallery/"
+   },
+   {
+    "menu": "Old Footer menu",
+    "item": 7961,
+    "title": "Project Gallery",
+    "url": "/project-gallery/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 3162,
+    "title": "Gallery",
+    "url": "/project-gallery/"
+   }
+  ]
+ },
+ "result": {
+  "new": "publish /project-gallery/ seo0",
+  "old": "draft project-gallery-pre-ds2027",
+  "menu": {
+   "3162": "12627",
+   "7961": "12627",
+   "10389": "12627"
+  }
+ },
+ "carried_over": "slug, parent, menu_order, title (the old page had no featured image or SEO meta)",
+ "caches": [
+  "Elementor CSS regenerated for 12627",
+  "Elementor files_manager clear_cache",
+  "WP Rocket clean domain"
+ ],
+ "verified_anonymous": "/project-gallery/ 200 with page-id-12627, one header, one footer, one h1, no raw shortcodes, gallery bundle present; project pages (/project-gallery/thin-metal-foils/) still 200; old ?page_id=12357 404; homepage links to /project-gallery/. Chrome: h1 56px, 18 -> Load More 36, Kapton 3 of 3, All 18 of 54, no broken images, no overflow, sticky header, nav marks Gallery.",
+ "rollback": "12627 -> draft slug project-gallery-ds2027; 12357 -> publish slug project-gallery; menu items 10389, 7961, 3162 -> object_id 12357"
+}
