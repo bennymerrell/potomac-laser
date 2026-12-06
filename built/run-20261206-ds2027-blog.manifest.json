@@ -1,0 +1,46 @@
+{
+  "run": "20261206-ds2027-blog",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "requested": "2026-12-06: blog index and articles to the Design canvas (page Blog: Artboard-k14m, BlogArticle)",
+  "approved": "2026-12-06 by the user: one new wptest-only Code Snippet overriding the earlier blog design without editing it; newsletter email only (no company field, no captcha placeholder)",
+  "found": {
+    "blog": "CPT blog (238 published) + blog_category (Company 175, Industry 174, Articles 137, 3D Printing 115, Potomac Photonics 24, R&D/PPT 13) + blog_tag; index = [pl_blog_index] on page 13; articles via template_include to novamira-drafts/pl-blog-single.php; both from Snippet #16 (novamira-drafts/pl-blog-design.php) + blog.css",
+    "regression_from_2026_12_05": "since the header/footer template parts became Elementor template shortcodes, every blog article printed the raw [elementor-template] text instead of a header and footer (block_header_area() does not expand shortcodes); fixed for articles by this run",
+    "sticky_gap": "Full Width pages (/, /contact/, /project-quote/, /thank-you/) print the Elementor header straight into <body>, so the sticky rule never matched; fixed"
+  },
+  "created": {
+    "snippet": {
+      "id": 20,
+      "name": "gf2027 staging: DS 2027 blog design",
+      "scope": "front-end",
+      "host_guard": "wptest.potomac-laser.com",
+      "code": "framework/gf2027/blog/gf-blog.php minus <?php",
+      "rollback": "deactivate snippet 20"
+    },
+    "files": [
+      "wp-content/uploads/gf2027/blog/gf-newsletter.js"
+    ]
+  },
+  "modified": {
+    "windpress": [
+      "gf2027-components.css: .gf-prose article body, .gf-pagination, sticky rule for body > header.elementor-location-header"
+    ],
+    "cache": "uploads/windpress/cache/tailwind.css rebuilt (build_cache.py with gf-blog.php in the scan), 50,063 B; WP Rocket minified copy deleted after each install"
+  },
+  "notes": [
+    "snippet 20 was briefly deactivated by save_snippet() when its code was updated; reactivated within the run",
+    "Novamira refuses PHP files outside its sandbox, so the renderer lives in the snippet (no PHP deployed)"
+  ],
+  "verified": {
+    "urls": "/blog/, ?blog_cat=industry|3d-printing, ?bpage=2, 3 articles: new design, 1 header + 1 footer, no raw shortcode, no fatal; /, /contact/ unaffected",
+    "index": "hero 56px; featured card image 737x400 + Featured pill; 7 chips (All + 6 categories, active navy); 9 cards (180px image, 19px title); pagination 1 2 \u2026 27 Next, current navy; newsletter wired; old blog.css not loaded",
+    "article": "h1 52/1.08; breadcrumb Home/Blog/<category>; initials avatar accent; hero image 1376x560 r16; body column 1232 (1056 text) 17/1.75, h2 32px, links CTA blue, content images r8; Filed under + Back to Blog; CTA card r16; 3 related cards",
+    "sticky": "home: header top -37px after scrolling 1500px (utility bar scrolled away, nav pinned)"
+  },
+  "not_done": [
+    "the canvas article's bespoke body blocks (hero highlight chips, numbered subsections, comparison cards, diagram) belong to post 12540's content, not the template",
+    "phone/tablet layouts not checked"
+  ]
+}

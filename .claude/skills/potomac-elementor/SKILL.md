@@ -102,6 +102,12 @@ framework (`framework/gf2027/README.md`) and nothing else:
   shortcode so the footer's newsletter form shows nothing instead of raw shortcode text. The
   footer template keeps its form widget, so live (Gravity Forms active) still renders the form.
   (Approved 2026-12-05.)
+- **One Code Snippet, `gf2027 staging: DS 2027 blog design`** (approved by the user
+  2026-12-06): wptest-only; its code is `framework/gf2027/blog/gf-blog.php` (Novamira writes PHP
+  only to its sandbox, so no PHP file is deployed). It re-registers `[pl_blog_index]`, renders
+  `blog` articles at `template_redirect` and dequeues the old `pl-blog` stylesheet. Snippet #16
+  and the novamira-drafts blog files stay untouched; deactivating this snippet restores the old
+  blog. Its one support file is `uploads/gf2027/blog/gf-newsletter.js`.
 - **DS 2027 page go-live on wptest** (approved 2026-12-05): publish drafts 12555-12558; move the
   pages they replace (Contact 12302, Project Quote 12525) to draft with a `-pre-ds2027` slug, kept
   for rollback; set `page_on_front` to 12555 (old homepage 7921 untouched). Snapshot every value
@@ -109,7 +115,7 @@ framework (`framework/gf2027/README.md`) and nothing else:
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and
-`active_plugins` (Code Snippets only) as above, any Code Snippet other than the two above,
+`active_plugins` (Code Snippets only) as above, any Code Snippet other than the three above,
 editing or deleting any snippet that existed before them,
 modifying a post this run did not create (the two template parts aside, as above), and
 publishing pages. Theme Builder header/footer templates are published, as Theme Builder needs. §0's backup gate runs first, as on live. Carrying

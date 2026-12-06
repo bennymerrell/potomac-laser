@@ -13,6 +13,9 @@ Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
 | `components.css` | The canvas's shared layer (`gf-btn`, `gf-card`, `gf-grid`, `gfh-*` header, `ab-sub`, `faq-q`, `chip`, `foot-link`) on DS tokens | Hand |
 | `vendor.css` | Plugin overrides (Weglot language switcher). **Unlayered on purpose**: plugin CSS is unlayered and beats any layer. Imported last in `main.css` | Hand |
 | `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON | Hand + generated |
+| `pages/` | Home, Contact, Project Quote, Thank You sections + form scripts; `build_pages.py` assembles Elementor JSON | Hand + generated |
+| `blog/` | `gf-blog.php` (the code of Code Snippet 20: blog index + article template) and `gf-newsletter.js` (built from `pages/forms/`) | Hand + generated |
+| `build_cache.py` | Compiles WindPress's cached front-end CSS (see below) | Hand |
 | `fonts/` | Poppins 300/400/500/700 woff2 from the DS | DS |
 | `probe.html` | One-widget test page exercising every layer | Hand |
 
@@ -96,8 +99,11 @@ the live compiler. **Rebuild after any volume-entry change or any new Tailwind c
 3. `python3 framework/gf2027/build_cache.py entries.json content.txt <out>`; deterministic, and
    check that every class in `pages/` and `header-footer/` is present.
 4. Upload `<out>/tailwind.css` to `wp-content/uploads/windpress/cache/tailwind.css`
-   (create-upload-link, `overwrite: true`), compare bytes, then clear WP Rocket: it serves a
-   minified copy from `wp-content/cache/min/`.
+   (create-upload-link, `overwrite: true`), compare bytes, then clear WP Rocket **including its
+   minified assets** (`rocket_clean_minify('css')` then `rocket_clean_domain()`): pages link a
+   minified copy under `wp-content/cache/min/`, and "clear website cache" alone keeps serving the
+   old copy; if `wp-content/cache/min/1/wp-content/uploads/windpress/` survives that, delete it
+   (novamira/delete-file): Rocket rebuilds it from the current file.
 
 Rollback: delete the file and the `windpress_options` row (hybrid mode, in-browser compiler).
 
