@@ -1,0 +1,755 @@
+{
+ "run": "20261206-ds2027-about-golive",
+ "line": "staging",
+ "site": "https://wptest.potomac-laser.com",
+ "route": "novamira --site wptest.potomac-laser.com",
+ "approved": "2026-12-06 by the user: make the About pages live on wptest, and re-parent the other child pages so their URLs stay (recorded in SKILL.md STAGING MODE)",
+ "gates": {
+  "right_site": "pass",
+  "backup_age_h": 22.91
+ },
+ "before": {
+  "pairs": {
+   "12593": {
+    "new": {
+     "status": "draft",
+     "slug": "about-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "About Goodfellow Microfabrication",
+     "link": "/?page_id=12593",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12277"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "about",
+     "parent": 0,
+     "order": 3,
+     "title": "About Goodfellow Microfabrication",
+     "link": "/about/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "11128"
+     }
+    }
+   },
+   "12594": {
+    "new": {
+     "status": "draft",
+     "slug": "about-our-group-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "About Our Group",
+     "link": "/?page_id=12594",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12268"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "about-our-group",
+     "parent": 0,
+     "order": 0,
+     "title": "About Our Group",
+     "link": "/about-our-group/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12595": {
+    "new": {
+     "status": "draft",
+     "slug": "employment-ds2027",
+     "parent": 12277,
+     "order": 0,
+     "title": "Employment",
+     "link": "/?page_id=12595",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12298"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "employment",
+     "parent": 12277,
+     "order": 0,
+     "title": "Employment",
+     "link": "/about/employment/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12596": {
+    "new": {
+     "status": "draft",
+     "slug": "quality-policy-ds2027",
+     "parent": 12277,
+     "order": 0,
+     "title": "Quality Policy",
+     "link": "/?page_id=12596",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12301"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "quality-policy",
+     "parent": 12277,
+     "order": 3,
+     "title": "Quality Policy",
+     "link": "/about/quality-policy/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "9692"
+     }
+    }
+   },
+   "12597": {
+    "new": {
+     "status": "draft",
+     "slug": "faqs-ds2027",
+     "parent": 12277,
+     "order": 0,
+     "title": "FAQs",
+     "link": "/?page_id=12597",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12300"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "faqs",
+     "parent": 12277,
+     "order": 5,
+     "title": "FAQs",
+     "link": "/about/faqs/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12598": {
+    "new": {
+     "status": "draft",
+     "slug": "case-studies-ds2027",
+     "parent": 12277,
+     "order": 0,
+     "title": "Case Studies",
+     "link": "/?page_id=12598",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12295"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "case-studies",
+     "parent": 12277,
+     "order": 5,
+     "title": "Case Studies",
+     "link": "/about/case-studies/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12599": {
+    "new": {
+     "status": "draft",
+     "slug": "news-ds2027",
+     "parent": 12277,
+     "order": 0,
+     "title": "News",
+     "link": "/?page_id=12599",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12296"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "news",
+     "parent": 12277,
+     "order": 4,
+     "title": "News",
+     "link": "/about/news/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12600": {
+    "new": {
+     "status": "draft",
+     "slug": "wireless-sensor-project-wisp-ds2027",
+     "parent": 12295,
+     "order": 0,
+     "title": "Wireless Sensor Project (WiSP) at Potomac Photonics",
+     "link": "/?page_id=12600",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "9552"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "wireless-sensor-project-wisp-at-potomac-photonics",
+     "parent": 12295,
+     "order": 6,
+     "title": "Wireless Sensor Project (WiSP) at Potomac Photonics",
+     "link": "/about/case-studies/wireless-sensor-project-wisp-at-potomac-photonics/",
+     "meta": {
+      "_thumbnail_id": "9554",
+      "_wp_page_template": "",
+      "_yoast_wpseo_content_score": "30",
+      "_yoast_wpseo_focuskeywords": "[]",
+      "_yoast_wpseo_keywordsynonyms": "[\"\"]",
+      "_yoast_wpseo_estimated-reading-time-minutes": "7",
+      "rank_math_robots": "a:2:{i:0;s:5:\"index\";i:1;s:0:\"\";}",
+      "rank_math_news_sitemap_robots": "index",
+      "rank_math_analytic_object_id": "2",
+      "rank_math_internal_links_processed": "1"
+     }
+    }
+   },
+   "12601": {
+    "new": {
+     "status": "draft",
+     "slug": "laser-micromachining-ramp-up-ds2027",
+     "parent": 12295,
+     "order": 0,
+     "title": "Laser micromachining: ramp-up of complex semiconductor part",
+     "link": "/?page_id=12601",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "3623"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "laser-micromachining-ramp-up-of-complex-semiconductor-part",
+     "parent": 12295,
+     "order": 3,
+     "title": "Laser micromachining: ramp-up of complex semiconductor part",
+     "link": "/about/case-studies/laser-micromachining-ramp-up-of-complex-semiconductor-part/",
+     "meta": {
+      "_yoast_wpseo_title": "Laser Rapid Prototyping for a Fortune 500 Company \u2013 Microfabrication for Prototyping and Production",
+      "_yoast_wpseo_metadesc": "Potomac Photonics worked with their client to reduce prototype turnaround, and quickly transition into production while meeting ISO9001:2008 and PPAP requiremen",
+      "_wp_page_template": "default",
+      "_thumbnail_id": "3626",
+      "_yoast_wpseo_content_score": "30",
+      "_yoast_wpseo_focuskeywords": "[]",
+      "_yoast_wpseo_keywordsynonyms": "[\"\"]",
+      "_yoast_wpseo_estimated-reading-time-minutes": "2",
+      "rank_math_robots": "a:2:{i:0;s:5:\"index\";i:1;s:0:\"\";}",
+      "rank_math_title": "Laser Rapid Prototyping for a Fortune 500 Company \u2013 Microfabrication for Prototyping and Production",
+      "rank_math_description": "Potomac Photonics worked with their client to reduce prototype turnaround, and quickly transition into production while meeting ISO9001:2008 and PPAP requiremen",
+      "rank_math_news_sitemap_robots": "index",
+      "rank_math_analytic_object_id": "384",
+      "rank_math_internal_links_processed": "1"
+     }
+    }
+   },
+   "12602": {
+    "new": {
+     "status": "draft",
+     "slug": "strain-gauge-circuit-ds2027",
+     "parent": 12295,
+     "order": 0,
+     "title": "Strain gauge circuit to be embedded in fiberglass",
+     "link": "/?page_id=12602",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "3620"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "strain-gauge-circuit-to-be-embedded-in-fiberglass",
+     "parent": 12295,
+     "order": 2,
+     "title": "Strain gauge circuit to be embedded in fiberglass",
+     "link": "/about/case-studies/strain-gauge-circuit-to-be-embedded-in-fiberglass/",
+     "meta": {
+      "_yoast_wpseo_title": "Laser Rapid Prototyping for a Airframe Research Company \u2013 Microfabrication of Parts",
+      "_yoast_wpseo_metadesc": "In a proof of principle demonstration, a functional strain gauge interface circuit with 5 IC\u2019s and 30 passive components was fabricated in an area of approximat",
+      "_wp_page_template": "default",
+      "_thumbnail_id": "1278",
+      "_yoast_wpseo_content_score": "30",
+      "_yoast_wpseo_focuskeywords": "[]",
+      "_yoast_wpseo_keywordsynonyms": "[\"\"]",
+      "_yoast_wpseo_estimated-reading-time-minutes": "1",
+      "rank_math_robots": "a:2:{i:0;s:5:\"index\";i:1;s:0:\"\";}",
+      "rank_math_title": "Laser Rapid Prototyping for a Airframe Research Company \u2013 Microfabrication of Parts",
+      "rank_math_description": "In a proof of principle demonstration, a functional strain gauge interface circuit with 5 IC\u2019s and 30 passive components was fabricated in an area of approximat",
+      "rank_math_news_sitemap_robots": "index",
+      "rank_math_analytic_object_id": "385",
+      "rank_math_internal_links_processed": "1"
+     }
+    }
+   },
+   "12603": {
+    "new": {
+     "status": "draft",
+     "slug": "prototyping-at-the-speed-of-light-ds2027",
+     "parent": 12295,
+     "order": 0,
+     "title": "Prototyping At The Speed Of Light",
+     "link": "/?page_id=12603",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "3617"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "prototyping-at-the-speed-of-light",
+     "parent": 12295,
+     "order": 1,
+     "title": "Prototyping At The Speed Of Light",
+     "link": "/about/case-studies/prototyping-at-the-speed-of-light/",
+     "meta": {
+      "_yoast_wpseo_title": "Laser Rapid Prototyping for a Medical Device Company \u2013 Microfabrication of Parts",
+      "_yoast_wpseo_metadesc": "Potomac Photonics was able to reduce the time it took to produce prototypes, enabling the customer to move their product to market more quickly",
+      "_wp_page_template": "default",
+      "_thumbnail_id": "1013",
+      "_yoast_wpseo_content_score": "30",
+      "_yoast_wpseo_focuskeywords": "[]",
+      "_yoast_wpseo_keywordsynonyms": "[\"\"]",
+      "_yoast_wpseo_estimated-reading-time-minutes": "2",
+      "rank_math_robots": "a:2:{i:0;s:5:\"index\";i:1;s:0:\"\";}",
+      "rank_math_title": "Laser Rapid Prototyping for a Medical Device Company \u2013 Microfabrication of Parts",
+      "rank_math_description": "Potomac Photonics was able to reduce the time it took to produce prototypes, enabling the customer to move their product to market more quickly",
+      "rank_math_news_sitemap_robots": "index",
+      "rank_math_analytic_object_id": "386",
+      "rank_math_internal_links_processed": "1"
+     }
+    }
+   },
+   "12604": {
+    "new": {
+     "status": "draft",
+     "slug": "microhole-drilling-services-ds2027",
+     "parent": 12295,
+     "order": 0,
+     "title": "Microhole drilling Case Study",
+     "link": "/?page_id=12604",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "3614"
+     }
+    },
+    "old": {
+     "status": "publish",
+     "slug": "microhole-drilling-services",
+     "parent": 12295,
+     "order": 0,
+     "title": "Microhole drilling Case Study",
+     "link": "/about/case-studies/microhole-drilling-services/",
+     "meta": {
+      "_yoast_wpseo_title": "Microhole Drilling by Microhole Drilling Expert Potomac Photonics",
+      "_yoast_wpseo_metadesc": "Microhole Drilling capabilities for almost any material such as polyimide, PET, PMMA, ceramic, silicon wafers, etc. Small Holes.",
+      "_wp_page_template": "default",
+      "_yoast_wpseo_content_score": "30",
+      "_yoast_wpseo_focuskeywords": "[]",
+      "_yoast_wpseo_keywordsynonyms": "[\"\"]",
+      "_yoast_wpseo_estimated-reading-time-minutes": "2",
+      "_thumbnail_id": "4161",
+      "rank_math_robots": "a:2:{i:0;s:5:\"index\";i:1;s:0:\"\";}",
+      "rank_math_title": "Microhole Drilling by Microhole Drilling Expert Potomac Photonics",
+      "rank_math_description": "Microhole Drilling capabilities for almost any material such as polyimide, PET, PMMA, ceramic, silicon wafers, etc. Small Holes.",
+      "rank_math_news_sitemap_robots": "index",
+      "rank_math_analytic_object_id": "387",
+      "rank_math_internal_links_processed": "1",
+      "rank_math_seo_score": "10"
+     }
+    }
+   }
+  },
+  "other_children": [
+   {
+    "id": 11321,
+    "type": "page",
+    "status": "publish",
+    "parent": 12277,
+    "title": "Employment (STAGING ONLY)",
+    "link": "/about/employment-staging-only/"
+   },
+   {
+    "id": 11290,
+    "type": "page",
+    "status": "draft",
+    "parent": 12277,
+    "title": "Employment (old backup)",
+    "link": "/?page_id=11290"
+   },
+   {
+    "id": 11235,
+    "type": "page",
+    "status": "private",
+    "parent": 12277,
+    "title": "Employment",
+    "link": "/about/employment-2/"
+   },
+   {
+    "id": 2251,
+    "type": "page",
+    "status": "draft",
+    "parent": 12300,
+    "title": "Beginner's Guide",
+    "link": "/?page_id=2251"
+   },
+   {
+    "id": 1624,
+    "type": "page",
+    "status": "draft",
+    "parent": 12277,
+    "title": "Links",
+    "link": "/?page_id=1624"
+   },
+   {
+    "id": 595,
+    "type": "page",
+    "status": "publish",
+    "parent": 12277,
+    "title": "Facilities Matrix",
+    "link": "/about/facilities-matrix/"
+   },
+   {
+    "id": 398,
+    "type": "page",
+    "status": "publish",
+    "parent": 12277,
+    "title": "Email Signup",
+    "link": "/about/newsletter-signup/"
+   },
+   {
+    "id": 78,
+    "type": "page",
+    "status": "publish",
+    "parent": 12277,
+    "title": "Leadership",
+    "link": "/about/leadership/"
+   }
+  ],
+  "menu_items": [
+   {
+    "menu": "Footer Menu",
+    "item": 10385,
+    "title": "About",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9948,
+    "title": "News",
+    "type": "post_type",
+    "object_id": 12296,
+    "url": "/about/news/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9949,
+    "title": "Case Studies",
+    "type": "post_type",
+    "object_id": 12295,
+    "url": "/about/case-studies/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9944,
+    "title": "Employment",
+    "type": "post_type",
+    "object_id": 12298,
+    "url": "/about/employment/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9947,
+    "title": "Quality Policy",
+    "type": "post_type",
+    "object_id": 12301,
+    "url": "/about/quality-policy/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9940,
+    "title": "FAQ",
+    "type": "post_type",
+    "object_id": 12300,
+    "url": "/about/faqs/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 10032,
+    "title": "About",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 8208,
+    "title": "Employment",
+    "type": "post_type",
+    "object_id": 12298,
+    "url": "/about/employment/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 8218,
+    "title": "Quality Policy",
+    "type": "post_type",
+    "object_id": 12301,
+    "url": "/about/quality-policy/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 8678,
+    "title": "News",
+    "type": "post_type",
+    "object_id": 12296,
+    "url": "/about/news/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 8221,
+    "title": "FAQ\u2019s",
+    "type": "post_type",
+    "object_id": 12300,
+    "url": "/about/faqs/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 8220,
+    "title": "Case Studies",
+    "type": "post_type",
+    "object_id": 12295,
+    "url": "/about/case-studies/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10418,
+    "title": "About",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10965,
+    "title": "About Potomac Photonics",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 11270,
+    "title": "About Our Group",
+    "type": "post_type",
+    "object_id": 12268,
+    "url": "/about-our-group/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10512,
+    "title": "Employment",
+    "type": "post_type",
+    "object_id": 12298,
+    "url": "/about/employment/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10514,
+    "title": "Quality Policy",
+    "type": "post_type",
+    "object_id": 12301,
+    "url": "/about/quality-policy/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10515,
+    "title": "News",
+    "type": "post_type",
+    "object_id": 12296,
+    "url": "/about/news/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10516,
+    "title": "FAQ\u2019s",
+    "type": "post_type",
+    "object_id": 12300,
+    "url": "/about/faqs/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10517,
+    "title": "Case Studies",
+    "type": "post_type",
+    "object_id": 12295,
+    "url": "/about/case-studies/"
+   },
+   {
+    "menu": "Old Footer menu",
+    "item": 7956,
+    "title": "About Goodfellow Microfabrication",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Old Footer menu",
+    "item": 7962,
+    "title": "Employment",
+    "type": "post_type",
+    "object_id": 12298,
+    "url": "/about/employment/"
+   },
+   {
+    "menu": "Old Footer menu",
+    "item": 8120,
+    "title": "Quality Policy",
+    "type": "post_type",
+    "object_id": 12301,
+    "url": "/about/quality-policy/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 52,
+    "title": "About",
+    "type": "post_type",
+    "object_id": 12277,
+    "url": "/about/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5394,
+    "title": "Quality Policy",
+    "type": "post_type",
+    "object_id": 12301,
+    "url": "/about/quality-policy/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 3657,
+    "title": "News",
+    "type": "post_type",
+    "object_id": 12296,
+    "url": "/about/news/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 3659,
+    "title": "Case Studies",
+    "type": "post_type",
+    "object_id": 12295,
+    "url": "/about/case-studies/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5393,
+    "title": "FAQ's",
+    "type": "post_type",
+    "object_id": 12300,
+    "url": "/about/faqs/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 6279,
+    "title": "Employment",
+    "type": "post_type",
+    "object_id": 12298,
+    "url": "/about/employment/"
+   }
+  ]
+ },
+ "result": {
+  "12593": "publish /about/ seo0 | old 12277 draft about-pre-ds2027",
+  "12594": "publish /about-our-group/ seo0 | old 12268 draft about-our-group-pre-ds2027",
+  "child78": "12593 /about/leadership/",
+  "child398": "12593 /about/newsletter-signup/",
+  "child595": "12593 /about/facilities-matrix/",
+  "child1624": "12593 /?page_id=1624",
+  "child11235": "12593 /about/employment-2/",
+  "child11290": "12593 /?page_id=11290",
+  "child11321": "12593 /about/employment-staging-only/",
+  "12595": "publish /about/employment/ seo0 | old 12298 draft employment-pre-ds2027",
+  "12596": "publish /about/quality-policy/ seo0 | old 12301 draft quality-policy-pre-ds2027",
+  "12597": "publish /about/faqs/ seo0 | old 12300 draft faqs-pre-ds2027",
+  "12598": "publish /about/case-studies/ seo0 | old 12295 draft case-studies-pre-ds2027",
+  "child2251": 12597,
+  "12599": "publish /about/news/ seo0 | old 12296 draft news-pre-ds2027",
+  "12600": "publish /about/case-studies/wireless-sensor-project-wisp-at-potomac-photonics/ seo4 | old 9552 draft wireless-sensor-project-wisp-at-potomac-photonics-pre-ds2027",
+  "12601": "publish /about/case-studies/laser-micromachining-ramp-up-of-complex-semiconductor-part/ seo8 | old 3623 draft laser-micromachining-ramp-up-of-complex-semiconductor-part-pre-ds2027",
+  "12602": "publish /about/case-studies/strain-gauge-circuit-to-be-embedded-in-fiberglass/ seo8 | old 3620 draft strain-gauge-circuit-to-be-embedded-in-fiberglass-pre-ds2027",
+  "12603": "publish /about/case-studies/prototyping-at-the-speed-of-light/ seo8 | old 3617 draft prototyping-at-the-speed-of-light-pre-ds2027",
+  "12604": "publish /about/case-studies/microhole-drilling-services/ seo8 | old 3614 draft microhole-drilling-services-pre-ds2027"
+ },
+ "carried_over": "slug, parent (old parent mapped to its replacement: About children -> 12593, case studies -> 12598), menu_order, title, _thumbnail_id, Yoast / Rank Math meta (content-dependent scores skipped)",
+ "reparented": {
+  "to_12593": [
+   78,
+   398,
+   595,
+   1624,
+   11235,
+   11290,
+   11321
+  ],
+  "to_12597": [
+   2251
+  ],
+  "was": "12277 and 12300 respectively"
+ },
+ "menu_items_repointed": {
+  "52": "12277->12593",
+  "3657": "12296->12599",
+  "3659": "12295->12598",
+  "5393": "12300->12597",
+  "5394": "12301->12596",
+  "6279": "12298->12595",
+  "7956": "12277->12593",
+  "7962": "12298->12595",
+  "8120": "12301->12596",
+  "8208": "12298->12595",
+  "8218": "12301->12596",
+  "8220": "12295->12598",
+  "8221": "12300->12597",
+  "8678": "12296->12599",
+  "9940": "12300->12597",
+  "9944": "12298->12595",
+  "9947": "12301->12596",
+  "9948": "12296->12599",
+  "9949": "12295->12598",
+  "10032": "12277->12593",
+  "10385": "12277->12593",
+  "10418": "12277->12593",
+  "10512": "12298->12595",
+  "10514": "12301->12596",
+  "10515": "12296->12599",
+  "10516": "12300->12597",
+  "10517": "12295->12598",
+  "10965": "12277->12593",
+  "11270": "12268->12594"
+ },
+ "caches": [
+  "Elementor CSS regenerated for 12593-12604",
+  "Elementor files_manager clear_cache",
+  "WP Rocket clean domain"
+ ],
+ "verified_anonymous": "all 12 URLs 200 with the new page id, one header, one footer, one h1, no raw shortcodes, Tailwind cache linked, faq/filter/reveal bundles present; /about/leadership/, /about/facilities-matrix/, /about/newsletter-signup/, /about/employment-staging-only/ still 200; old ?page_id=12277 and 3617 404; case study SEO title carried over. Chrome: /about/employment/ h1 56px, 0 broken images, no overflow, sub-nav current, filter 4 -> Engineering 1, sticky header.",
+ "rollback": "for each pair: new -> draft with -ds2027 slug; old -> publish with original slug; children back to 12277 / 12300; menu items back to the old object_id (before.menu_items)"
+}

@@ -117,6 +117,14 @@ framework (`framework/gf2027/README.md`) and nothing else:
   `_gf2027_replaces`: 12371, 12240, 12239, 12241-12243, 12388, 12397-12404), copying their
   featured image; move those 15 posts to draft with a `-pre-ds2027` slug, kept for rollback.
   Snapshot every value first; repoint a menu item only if it targets a replaced post by ID.
+- **DS 2027 About section go-live on wptest** (approved 2026-12-06): publish drafts 12593-12604
+  at the slugs, parents, menu order and titles of the pages they replace (each draft's
+  `_gf2027_replaces`: 12277, 12268, 12298, 12301, 12300, 12295, 12296, 9552, 3623, 3620, 3617,
+  3614), copying their featured image and SEO meta (Yoast / Rank Math title, description,
+  keywords, robots); move those 12 pages to draft with a `-pre-ds2027` slug, kept for rollback.
+  Re-parent only the other children of 12277 (78, 398, 595, 1624, 11235, 11290, 11321) to 12593
+  and of 12300 (2251) to 12597, so their URLs stay the same; nothing else on them changes.
+  Snapshot every value first; repoint a menu item only if it targets a replaced page by ID.
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and
