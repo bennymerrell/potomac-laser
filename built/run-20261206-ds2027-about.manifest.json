@@ -1,0 +1,151 @@
+{
+  "run": "20261206-ds2027-about",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "requested": "2026-12-06: About section and all subpages to the Design canvas (Artboard-3rp4, AboutGroup, AboutEmployment, AboutQuality, AboutFAQs, AboutCaseStudies, AboutCaseStudy, AboutNews)",
+  "gates": {
+    "right_site": "pass",
+    "backup": "UpdraftPlus, 22.7 h old at the first write (<24 h)"
+  },
+  "content": {
+    "canvas_copy": "all 7 About pages and the Prototyping case study",
+    "live_content": "news list (71 posts), job openings (4 published), 4 case studies (text kept, canvas layout); snapshot in framework/gf2027/pages/_data/about.json",
+    "placeholders_filled": "leadership photos, facility, benefits and ISO certificate images and group logos from the specs; Microfabrication logo = gfm-logo.png (spec logo is the old Potomac mark); case study card images from the spec, figures from the live pages"
+  },
+  "created": {
+    "posts": [
+      {
+        "page": "about",
+        "post_id": 12593,
+        "type": "page",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/about/",
+        "replaces": 12277
+      },
+      {
+        "page": "ab-group",
+        "post_id": 12594,
+        "type": "page",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-group/",
+        "replaces": 12268
+      },
+      {
+        "page": "ab-employment",
+        "post_id": 12595,
+        "type": "page",
+        "parent": 12277,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-employment/",
+        "replaces": 12298
+      },
+      {
+        "page": "ab-quality",
+        "post_id": 12596,
+        "type": "page",
+        "parent": 12277,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-quality/",
+        "replaces": 12301
+      },
+      {
+        "page": "ab-faqs",
+        "post_id": 12597,
+        "type": "page",
+        "parent": 12277,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-faqs/",
+        "replaces": 12300
+      },
+      {
+        "page": "ab-cases",
+        "post_id": 12598,
+        "type": "page",
+        "parent": 12277,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-cases/",
+        "replaces": 12295
+      },
+      {
+        "page": "ab-news",
+        "post_id": 12599,
+        "type": "page",
+        "parent": 12277,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/ab-news/",
+        "replaces": 12296
+      },
+      {
+        "page": "cs-wisp",
+        "post_id": 12600,
+        "type": "page",
+        "parent": 12295,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/cs-wisp/",
+        "replaces": 9552
+      },
+      {
+        "page": "cs-semi",
+        "post_id": 12601,
+        "type": "page",
+        "parent": 12295,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/cs-semi/",
+        "replaces": 3623
+      },
+      {
+        "page": "cs-strain",
+        "post_id": 12602,
+        "type": "page",
+        "parent": 12295,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/cs-strain/",
+        "replaces": 3620
+      },
+      {
+        "page": "cs-proto",
+        "post_id": 12603,
+        "type": "page",
+        "parent": 12295,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/cs-proto/",
+        "replaces": 3617
+      },
+      {
+        "page": "cs-micro",
+        "post_id": 12604,
+        "type": "page",
+        "parent": 12295,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/cs-micro/",
+        "replaces": 3614
+      }
+    ],
+    "meta": "_gf2027_replaces on each draft = the live page it is meant to swap with"
+  },
+  "modified": {
+    "cache": "uploads/windpress/cache/tailwind.css rebuilt with the About sections in the scan (53,222 B, md5 matched after upload); WP Rocket minified copy cleared"
+  },
+  "verified": "all 12 drafts rendered server-side and mounted in one Chrome tab: one h1 at 56px with accent, sub-nav marks the current page, no broken images (eager-loaded), no horizontal overflow, no empty headings, every case study row has text; employment filter (4 -> Sales 2 -> All 4), news Older News (12 -> 71, button removed), FAQs (10 questions, one open per group). Fixed during checking: Microfabrication logo, Prototyping rows empty (regex). Verify copies deleted.",
+  "not_done": [
+    "not published: the live pages in `replaces` are unchanged; go-live needs the user's approval",
+    "news articles (news post type, 71) and job pages (awsm_job_openings, 4) keep their current templates: restyling them needs a Code Snippet like the blog one, which needs approval",
+    "the job openings and news list are a snapshot: a new job or news post will not appear until the generator is rerun",
+    "phone/tablet layouts not checked"
+  ]
+}

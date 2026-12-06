@@ -41,6 +41,19 @@ PAGES = {
     "mat-polymers": {"title": "Polymers", "slug": "polymers-ds2027", "type": "post_material", "replaces": 12402, "parent": 12401},
     "mat-stainless": {"title": "Stainless Steel", "slug": "stainless-steel-ds2027", "type": "post_material", "replaces": 12403, "parent": 12400},
     "mat-foils": {"title": "Thin Metal Foils", "slug": "thin-metal-foils-ds2027", "type": "post_material", "replaces": 12404},
+    # About section (2026-12-06).
+    "about": {"title": "About Goodfellow Microfabrication", "slug": "about-ds2027", "replaces": 12277},
+    "ab-group": {"title": "About Our Group", "slug": "about-our-group-ds2027", "replaces": 12268},
+    "ab-employment": {"title": "Employment", "slug": "employment-ds2027", "replaces": 12298, "parent": 12277},
+    "ab-quality": {"title": "Quality Policy", "slug": "quality-policy-ds2027", "replaces": 12301, "parent": 12277},
+    "ab-faqs": {"title": "FAQs", "slug": "faqs-ds2027", "replaces": 12300, "parent": 12277},
+    "ab-cases": {"title": "Case Studies", "slug": "case-studies-ds2027", "replaces": 12295, "parent": 12277},
+    "ab-news": {"title": "News", "slug": "news-ds2027", "replaces": 12296, "parent": 12277},
+    "cs-wisp": {"title": "Wireless Sensor Project (WiSP) at Potomac Photonics", "slug": "wireless-sensor-project-wisp-ds2027", "replaces": 9552, "parent": 12295},
+    "cs-semi": {"title": "Laser micromachining: ramp-up of complex semiconductor part", "slug": "laser-micromachining-ramp-up-ds2027", "replaces": 3623, "parent": 12295},
+    "cs-strain": {"title": "Strain gauge circuit to be embedded in fiberglass", "slug": "strain-gauge-circuit-ds2027", "replaces": 3620, "parent": 12295},
+    "cs-proto": {"title": "Prototyping At The Speed Of Light", "slug": "prototyping-at-the-speed-of-light-ds2027", "replaces": 3617, "parent": 12295},
+    "cs-micro": {"title": "Microhole drilling Case Study", "slug": "microhole-drilling-services-ds2027", "replaces": 3614, "parent": 12295},
 }
 SCRIPT = re.compile(r'<script data-gf-src="(forms/[a-z-]+\.js)"></script>')
 

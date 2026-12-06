@@ -1,0 +1,19 @@
+<!-- Newsletter (canvas copy). Submits to HubSpot "[Potomac] Subscribe - Newsletter"
+     986597b1 with email only, lifecycle stage "subscriber" (as GF feed #20 did): forms/newsletter.js. -->
+<section class="bg-subtle">
+  <div class="gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]">
+    <div class="flex flex-[1_1_480px] flex-col gap-3">
+      <h2 class="gf-h2">Get the latest from us</h2>
+      <p class="gf-lede">New articles, material spotlights and company news, sent to your inbox.</p>
+    </div>
+    <form class="gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3" novalidate>
+      <div class="flex flex-wrap items-end gap-4">
+        <label class="gf-label flex-[1_1_260px]">Email<input class="gf-input" type="email" name="email" required autocomplete="email"></label>
+        <button class="gf-btn gf-btn--primary" type="submit">Subscribe</button>
+      </div>
+      <div class="gf-form-error hidden" role="alert"></div>
+      <p class="gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink" role="status">Thanks, you are subscribed.</p>
+    </form>
+  </div>
+</section>
+<script data-gf-src="forms/newsletter.js"></script>

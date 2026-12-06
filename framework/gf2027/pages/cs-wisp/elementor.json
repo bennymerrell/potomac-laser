@@ -1,0 +1,172 @@
+[
+ {
+  "id": "g7cswisp01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7cswisp01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Case study: Wireless Sensor Project (WiSP) (canvas AboutCaseStudy layout; live text). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-col gap-5 pt-16 pb-[72px] lg:pt-20 lg:pb-[88px]\">\n    <nav class=\"flex flex-wrap items-center gap-2 text-sm text-white/72\" aria-label=\"Breadcrumb\"><a class=\"strip-link\" href=\"/\">Home</a><span aria-hidden=\"true\">/</span><a class=\"strip-link\" href=\"/about/\">About</a><span aria-hidden=\"true\">/</span><a class=\"strip-link\" href=\"/about/case-studies/\">Case Studies</a><span aria-hidden=\"true\">/</span><span class=\"text-white\" aria-current=\"page\">Wireless Sensor Project (WiSP)</span></nav>\n    <h1 class=\"gf-h1 max-w-[20ch] text-white\">Wireless Sensor <span class=\"text-accent\">Project (WiSP)</span></h1>\n    <p class=\"gf-hero-lede\">Collaboration · A joint project between Potomac Photonics, Potomac Mesosystems and Gray Technologies to build a network of wireless sensor nodes that connect with mobile devices.</p>\n    <div class=\"flex flex-wrap gap-3 pt-2\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/about/case-studies/\">All Case Studies</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cswisp02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-story"
+  },
+  "elements": [
+   {
+    "id": "g7cswisp02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\"><div class=\"grid grid-cols-1 gap-x-12 gap-y-3 border-b border-line-1 py-10 first:pt-0 sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><h2 class=\"m-0 text-[24px] font-bold leading-[1.3] text-fg-1\">Overview</h2><div class=\"gf-prose max-w-[760px]\"><p><strong><em>WiSP is a collaboration between Potomac Photonics, Potomac Mesosystems, and Gray Technologies.</em></strong></p><p>Potomac Mesosystems and Gray Technologies, under direction and co-funding from Potomac Photonics, are collaborating on a project they are calling the Wireless Sensor Project (WiSP). The goal of this work is to create a network of wireless sensor nodes that communicate with mobile devices (smartphones and tablets) to send and receive sensor data. Dr. Paul Christensen, founder of Potomac Mesosystems, is leading the project and upon completion will miniaturize the electronic components of the sensor node. Mark Gray, founder of Gray Technologies, and myself, Aidan Gray, are handling the software components including writing the sensor node code and developing an iOS app. I am an undergraduate student majoring in Physics at the University of Maryland Baltimore County (UMBC). This was an internship position for me during the summer of 2013.</p><p>The project was organized into phases. Phases 1 and 2 were completed during my internship. The objectives of Phase 1 were to define the requirements of the components comprising a wireless sensor node and to perform a comparative analysis of existing wireless sensor development platforms focusing specifically on the software development tools and the ease of use of the tools. The objectives of Phase 2 were to use and compare the different platforms identified in Phase 1 and to choose one and develop a demonstration on that platform.</p><p>In Phase 1 we identified four functional components comprising a wireless sensor node: a wireless communication module, a microcontroller module, a sensor module, and a power module as shown in Figure 1. For power, ideally the power source for a deployed sensor node is a 3 volt lithium coin-sized battery; however, for development on a microcontroller development board, power over a USB connection is common. The requirement for low power is the biggest factor driving wireless sensor node design and the largest consumer of power in the node is the communication module. Bluetooth Low Energy (BLE), marketed as “Bluetooth Smart”, is rapidly being adopted in mobile devices including the latest iOS and Android smartphones and tablets. The second most important factor driving our design is the ease of developing software for the sensor node and the mobile devices that it will communicate with. The third most important factor is the size of the electronics and the ability to repackage them in the smallest form factor possible and therefore highly integrated system-on-chip components are preferred for the microcontroller and sensor modules.</p><p>After identifying these three fundamental requirements, we then looked at existing wireless sensor development platforms and decided to focus on three platforms: (1) the Arduino platform with an 8-bit ATMega328 microcontroller and a separate BLE shield (daughtercard); (2) the Texas Instruments SensorTag with an 8-bit 8051 microcontroller and BLE radio integrated into a single chip with six sensors all integrated on one board; and (3) the Texas Instruments LaunchPad with a 16-bit MSP430 microcontroller with on-chip temperature sensor and a separate Anaren A2541 BLE daughtercard. All three platforms meet the first and third requirements for BLE communications and highly integrated electronic components (the SensorTag having the highest level of integration).</p><p>I first compared the SensorTag IDE with the Arduino IDE combined with RedBearLab’s BLE Shield. I analyzed the capabilities of both platforms and came to the conclusion that the SensorTag has more computing power, more memory, and takes up less space and power than the Arduino platform. With this knowledge, we moved on to start a mockup of an iOS app that would work with the SensorTag and to learn the inner workings of the 8051 program that runs the BLE software stack. Both proved difficult and Emmoco’s solution promised to remove those difficulties so we turned our focus to the third platform, the MSP430 LaunchPad and Anaren A2541 BoosterPack. The Emmoco software for this platform allows one to bypass all of the underlying Bluetooth processes, making the entire project significantly easier and allowing the system to be replicated and altered much more easily. Emmoco’s IDE, Em-Builder, even helps create the code needed for the iOS app creation in Xcode.</p><p>The deciding factor between the platforms came down to the ease of use of the software development environment and specifically the ability to easily create BLE communications between the sensor node and the mobile devices that will connect to them. Phase 2 was primarily centered on contacting and engaging the vendors of the three platforms and comparing, through use, the software development tools. Although the Arduino platform is a common development environment for hobbyist and academic research, the TI platforms are commonly employed in commercial and industrial applications and specifically the MSP430 is mature and well supported. Topping that is the BLE development environment that Emmoco has developed for the Anaren A2541. Emmoco has abstracted the BLE software stack into a simple set of “resources” that one defines for their application. These resources are defined in a data “schema” and associated schema code that are shared between the sensor node’s microcontroller program and the mobile device’s app. The microcontroller periodically updates and inspects the resource values and the mobile app periodically reads and writes these values. Discovery and connection are handled automatically.</p><p>At this point we have ended Phase 2 and have an operational demonstration as illustrated in Figure 2. The demonstration consists of an iPhone app running a schema that we developed using Emmoco’s Em-Builder IDE. The schema executes on Emmoco’s Em-Browser app. The app connects to our wireless sensor node consisting of an MSP430 LaunchPad and Anaren A2541 BoosterPack which plugs into the LaunchPad. Running on the MSP430 is a temperature sensor program that we developed which has the same schema compiled into it for communicating with the Em-Broswer app. On startup, the MSP430 operates as a BLE peripheral device advertising to BLE centrals that may want to connect to it. The Em-Browser app running on the iPhone operates as a BLE central device. It discovers and lists the MSP430 peripheral devices where the user selects one from a list and the app connects to it. After connection, the resources are presented to the user. We have a timetick resource that counts up and the user can reset it 0 and we have a temperature sensor resource that the user can read at any time and the value is displayed on the iPhone.</p><p>I developed an initial mockup Potomac Temperature Sensor Demo iOS app using Apple’s Xcode IDE.  Figure 3 shows the title screen for the app. This app will replace the Emmoco Em-Browser app on the iPhone. The Em-Builder development environment did not fully support the integration of the schema and related code into my iOS app at the time that I completed my internship. Once the iOS app is completed, together, the Potomac iOS app and the Potomac sensor app will form an end-to-end example that Potomac customers can use and modify for their sensor applications running on Potomac miniaturized wireless sensor nodes.</p><p>Currently, Emmoco is working on releasing their latest update, version 13, to their development platform. Once they have released this update we can complete the Wireless Sensor Project by demonstrating an iOS device connecting wirelessly through Bluetooth Low Energy to a set of sensor nodes comprised of the MSP430 LaunchPad and Anaren A2541 BoosterPack to display temperature readings sent from the nodes. From here, Potomac Mesosystems will add sensors options and miniaturize the hardware on a customer-driven basis.</p></div></div><figure class=\"my-10 mx-0\"><img class=\"max-h-[520px] w-full rounded-lg bg-subtle object-contain\" src=\"/wp-content/uploads/2021/07/Figure1.webp\" alt=\"\" loading=\"lazy\"></figure><figure class=\"my-10 mx-0\"><img class=\"max-h-[520px] w-full rounded-lg bg-subtle object-contain\" src=\"/wp-content/uploads/2021/07/Figure2.webp\" alt=\"\" loading=\"lazy\"></figure><figure class=\"my-10 mx-0\"><img class=\"max-h-[520px] w-full rounded-lg bg-subtle object-contain\" src=\"/wp-content/uploads/2021/07/Figure3.webp\" alt=\"\" loading=\"lazy\"></figure></div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cswisp03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-more"
+  },
+  "elements": [
+   {
+    "id": "g7cswisp03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">More case studies</h2></div><a class=\"gf-btn gf-btn--tertiary\" href=\"/about/case-studies/\">All Case Studies →</a></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6\"><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/about/case-studies/laser-micromachining-ramp-up-of-complex-semiconductor-part/\"><img class=\"h-[200px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-cs-card-2.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><span class=\"text-[13px] font-medium text-cta\">Semiconductor</span><h3 class=\"gf-h3\">Laser micromachining: ramp-up of a complex semiconductor part</h3><span class=\"mt-auto pt-2 font-medium text-cta\">Read the Case Study →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/about/case-studies/strain-gauge-circuit-to-be-embedded-in-fiberglass/\"><img class=\"h-[200px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-cs-card-3.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><span class=\"text-[13px] font-medium text-cta\">Aerospace</span><h3 class=\"gf-h3\">Strain gauge circuit to be embedded in fibreglass</h3><span class=\"mt-auto pt-2 font-medium text-cta\">Read the Case Study →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/about/case-studies/prototyping-at-the-speed-of-light/\"><img class=\"h-[200px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-cs-card-4.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><span class=\"text-[13px] font-medium text-cta\">Medical device</span><h3 class=\"gf-h3\">Prototyping at the speed of light</h3><span class=\"mt-auto pt-2 font-medium text-cta\">Read the Case Study →</span></div></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cswisp04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7cswisp04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7cswisp05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-cta"
+  },
+  "elements": [
+   {
+    "id": "g7cswisp05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2 text-white\">Have a similar challenge?</h2><p class=\"gf-lede max-w-[60ch] text-white/78\">Send us your drawing or a short description of the problem. Our engineers review every design and respond within one business day.</p></div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/project-gallery/\">View the Project Gallery</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]
