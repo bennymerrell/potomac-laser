@@ -1,0 +1,775 @@
+{
+ "run": "20261206-ds2027-svcmat-golive",
+ "line": "staging",
+ "site": "https://wptest.potomac-laser.com",
+ "route": "novamira --site wptest.potomac-laser.com",
+ "approved": "2026-12-06 by the user: make the services and materials pages live on wptest (recorded in SKILL.md STAGING MODE)",
+ "gates": {
+  "right_site": "pass",
+  "backup_age_h": 22.32
+ },
+ "before": {
+  "pairs": {
+   "12563": {
+    "new": {
+     "type": "page",
+     "status": "draft",
+     "slug": "services-applications-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Services & Applications",
+     "link": "/?page_id=12563",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12371"
+     }
+    },
+    "old": {
+     "type": "page",
+     "status": "publish",
+     "slug": "services-applications",
+     "parent": 0,
+     "order": 0,
+     "title": "Services & Applications",
+     "link": "/services-applications/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12564": {
+    "new": {
+     "type": "post_services",
+     "status": "draft",
+     "slug": "laser-micromachining-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Laser Micromachining Services",
+     "link": "/?post_type=post_services&p=12564",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12240"
+     }
+    },
+    "old": {
+     "type": "post_services",
+     "status": "publish",
+     "slug": "laser-micromachining",
+     "parent": 0,
+     "order": 2,
+     "title": "Laser Micromachining Services",
+     "link": "/services/laser-micromachining/",
+     "meta": {
+      "_thumbnail_id": "6270"
+     }
+    }
+   },
+   "12565": {
+    "new": {
+     "type": "post_services",
+     "status": "draft",
+     "slug": "cnc-micro-machining-services-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "CNC Micromachining Services",
+     "link": "/?post_type=post_services&p=12565",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12239"
+     }
+    },
+    "old": {
+     "type": "post_services",
+     "status": "publish",
+     "slug": "cnc-micro-machining-services",
+     "parent": 0,
+     "order": 0,
+     "title": "CNC Micromachining Services",
+     "link": "/services/cnc-micro-machining-services/",
+     "meta": {
+      "_thumbnail_id": "11906"
+     }
+    }
+   },
+   "12566": {
+    "new": {
+     "type": "post_services",
+     "status": "draft",
+     "slug": "micro-hole-drilling-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Laser Micro-Hole Drilling Services",
+     "link": "/?post_type=post_services&p=12566",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12241"
+     }
+    },
+    "old": {
+     "type": "post_services",
+     "status": "publish",
+     "slug": "micro-hole-drilling",
+     "parent": 0,
+     "order": 1,
+     "title": "Laser Micro-Hole Drilling Services",
+     "link": "/services/micro-hole-drilling/",
+     "meta": {
+      "_thumbnail_id": "10894"
+     }
+    }
+   },
+   "12567": {
+    "new": {
+     "type": "post_services",
+     "status": "draft",
+     "slug": "rapid-prototyping-services-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Rapid Prototyping Services",
+     "link": "/?post_type=post_services&p=12567",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12242"
+     }
+    },
+    "old": {
+     "type": "post_services",
+     "status": "publish",
+     "slug": "rapid-prototyping-services",
+     "parent": 0,
+     "order": 0,
+     "title": "Rapid Prototyping Services",
+     "link": "/services/rapid-prototyping-services/",
+     "meta": {
+      "_thumbnail_id": "3585"
+     }
+    }
+   },
+   "12568": {
+    "new": {
+     "type": "post_services",
+     "status": "draft",
+     "slug": "3d-printing-contract-services-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "3D Printing Contract Services",
+     "link": "/?post_type=post_services&p=12568",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12243"
+     }
+    },
+    "old": {
+     "type": "post_services",
+     "status": "publish",
+     "slug": "3d-printing-contract-services",
+     "parent": 0,
+     "order": 2,
+     "title": "3D Printing Contract Services",
+     "link": "/services/3d-printing-contract-services/",
+     "meta": {
+      "_thumbnail_id": "10823"
+     }
+    }
+   },
+   "12569": {
+    "new": {
+     "type": "page",
+     "status": "draft",
+     "slug": "materials-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Materials",
+     "link": "/?page_id=12569",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12388"
+     }
+    },
+    "old": {
+     "type": "page",
+     "status": "publish",
+     "slug": "materials",
+     "parent": 0,
+     "order": 2,
+     "title": "Materials",
+     "link": "/materials/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10964"
+     }
+    }
+   },
+   "12570": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "metal-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Metal Parts",
+     "link": "/?post_type=post_material&p=12570",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12400"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "metal",
+     "parent": 0,
+     "order": 5,
+     "title": "Metal Parts",
+     "link": "/material/metal/",
+     "meta": {
+      "_wp_page_template": "default"
+     }
+    }
+   },
+   "12571": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "pressure-sensitive-adhesives-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Pressure-Sensitive Adhesives",
+     "link": "/?post_type=post_material&p=12571",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12397"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "pressure-sensitive-adhesives",
+     "parent": 0,
+     "order": 0,
+     "title": "Pressure-Sensitive Adhesives",
+     "link": "/material/pressure-sensitive-adhesives/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10951"
+     }
+    }
+   },
+   "12572": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "glass-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Glass",
+     "link": "/?post_type=post_material&p=12572",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12398"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "glass",
+     "parent": 0,
+     "order": 7,
+     "title": "Glass",
+     "link": "/material/glass/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "5575"
+     }
+    }
+   },
+   "12573": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "kapton-polyimide-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Kapton Polyimide",
+     "link": "/?post_type=post_material&p=12573",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12399"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "kapton-polyimide",
+     "parent": 0,
+     "order": 0,
+     "title": "Kapton Polyimide",
+     "link": "/material/kapton-polyimide/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10838"
+     }
+    }
+   },
+   "12574": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "plastics-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Plastic Micromachining",
+     "link": "/?post_type=post_material&p=12574",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12401"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "plastics",
+     "parent": 0,
+     "order": 1,
+     "title": "Plastic Micromachining",
+     "link": "/material/plastics/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10901"
+     }
+    }
+   },
+   "12575": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "polymers-ds2027",
+     "parent": 12401,
+     "order": 0,
+     "title": "Polymers",
+     "link": "/?post_type=post_material&p=12575",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12402"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "polymers",
+     "parent": 12401,
+     "order": 0,
+     "title": "Polymers",
+     "link": "/material/plastics/polymers/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "4804"
+     }
+    }
+   },
+   "12576": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "stainless-steel-ds2027",
+     "parent": 12400,
+     "order": 0,
+     "title": "Stainless Steel",
+     "link": "/?post_type=post_material&p=12576",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12403"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "stainless-steel",
+     "parent": 12400,
+     "order": 4,
+     "title": "Stainless Steel",
+     "link": "/material/metal/stainless-steel/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10902"
+     }
+    }
+   },
+   "12577": {
+    "new": {
+     "type": "post_material",
+     "status": "draft",
+     "slug": "thin-metal-foils-ds2027",
+     "parent": 0,
+     "order": 0,
+     "title": "Thin Metal Foils",
+     "link": "/?post_type=post_material&p=12577",
+     "meta": {
+      "_wp_page_template": "elementor_header_footer",
+      "_gf2027_replaces": "12404"
+     }
+    },
+    "old": {
+     "type": "post_material",
+     "status": "publish",
+     "slug": "thin-metal-foils",
+     "parent": 0,
+     "order": 0,
+     "title": "Thin Metal Foils",
+     "link": "/material/thin-metal-foils/",
+     "meta": {
+      "_wp_page_template": "default",
+      "_thumbnail_id": "10954"
+     }
+    }
+   }
+  },
+  "menu_items": [
+   {
+    "menu": "Footer Menu",
+    "item": 10639,
+    "title": "Products & Services",
+    "type": "post_type",
+    "object_id": 12371,
+    "url": "/services-applications/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9961,
+    "title": "Laser Micro-Hole Drilling Services",
+    "type": "post_type",
+    "object_id": 12241,
+    "url": "/services/micro-hole-drilling/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 9956,
+    "title": "Laser Micromachining Services",
+    "type": "post_type",
+    "object_id": 12240,
+    "url": "/services/laser-micromachining/"
+   },
+   {
+    "menu": "Footer Menu",
+    "item": 10638,
+    "title": "Applications",
+    "type": "post_type",
+    "object_id": 12371,
+    "url": "/services-applications/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 10234,
+    "title": "Microfluidics \u2013 Polymers vs. Glass",
+    "type": "post_type",
+    "object_id": 12371,
+    "url": "/services-applications/"
+   },
+   {
+    "menu": "Main menu",
+    "item": 10062,
+    "title": "Services &#038; Applications",
+    "type": "post_type",
+    "object_id": 12371,
+    "url": "/services-applications/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10830,
+    "title": "Materials",
+    "type": "post_type",
+    "object_id": 12388,
+    "url": "/materials/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10831,
+    "title": "Materials",
+    "type": "post_type",
+    "object_id": 12388,
+    "url": "/materials/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10832,
+    "title": "Metal Parts",
+    "type": "post_type",
+    "object_id": 12400,
+    "url": "/material/metal/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10833,
+    "title": "Plastic Micromachining",
+    "type": "post_type",
+    "object_id": 12401,
+    "url": "/material/plastics/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10834,
+    "title": "Stainless Steel",
+    "type": "post_type",
+    "object_id": 12403,
+    "url": "/material/metal/stainless-steel/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10835,
+    "title": "Polymers",
+    "type": "post_type",
+    "object_id": 12402,
+    "url": "/material/plastics/polymers/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10836,
+    "title": "Glass",
+    "type": "post_type",
+    "object_id": 12398,
+    "url": "/material/glass/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 11000,
+    "title": "Adhesives",
+    "type": "post_type",
+    "object_id": 12397,
+    "url": "/material/pressure-sensitive-adhesives/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 11001,
+    "title": "Thin Metal Foils",
+    "type": "post_type",
+    "object_id": 12404,
+    "url": "/material/thin-metal-foils/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 11002,
+    "title": "Kapton \u2013 Polyimide",
+    "type": "post_type",
+    "object_id": 12399,
+    "url": "/material/kapton-polyimide/"
+   },
+   {
+    "menu": "Main Menu New",
+    "item": 10387,
+    "title": "Services &#038; Applications",
+    "type": "post_type",
+    "object_id": 12371,
+    "url": "/services-applications/"
+   },
+   {
+    "menu": "Old Footer menu",
+    "item": 8122,
+    "title": "Materials",
+    "type": "post_type",
+    "object_id": 12388,
+    "url": "/materials/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5332,
+    "title": "Micro Hole Drilling",
+    "type": "post_type",
+    "object_id": 12241,
+    "url": "/services/micro-hole-drilling/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5233,
+    "title": "Laser Micromachining Services",
+    "type": "post_type",
+    "object_id": 12240,
+    "url": "/services/laser-micromachining/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 3171,
+    "title": "Materials",
+    "type": "post_type",
+    "object_id": 12388,
+    "url": "/materials/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5319,
+    "title": "Plastic Micromachining",
+    "type": "post_type",
+    "object_id": 12401,
+    "url": "/material/plastics/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5324,
+    "title": "Glass",
+    "type": "post_type",
+    "object_id": 12398,
+    "url": "/material/glass/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5779,
+    "title": "Metal Parts",
+    "type": "post_type",
+    "object_id": 12400,
+    "url": "/material/metal/"
+   },
+   {
+    "menu": "Top Menu",
+    "item": 5781,
+    "title": "Glass",
+    "type": "post_type",
+    "object_id": 12398,
+    "url": "/material/glass/"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "published": 12563,
+   "at": "/services-applications/",
+   "title": "Services & Applications",
+   "replaced": 12371,
+   "replaced_now": "draft services-applications-pre-ds2027"
+  },
+  {
+   "published": 12564,
+   "at": "/services/laser-micromachining/",
+   "title": "Laser Micromachining Services",
+   "replaced": 12240,
+   "replaced_now": "draft laser-micromachining-pre-ds2027"
+  },
+  {
+   "published": 12565,
+   "at": "/services/cnc-micro-machining-services/",
+   "title": "CNC Micromachining Services",
+   "replaced": 12239,
+   "replaced_now": "draft cnc-micro-machining-services-pre-ds2027"
+  },
+  {
+   "published": 12566,
+   "at": "/services/micro-hole-drilling/",
+   "title": "Laser Micro-Hole Drilling Services",
+   "replaced": 12241,
+   "replaced_now": "draft micro-hole-drilling-pre-ds2027"
+  },
+  {
+   "published": 12567,
+   "at": "/services/rapid-prototyping-services/",
+   "title": "Rapid Prototyping Services",
+   "replaced": 12242,
+   "replaced_now": "draft rapid-prototyping-services-pre-ds2027"
+  },
+  {
+   "published": 12568,
+   "at": "/services/3d-printing-contract-services/",
+   "title": "3D Printing Contract Services",
+   "replaced": 12243,
+   "replaced_now": "draft 3d-printing-contract-services-pre-ds2027"
+  },
+  {
+   "published": 12569,
+   "at": "/materials/",
+   "title": "Materials",
+   "replaced": 12388,
+   "replaced_now": "draft materials-pre-ds2027"
+  },
+  {
+   "published": 12570,
+   "at": "/material/metal/",
+   "title": "Metal Parts",
+   "replaced": 12400,
+   "replaced_now": "draft metal-pre-ds2027"
+  },
+  {
+   "published": 12571,
+   "at": "/material/pressure-sensitive-adhesives/",
+   "title": "Pressure-Sensitive Adhesives",
+   "replaced": 12397,
+   "replaced_now": "draft pressure-sensitive-adhesives-pre-ds2027"
+  },
+  {
+   "published": 12572,
+   "at": "/material/glass/",
+   "title": "Glass",
+   "replaced": 12398,
+   "replaced_now": "draft glass-pre-ds2027"
+  },
+  {
+   "published": 12573,
+   "at": "/material/kapton-polyimide/",
+   "title": "Kapton Polyimide",
+   "replaced": 12399,
+   "replaced_now": "draft kapton-polyimide-pre-ds2027"
+  },
+  {
+   "published": 12574,
+   "at": "/material/plastics/",
+   "title": "Plastic Micromachining",
+   "replaced": 12401,
+   "replaced_now": "draft plastics-pre-ds2027"
+  },
+  {
+   "published": 12575,
+   "at": "/material/plastics/polymers/",
+   "title": "Polymers",
+   "replaced": 12402,
+   "replaced_now": "draft polymers-pre-ds2027"
+  },
+  {
+   "published": 12576,
+   "at": "/material/metal/stainless-steel/",
+   "title": "Stainless Steel",
+   "replaced": 12403,
+   "replaced_now": "draft stainless-steel-pre-ds2027"
+  },
+  {
+   "published": 12577,
+   "at": "/material/thin-metal-foils/",
+   "title": "Thin Metal Foils",
+   "replaced": 12404,
+   "replaced_now": "draft thin-metal-foils-pre-ds2027"
+  }
+ ],
+ "carried_over": "slug, parent (old parent mapped to its replacement: polymers -> 12574, stainless -> 12570), menu_order, title, _thumbnail_id",
+ "menu_items_repointed": {
+  "3171": "12388->12569",
+  "5233": "12240->12564",
+  "5319": "12401->12574",
+  "5324": "12398->12572",
+  "5332": "12241->12566",
+  "5779": "12400->12570",
+  "5781": "12398->12572",
+  "8122": "12388->12569",
+  "9956": "12240->12564",
+  "9961": "12241->12566",
+  "10062": "12371->12563",
+  "10234": "12371->12563",
+  "10387": "12371->12563",
+  "10638": "12371->12563",
+  "10639": "12371->12563",
+  "10830": "12388->12569",
+  "10831": "12388->12569",
+  "10832": "12400->12570",
+  "10833": "12401->12574",
+  "10834": "12403->12576",
+  "10835": "12402->12575",
+  "10836": "12398->12572",
+  "11000": "12397->12571",
+  "11001": "12404->12577",
+  "11002": "12399->12573"
+ },
+ "caches": [
+  "Elementor CSS regenerated for 12563-12577",
+  "Elementor files_manager clear_cache",
+  "WP Rocket clean domain"
+ ],
+ "notes": [
+  "batches 1 and 3 returned network_error (timeout) but completed server-side; state read back before continuing"
+ ],
+ "verified_anonymous": "all 15 URLs 200 with the new post id, 7-13 sections, one header, one footer, one h1, no raw shortcodes, Tailwind cache linked; FAQ and tabs bundles present; old ?p=12240/12400/12371 404 for visitors; homepage links to /material/metal/. Chrome: /services/laser-micromachining/ h1 56px, 0 broken of 7 images, no overflow, FAQ wired, sticky header.",
+ "rollback": "for each pair: new -> draft with -ds2027 slug; old -> publish with original slug; menu items back to the old object_id (before.menu_items)"
+}

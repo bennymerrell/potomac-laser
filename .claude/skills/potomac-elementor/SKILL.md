@@ -112,6 +112,11 @@ framework (`framework/gf2027/README.md`) and nothing else:
   pages they replace (Contact 12302, Project Quote 12525) to draft with a `-pre-ds2027` slug, kept
   for rollback; set `page_on_front` to 12555 (old homepage 7921 untouched). Snapshot every value
   first; repoint a menu item only if it targets a replaced page by ID.
+- **DS 2027 services and materials go-live on wptest** (approved 2026-12-06): publish drafts
+  12563-12577 at the slugs, parents and menu order of the posts they replace (each draft's
+  `_gf2027_replaces`: 12371, 12240, 12239, 12241-12243, 12388, 12397-12404), copying their
+  featured image; move those 15 posts to draft with a `-pre-ds2027` slug, kept for rollback.
+  Snapshot every value first; repoint a menu item only if it targets a replaced post by ID.
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and
