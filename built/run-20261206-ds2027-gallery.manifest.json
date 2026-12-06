@@ -1,0 +1,38 @@
+{
+  "run": "20261206-ds2027-gallery",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "requested": "2026-12-06: project gallery to the Design canvas (Artboard-ukay)",
+  "gates": {
+    "right_site": "pass",
+    "backup": "UpdraftPlus, 23.3 h old at the first write (<24 h)"
+  },
+  "content": {
+    "canvas_copy": "hero, stats, closing CTA",
+    "projects": "54 projects (photo, category, title) from specs/pl-auto-project-gallery; 14 categories, counts as drawn"
+  },
+  "created": {
+    "posts": [
+      {
+        "page": "gallery",
+        "post_id": 12627,
+        "type": "page",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/gallery/",
+        "replaces": 12357
+      }
+    ]
+  },
+  "modified": {
+    "cache": "uploads/windpress/cache/tailwind.css rebuilt with the gallery in the scan (53,418 B, md5 matched); WP Rocket minified copy cleared"
+  },
+  "verified": "rendered server-side and mounted in Chrome: h1 56px, 15 chips, 54 images none broken, no overflow, no empty headings; 18 shown -> Load More 36 -> 54 (button hides); Microhole Drilling 8 of 8; All resets to 18 of 54. Verify copy deleted.",
+  "not_done": [
+    "not published: /project-gallery/ (12357) unchanged; go-live needs approval and a fresh backup (the current one passes 24 h shortly)",
+    "the individual project pages (work post type, 264, /project-gallery/<slug>/) and their category archives keep the theme template",
+    "phone/tablet layouts not checked"
+  ]
+}

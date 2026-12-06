@@ -54,6 +54,8 @@ PAGES = {
     "cs-strain": {"title": "Strain gauge circuit to be embedded in fiberglass", "slug": "strain-gauge-circuit-ds2027", "replaces": 3620, "parent": 12295},
     "cs-proto": {"title": "Prototyping At The Speed Of Light", "slug": "prototyping-at-the-speed-of-light-ds2027", "replaces": 3617, "parent": 12295},
     "cs-micro": {"title": "Microhole drilling Case Study", "slug": "microhole-drilling-services-ds2027", "replaces": 3614, "parent": 12295},
+    # Project gallery (2026-12-06).
+    "gallery": {"title": "Project Gallery", "slug": "project-gallery-ds2027", "replaces": 12357},
 }
 SCRIPT = re.compile(r'<script data-gf-src="(forms/[a-z-]+\.js)"></script>')
 

@@ -15,6 +15,7 @@ Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
 | `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON | Hand + generated |
 | `pages/` | Home, Contact, Project Quote, Thank You sections + form scripts; `build_pages.py` assembles Elementor JSON | Hand + generated |
 | `pages/gen_services.py`, `pages/gen_svcmat.py` | Generate the services index, 5 service pages, materials hub and 8 material pages (`pages/services/`, `svc-*/`, `materials/`, `mat-*/`) from the Design canvas plus `specs/pl-auto-*/spec.yaml`; run them, then `build_pages.py` | Generated |
+| `pages/gen_gallery.py`, `pages/forms/gallery.js` | Generate the project gallery (`pages/gallery/`) from the Design canvas and the gallery spec; category filter + Load More | Generated / Hand |
 | `pages/gen_about.py`, `pages/_data/about.json` | Generate the About section (`pages/about/`, `ab-*/`, `cs-*/`) from the Design canvas; the JSON is the live news list, job openings and case study text read 2026-12-06 | Generated |
 | `pages/forms/faq.js`, `pages/forms/tabs.js`, `pages/forms/filter.js`, `pages/forms/reveal.js` | FAQ (one answer open at a time), material tabs (click + arrow keys), job filter chips, Older News reveal | Hand |
 | `blog/` | `gf-blog.php` (the code of Code Snippet 20: blog index + article template) and `gf-newsletter.js` (built from `pages/forms/`) | Hand + generated |
