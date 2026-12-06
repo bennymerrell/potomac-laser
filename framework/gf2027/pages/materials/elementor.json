@@ -1,0 +1,274 @@
+[
+ {
+  "id": "g7materi01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7materi01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Materials hub (canvas Artboard-dpk4). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-col gap-5 pt-16 pb-[72px] lg:pt-20 lg:pb-[88px]\">\n    <nav class=\"flex flex-wrap items-center gap-2 text-sm text-white/72\" aria-label=\"Breadcrumb\"><a class=\"strip-link\" href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span class=\"text-white\" aria-current=\"page\">Materials</span></nav>\n    <h1 class=\"gf-h1 max-w-[20ch] text-white\">Materials for <span class=\"text-accent\">micromanufacturing</span></h1>\n    <p class=\"gf-hero-lede\">Potomac Photonics is now Goodfellow Microfabrication, part of the Goodfellow Group. We combine our microfabrication expertise with the advanced materials Goodfellow has supplied since 1946.</p>\n    <div class=\"flex flex-wrap gap-3 pt-2\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"#materials-from-goodfellow\">Browse Goodfellow Materials</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-subnav"
+  },
+  "elements": [
+   {
+    "id": "g7materi02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<nav class=\"border-b border-line-1 bg-page\" aria-label=\"Materials\"><div class=\"gf-wrap\"><div class=\"ab-sub\"><a href=\"/materials/\" aria-current=\"page\">All Materials</a><a href=\"/material/metal/\">Metal Parts</a><a href=\"/material/plastics/\">Plastic Micromachining</a><a href=\"/material/pressure-sensitive-adhesives/\">Pressure-Sensitive Adhesives</a><a href=\"/material/thin-metal-foils/\">Thin Metal Foils</a><a href=\"/material/kapton-polyimide/\">Kapton® Polyimide</a><a href=\"/material/ceramics/\">Ceramics and PZT</a><a href=\"/material/microfluidics-polymers-vs-glass/\">Microfluidics: Polymers vs. Glass</a><a href=\"/material/silicon-2/\">Silicon Wafers</a><a href=\"/material/glass/\">Glass</a></div></div></nav>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-intro"
+  },
+  "elements": [
+   {
+    "id": "g7materi03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"flex flex-wrap items-center gap-x-20 gap-y-12\">\n      <div class=\"flex flex-[1_1_480px] flex-col gap-4\"><h2 class=\"gf-h2\">Materials and micromanufacturing from one group</h2><p class=\"m-0 text-[17px] leading-[1.6]\">We have a long record of helping customers develop miniature products and bring them to market quickly. Now we pair that work with Goodfellow’s materials science.</p><p class=\"m-0 text-[17px] leading-[1.6]\">Goodfellow has served science and industry worldwide since 1946, on projects ranging from cochlear implants to the ignition of nuclear fusion. Its aim is to be your partner for every specialist material, designed, manufactured and delivered worldwide.</p><p class=\"m-0 text-[17px] leading-[1.6]\">Together, we can speed up product development across a wide range of industries.</p><div class=\"flex flex-wrap gap-x-6 gap-y-2 pt-1\"><a class=\"gf-btn gf-btn--tertiary\" href=\"https://www.goodfellow.com/usa/about-us\">About Goodfellow →</a><a class=\"gf-btn gf-btn--tertiary\" href=\"https://www.goodfellow.com/usa/resources/category/case-studies/\">Case Studies →</a><a class=\"gf-btn gf-btn--tertiary\" href=\"https://www.goodfellow.com/usa/services/goodfellow-technical-solutions\">Goodfellow Technical Solutions →</a></div></div>\n      <div class=\"min-w-0 flex-[1_1_480px]\"><img class=\"h-[300px] w-full rounded-lg object-cover sm:h-[400px]\" src=\"/wp-content/uploads/2026/09/pl-auto-mat-materials-1.webp\" alt=\"\" loading=\"lazy\"></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-stats"
+  },
+  "elements": [
+   {
+    "id": "g7materi04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-brand-tertiary text-white\" aria-label=\"Goodfellow materials at a glance\"><div class=\"gf-wrap grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-8 py-14\"><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1946</div><div class=\"mt-2 text-sm text-white/78\">Goodfellow supplying science and industry since</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">170,000+</div><div class=\"mt-2 text-sm text-white/78\">Materials available through the Goodfellow Group</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1 µm</div><div class=\"mt-2 text-sm text-white/78\">Features machined as small as</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">9</div><div class=\"mt-2 text-sm text-white/78\">Material families we machine in-house</div></div></div></section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-materials"
+  },
+  "elements": [
+   {
+    "id": "g7materi05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-page\">\n  <div class=\"gf-wrap pb-16 lg:pb-24 pt-16 lg:pt-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Materials we machine</h2><p class=\"gf-lede\">Choose a material to see what we can make with it, or send us your drawing and we will recommend one.</p></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-6\"><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/metal/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-mat-metalparts-1.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Metal Parts</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precise features in almost any metal, as small as 1 micron.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/plastics/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2011/11/MicroFluidics_HiREZ-2-768x569.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Plastic Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Almost any polymer, from a single prototype to production runs.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/pressure-sensitive-adhesives/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2024/11/AdhesiveLayer_TSorterberg_030124-768x507.png.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Pressure-Sensitive Adhesives</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precision cutting and patterning of adhesive layers.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/thin-metal-foils/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2024/11/Metal-foil-768x484.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Thin Metal Foils</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Laser machining of thin metal foils.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/kapton-polyimide/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2019/11/kapton-1.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Kapton® Polyimide</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Kapton® HN and VN held in stock, ready to machine.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/ceramics/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2018/07/laser-cutting-ceramic-768x508.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Ceramics and PZT</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Laser cutting of ceramics and PZT.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/microfluidics-polymers-vs-glass/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2016/04/MFluidicsJeri-768x375.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Microfluidics: Polymers vs. Glass</h3><p class=\"m-0 text-[15px] leading-[1.6]\">How to choose the right substrate for your microfluidic device.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/silicon-2/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2018/01/PP_SIL_WAFER_2-768x561.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Silicon Wafers</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Laser micromachining of silicon wafers.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/material/glass/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2010/12/2d-barcode-at-20x-on-glass2-e1403210566985.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Glass</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micromachining of glass substrates.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Material →</span></div></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi06c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "06-goodfellow"
+  },
+  "elements": [
+   {
+    "id": "g7materi06h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-subtle\" id=\"materials-from-goodfellow\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Materials from Goodfellow</h2><p class=\"gf-lede\">Source the raw material for your part from Goodfellow’s catalogue of more than 170,000 products.</p></div><a class=\"gf-btn gf-btn--secondary\" href=\"https://www.goodfellow.com/usa/\">Visit Goodfellow Advanced Materials →</a></div>\n    <div class=\"grid grid-cols-[repeat(auto-fill,minmax(min(260px,100%),1fr))] gap-3\"><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Alloys<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Biopolymers<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Ceramics<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Chemical Compounds<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Composites<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Compounds<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Gemstones<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Glasses<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Intermetallics<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Metals<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Nanomaterials<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Polymers<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Polymer Composites<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Precious Metals<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"https://www.goodfellow.com/usa/material/\">Rare Earth Metals<span class=\"text-cta\" aria-hidden=\"true\">→</span></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi07c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "07-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7materi07h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7materi08c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "08-cta"
+  },
+  "elements": [
+   {
+    "id": "g7materi08h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2 text-white\">Talk to the team.</h2><p class=\"gf-lede max-w-[60ch] text-white/78\">Send us a drawing or a short description of your project, and our engineers will recommend a material and process.</p></div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/contact/\">Email Us</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]

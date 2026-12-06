@@ -25,6 +25,22 @@ PAGES = {
     "contact": {"title": "Contact (DS 2027 draft)", "slug": "contact-ds2027"},
     "quote": {"title": "Request a Project Quote (DS 2027 draft)", "slug": "project-quote-ds2027"},
     "thanks": {"title": "Thank You", "slug": "thank-you"},
+    # Services and materials (2026-12-06). `replaces` = the live post the draft is meant to swap with.
+    "services": {"title": "Services & Applications", "slug": "services-applications-ds2027", "replaces": 12371},
+    "svc-laser": {"title": "Laser Micromachining Services", "slug": "laser-micromachining-ds2027", "type": "post_services", "replaces": 12240},
+    "svc-cnc": {"title": "CNC Micromachining Services", "slug": "cnc-micro-machining-services-ds2027", "type": "post_services", "replaces": 12239},
+    "svc-mhd": {"title": "Laser Micro-Hole Drilling Services", "slug": "micro-hole-drilling-ds2027", "type": "post_services", "replaces": 12241},
+    "svc-rp": {"title": "Rapid Prototyping Services", "slug": "rapid-prototyping-services-ds2027", "type": "post_services", "replaces": 12242},
+    "svc-3dp": {"title": "3D Printing Contract Services", "slug": "3d-printing-contract-services-ds2027", "type": "post_services", "replaces": 12243},
+    "materials": {"title": "Materials", "slug": "materials-ds2027", "replaces": 12388},
+    "mat-metal": {"title": "Metal Parts", "slug": "metal-ds2027", "type": "post_material", "replaces": 12400},
+    "mat-adhesives": {"title": "Pressure-Sensitive Adhesives", "slug": "pressure-sensitive-adhesives-ds2027", "type": "post_material", "replaces": 12397},
+    "mat-glass": {"title": "Glass", "slug": "glass-ds2027", "type": "post_material", "replaces": 12398},
+    "mat-kapton": {"title": "Kapton Polyimide", "slug": "kapton-polyimide-ds2027", "type": "post_material", "replaces": 12399},
+    "mat-plastics": {"title": "Plastic Micromachining", "slug": "plastics-ds2027", "type": "post_material", "replaces": 12401},
+    "mat-polymers": {"title": "Polymers", "slug": "polymers-ds2027", "type": "post_material", "replaces": 12402, "parent": 12401},
+    "mat-stainless": {"title": "Stainless Steel", "slug": "stainless-steel-ds2027", "type": "post_material", "replaces": 12403, "parent": 12400},
+    "mat-foils": {"title": "Thin Metal Foils", "slug": "thin-metal-foils-ds2027", "type": "post_material", "replaces": 12404},
 }
 SCRIPT = re.compile(r'<script data-gf-src="(forms/[a-z-]+\.js)"></script>')
 
@@ -46,7 +62,10 @@ def page_data(name: str) -> list:
     out = []
     for i, f in enumerate(sorted((HERE / name).glob("[0-9][0-9]-*.html")), start=1):
         html = SCRIPT.sub(lambda m: bundle(m.group(1)), f.read_text())
-        key = f"{name[:4]}{i:02d}"
+        # The first four pages keep their original ids (already live); later ones need more than 4
+        # characters to stay distinct (svc-laser vs svc-cnc).
+        base = name[:4] if name in ("home", "contact", "quote", "thanks") else re.sub(r"[^a-z0-9]", "", name)[:6]
+        key = f"{base}{i:02d}"
         out.append({
             "id": f"g7{key}c", "elType": "container", "isInner": False,
             "settings": {"content_width": "full", "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": True},

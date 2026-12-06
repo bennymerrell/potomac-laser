@@ -1,0 +1,187 @@
+{
+  "run": "20261206-ds2027-svcmat",
+  "line": "staging",
+  "site": "https://wptest.potomac-laser.com",
+  "route": "novamira --site wptest.potomac-laser.com",
+  "requested": "2026-12-06: services and materials pages to the Design canvas (Artboard-2sz7, ServiceDetail, Artboard-dpk4, MaterialMetal)",
+  "gates": {
+    "right_site": "pass",
+    "backup": "UpdraftPlus 223093734e12, 22.0 h old at the first write (<24 h)"
+  },
+  "content": {
+    "canvas_copy": [
+      "services index",
+      "laser micromachining",
+      "materials hub",
+      "metal parts"
+    ],
+    "spec_content": "CNC, micro-hole drilling, rapid prototyping, 3D printing; adhesives, glass, kapton, plastics, polymers, stainless, foils (specs/pl-auto-*/spec.yaml)",
+    "placeholders_filled": "testimonials, team photo, card and gallery images from specs/live; hub card images from spec photos or WordPress featured images",
+    "dropped_per_canvas": "group cards and the old quote form on services; eyebrow labels (DS rule)"
+  },
+  "created": {
+    "posts": [
+      {
+        "page": "mat-adhesives",
+        "post_id": 12571,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-adhesives/",
+        "replaces": 12397
+      },
+      {
+        "page": "mat-foils",
+        "post_id": 12577,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-foils/",
+        "replaces": 12404
+      },
+      {
+        "page": "mat-glass",
+        "post_id": 12572,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-glass/",
+        "replaces": 12398
+      },
+      {
+        "page": "mat-kapton",
+        "post_id": 12573,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-kapton/",
+        "replaces": 12399
+      },
+      {
+        "page": "mat-metal",
+        "post_id": 12570,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-metal/",
+        "replaces": 12400
+      },
+      {
+        "page": "mat-plastics",
+        "post_id": 12574,
+        "type": "post_material",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-plastics/",
+        "replaces": 12401
+      },
+      {
+        "page": "mat-polymers",
+        "post_id": 12575,
+        "type": "post_material",
+        "parent": 12401,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-polymers/",
+        "replaces": 12402
+      },
+      {
+        "page": "mat-stainless",
+        "post_id": 12576,
+        "type": "post_material",
+        "parent": 12400,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/mat-stainless/",
+        "replaces": 12403
+      },
+      {
+        "page": "materials",
+        "post_id": 12569,
+        "type": "page",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/materials/",
+        "replaces": 12388
+      },
+      {
+        "page": "services",
+        "post_id": 12563,
+        "type": "page",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/services/",
+        "replaces": 12371
+      },
+      {
+        "page": "svc-3dp",
+        "post_id": 12568,
+        "type": "post_services",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/svc-3dp/",
+        "replaces": 12243
+      },
+      {
+        "page": "svc-cnc",
+        "post_id": 12565,
+        "type": "post_services",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/svc-cnc/",
+        "replaces": 12239
+      },
+      {
+        "page": "svc-laser",
+        "post_id": 12564,
+        "type": "post_services",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/svc-laser/",
+        "replaces": 12240
+      },
+      {
+        "page": "svc-mhd",
+        "post_id": 12566,
+        "type": "post_services",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/svc-mhd/",
+        "replaces": 12241
+      },
+      {
+        "page": "svc-rp",
+        "post_id": 12567,
+        "type": "post_services",
+        "parent": 0,
+        "status": "draft",
+        "template": "elementor_header_footer",
+        "source": "framework/gf2027/pages/svc-rp/",
+        "replaces": 12242
+      }
+    ],
+    "meta": "_gf2027_replaces on each draft = the live post it is meant to swap with"
+  },
+  "modified": {
+    "cache": "uploads/windpress/cache/tailwind.css rebuilt with the 15 pages' sections in the scan (51,989 B); WP Rocket minified copy cleared"
+  },
+  "verified": "7 drafts rendered server-side and mounted in one Chrome tab (services index, laser, cnc, materials hub, metal, glass, plastics): sections complete, h1 56px design accents, cards 8px + shadow-1, images 420/240/180 px, none broken, no horizontal overflow, no empty headings; FAQ one-open-at-a-time; plastics tabs click + arrow keys; material sub-nav current + accent underline; metal gallery 6 captions. Verify copies deleted.",
+  "not_done": [
+    "not published: the live pages listed in `replaces` are unchanged; go-live (swap) needs the user's approval",
+    "the 8 older block-theme services and 4 older materials are outside the canvas and unchanged",
+    "galleries other than Metal have no captions (specs carry none)",
+    "phone/tablet layouts not checked"
+  ]
+}

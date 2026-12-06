@@ -1,0 +1,410 @@
+[
+ {
+  "id": "g7svcmhd01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Service hero (canvas ServiceDetail). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-col gap-5 pt-16 pb-[72px] lg:pt-20 lg:pb-[88px]\">\n    <nav class=\"flex flex-wrap items-center gap-2 text-sm text-white/72\" aria-label=\"Breadcrumb\"><a class=\"strip-link\" href=\"/\">Home</a><span aria-hidden=\"true\">/</span><a class=\"strip-link\" href=\"/services-applications/\">Services</a><span aria-hidden=\"true\">/</span><span class=\"text-white\" aria-current=\"page\">Laser Micro-Hole Drilling</span></nav>\n    <h1 class=\"gf-h1 max-w-[20ch] text-white\">Laser <span class=\"text-accent\">micro-hole drilling</span></h1>\n    <p class=\"gf-hero-lede\">Laser microhole drilling is a non-contact process that produces precise, repeatable micro-scale holes in metals, polymers, glass, silicon, and ceramics, with diameters from 2 µm to 100 µm , and down to roughly 1 µm depending on material and geometry. Goodfellow Microfabrication matches UV and IR laser sources with micro-CNC drilling for medical, semiconductor, aerospace, and industrial applications.</p>\n    <div class=\"flex flex-wrap gap-3 pt-2\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Upload Drawing / CAD</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/project-quote/\">Request a Quote</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-stats"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- By the numbers. -->\n<section class=\"bg-brand-tertiary text-white\" aria-label=\"By the numbers\">\n  <div class=\"gf-wrap grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-8 py-14\"><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">2µm</div><div class=\"mt-2 text-sm text-white/78\">Min Hole Dia</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">100µm</div><div class=\"mt-2 text-sm text-white/78\">Hole Range</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">Multi-Axis</div><div class=\"mt-2 text-sm text-white/78\">Drilling</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">24h</div><div class=\"mt-2 text-sm text-white/78\">Rapid Response</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1982</div><div class=\"mt-2 text-sm text-white/78\">Est.</div></div></div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-why"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Why Goodfellow Microfabrication (team photo from the live page; the canvas leaves a placeholder). -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"flex flex-wrap items-center gap-x-20 gap-y-12\">\n      <div class=\"flex flex-[1_1_480px] flex-col gap-4\">\n        <h2 class=\"gf-h2\">Why Goodfellow Microfabrication</h2>\n        <p class=\"m-0 text-[17px] leading-[1.6]\">We deliver precision laser micro-hole drilling for micro-scale components, from single prototypes through to high-volume production, with in-house engineering, multiple drilling technologies, and full quality control.</p>\n        <ul class=\"m-0 flex list-none flex-col gap-3 p-0\"><li class=\"flex gap-3 text-base leading-[1.6] text-fg-1\"><svg class=\"mt-1 flex-none text-cta\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"></path></svg><span><strong>Holes down to 2 µm</strong>, ultra-small, repeatable micro-holes across metals, polymers, glass, and ceramics.</span></li><li class=\"flex gap-3 text-base leading-[1.6] text-fg-1\"><svg class=\"mt-1 flex-none text-cta\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"></path></svg><span><strong>Tight positional control</strong>, NIST-traceable stages and full inspection for consistent hole size and placement.</span></li><li class=\"flex gap-3 text-base leading-[1.6] text-fg-1\"><svg class=\"mt-1 flex-none text-cta\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"></path></svg><span><strong>High-speed throughput</strong>, thousands of holes drilled quickly and repeatably, from prototype to production.</span></li><li class=\"flex gap-3 text-base leading-[1.6] text-fg-1\"><svg class=\"mt-1 flex-none text-cta\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"></path></svg><span><strong>Multiple technologies in-house</strong>, UV and IR laser sources plus micro-CNC drilling, matched to your material.</span></li><li class=\"flex gap-3 text-base leading-[1.6] text-fg-1\"><svg class=\"mt-1 flex-none text-cta\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"></path></svg><span><strong>Engineering support</strong>, guidance on hole diameter, taper, edge quality, and spacing to improve manufacturability.</span></li></ul>\n        <p class=\"mt-2 mb-0 text-sm text-fg-3\">Upload STEP, STL, or PDF, our engineers review it for manufacturability.</p>\n      </div>\n      <div class=\"min-w-0 flex-[1_1_480px]\"><img class=\"h-[300px] w-full rounded-lg object-cover sm:h-[420px]\" src=\"/wp-content/uploads/2026/08/pl-auto-whyus-team.jpg\" alt=\"The Goodfellow Microfabrication team\" loading=\"lazy\"></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-explore"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Explore our precision capabilities (the other services). -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Explore our precision capabilities</h2></div><a class=\"gf-btn gf-btn--tertiary\" href=\"/services-applications/\">Explore Applications →</a></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-6\"><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/cnc-micro-machining-services/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/08/pl-auto-service-cnc-micromachining.jpg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">CNC Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">4-axis CNC milling and drilling for fine-feature and engineering plastics where repeatable tolerance control matters.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/laser-micromachining/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/08/pl-auto-service-laser-micromachining.jpg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Laser Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">UV, IR and structured polymer film for nozzles incredibly ultra-fine, perfectly uniform backlit micro-holes.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/rapid-prototyping-services/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/08/pl-auto-service-rapid-prototyping.jpg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Rapid Prototyping</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Fast-turn prototype paths for teams that need DFM feedback, material parts on compressed timelines.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services-applications/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/08/pl-auto-service-hybrid-cnc-laser.jpg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Hybrid CNC + Laser</h3><p class=\"m-0 text-[15px] leading-[1.6]\">A medical-grade stainless steel stent part, CNC macro structural feature machined and laser-cut.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/bonding-assembly/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/08/pl-auto-service-bonding-assembly.jpg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Bonding &amp; Assembly</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precision alignment, bonding, micro-assembled components flawlessly bonded and aligned data.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-sectors"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Applications by sector. -->\n<section class=\"bg-page\" id=\"applications\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Applications by sector</h2><p class=\"gf-lede\">Each sector has its own precision route and typical materials. Every project includes a DFM review, with no minimum order and 24 to 48 hour prototype turnaround.</p></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6\"><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Microfluidics</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precision micro-holes and orifices in polymer and glass substrates for fluid control, filtration, and dosing, with clean edges and tight diameter control.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm\"><span class=\"text-fg-3\">Typical materials</span><br><span class=\"font-medium text-fg-1\">PMMA, COC, Borosilicate Glass, PTFE, PEEK</span></div><a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/project-quote/\">Upload CAD →</a></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Aerospace</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Cooling and effusion holes, sensor orifices, and precision metal components, drilled with IR lasers and multi-axis systems for angled and shaped holes.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm\"><span class=\"text-fg-3\">Typical materials</span><br><span class=\"font-medium text-fg-1\">Titanium Grade 5, Aluminium 6061, Invar 36, Stainless 316L, Titanium Grade 23</span></div><a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/project-quote/\">Upload CAD →</a></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Semiconductor</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Probe-card micro-holes in silicon nitride, ceramics, and engineered substrates, holes as small as 2 microns with tight positional tolerances.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm\"><span class=\"text-fg-3\">Typical materials</span><br><span class=\"font-medium text-fg-1\">Silicon Wafer, Copper, Aluminium 6061, Stainless 316L, Borosilicate Glass</span></div><a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/project-quote/\">Upload CAD →</a></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Photonics &amp; Optics</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Apertures, fiber-alignment holes, and connector features where tight tolerance on hole diameter and position is critical, on NIST-traceable Aerotech stages.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm\"><span class=\"text-fg-3\">Typical materials</span><br><span class=\"font-medium text-fg-1\">Invar 36, Aluminium 6061, Borosilicate Glass, Silicon Wafer, Copper</span></div><a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/project-quote/\">Upload CAD →</a></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Electronics / MEMS</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Vias and micro-holes in Kapton, thin foils, and flex substrates, plus high-speed drilling of thousands of holes quickly and repeatably.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm\"><span class=\"text-fg-3\">Typical materials</span><br><span class=\"font-medium text-fg-1\">Kapton®, Copper, Aluminium 6061, Stainless 316L, PEEK</span></div><a class=\"gf-btn gf-btn--tertiary self-start\" href=\"/project-quote/\">Upload CAD →</a></div></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd06c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "06-capabilities"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd06h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Capabilities. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Laser micro-hole drilling capabilities</h2><p class=\"gf-lede\">Engineering guidance, not fixed spec promises.</p></div></div>\n    <dl class=\"m-0 border-t border-line-1\"><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Hole diameter</dt><dd class=\"m-0 text-base leading-[1.6]\">to</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Hole geometry</dt><dd class=\"m-0 text-base leading-[1.6]\">· angled and shaped holes via multi-axis systems</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Throughput</dt><dd class=\"m-0 text-base leading-[1.6]\">of holes drilled quickly and repeatably in a single run</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Metals</dt><dd class=\"m-0 text-base leading-[1.6]\">Stainless steel, titanium, aluminium, copper, brass, tantalum, nickel, nitinol</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Polymers</dt><dd class=\"m-0 text-base leading-[1.6]\">Kapton (PI), PC, PEEK, nylon, Mylar, PE, ABS, silicone (PDMS)</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Min order quantity</dt><dd class=\"m-0 text-base leading-[1.6]\">, from early prototype through production transfer</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Team response</dt><dd class=\"m-0 text-base leading-[1.6]\">rapid response to new drawings, specifications, and quote requests</dd></div><div class=\"grid grid-cols-1 gap-x-8 gap-y-2 border-b border-line-1 py-[18px] sm:grid-cols-[minmax(160px,240px)_minmax(0,1fr)]\"><dt class=\"text-[15px] font-semibold text-fg-1\">Inspection</dt><dd class=\"m-0 text-base leading-[1.6]\">Optical metrology, positional verification, first-article review · ISO 13485:2016 processes</dd></div></dl>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd07c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "07-process"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd07h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Process selection. -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">UV Laser vs. IR Laser vs. Micro-CNC Drilling</h2><p class=\"gf-lede\">Use this guide to identify the right process, or combine them for the best result.</p></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6\"><div class=\"gf-card flex flex-col gap-2.5 p-7 shadow-[inset_0_4px_0_var(--color-accent)]\"><h3 class=\"gf-h3\">UV Laser Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Very small, clean-edged holes, Heat-sensitive substrates.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm text-fg-3\">Best for <span class=\"font-semibold text-fg-1\">Transparent and clear polymers</span></div></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">IR Laser Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">High-aspect-ratio holes, Non-contact processing.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm text-fg-3\">Best for <span class=\"font-semibold text-fg-1\">Metals, ceramics, and silicon</span></div></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><h3 class=\"gf-h3\">Micro-CNC Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Thicker materials, Straight-wall precision.</p><div class=\"mt-auto border-t border-line-2 pt-3 text-sm text-fg-3\">Best for <span class=\"font-semibold text-fg-1\">Larger holes or zero taper</span></div></div></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd08c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "08-workflow"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd08h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- From CAD to finished part. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">From CAD to finished part</h2></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-8\"><div class=\"flex flex-col gap-3\"><span class=\"gf-step-num\" aria-hidden=\"true\">1</span><h3 class=\"m-0 text-[18px] font-bold leading-[1.3] text-fg-1\">Submit Your Brief</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Share your drawing, CAD file, application goal, tolerance needs, or early-stage project requirements.</p></div><div class=\"flex flex-col gap-3\"><span class=\"gf-step-num\" aria-hidden=\"true\">2</span><h3 class=\"m-0 text-[18px] font-bold leading-[1.3] text-fg-1\">Select Material</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Use your own material or source precision metals, polymers, ceramics, and specialist grades through Goodfellow.</p></div><div class=\"flex flex-col gap-3\"><span class=\"gf-step-num\" aria-hidden=\"true\">3</span><h3 class=\"m-0 text-[18px] font-bold leading-[1.3] text-fg-1\">Engineering Review</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Collaborative DFM review to align geometry, material, tolerances, process route, and manufacturability.</p></div><div class=\"flex flex-col gap-3\"><span class=\"gf-step-num\" aria-hidden=\"true\">4</span><h3 class=\"m-0 text-[18px] font-bold leading-[1.3] text-fg-1\">Manufacture &amp; Validate</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Laser or micro-CNC drilling with in-process inspection, positional verification, and optional validation support.</p></div><div class=\"flex flex-col gap-3\"><span class=\"gf-step-num\" aria-hidden=\"true\">5</span><h3 class=\"m-0 text-[18px] font-bold leading-[1.3] text-fg-1\">Deliver or Scale</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Move from prototype into repeat production with documented outputs, traceability, and scale-up support.</p></div></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd09c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "09-testimonials"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd09h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- What our customers say (quotes from the live page; the canvas leaves placeholders). -->\n<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">What our customers say</h2></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6\"><div class=\"gf-card flex flex-col gap-2.5 p-7\"><p class=\"m-0 text-[17px] leading-[1.6] text-fg-1\">“I could have made these (shadow masks with 10-micron diameter holes) myself in the lab, but the learning curve was high for the size of micro hole drilling we needed. That’s why I sought out Potomac Photonics. …”</p><div class=\"mt-auto border-t border-line-2 pt-3\"><div class=\"text-[15px] font-semibold text-fg-1\">Jean Anne Currivan</div><div class=\"text-sm text-fg-3\">MIT Research Assistant</div></div></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><p class=\"m-0 text-[17px] leading-[1.6] text-fg-1\">“We are developing a robotic capsule endoscope which is capable of mobility within the gastrointestinal tract. . . Potomac Photonics produces micro-drilled polyimide sheets that we use as molds to fabricate the micro-patterned polymers. . .”</p><div class=\"mt-auto border-t border-line-2 pt-3\"><div class=\"text-[15px] font-semibold text-fg-1\">Levin Sliker</div><div class=\"text-sm text-fg-3\">Graduate Research Fellow at the University of Colorado Boulder</div></div></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><p class=\"m-0 text-[17px] leading-[1.6] text-fg-1\">“… The edges are consistently clean, even under magnification. They have turned orders around much more quickly than I am used to, and most importantly, communication is good. …”</p><div class=\"mt-auto border-t border-line-2 pt-3\"><div class=\"text-[15px] font-semibold text-fg-1\">Ben Cramer</div><div class=\"text-sm text-fg-3\">Joint Center for Earth Systems Technology. University of Maryland Baltimore County</div></div></div></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd10c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "10-faq"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd10h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Frequently asked questions (toggles: forms/faq.js). -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Frequently asked questions</h2></div><a class=\"gf-btn gf-btn--secondary\" href=\"/contact/\">Ask a Technical Question</a></div>\n    <div class=\"gf-faq border-t border-line-1\"><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"true\" aria-controls=\"faq-mhd-0\">What is laser micro-hole drilling?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-0\">Laser microhole drilling is a non-contact process used to produce precise, repeatable micro-scale holes. It is a core capability at Goodfellow Microfabrication, which drills holes from 2 µm to 100 µm and, depending on material and geometry, down to roughly 1 micron.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-1\">How small a hole can Goodfellow Microfabrication drill?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-1\" hidden>Goodfellow Microfabrication drills micro-holes from 2 µm to 100 µm and continually develops new processes that push feature sizes smaller, down to about 1 micron. The achievable size depends on the material, thickness, hole shape, and taper.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-2\">What materials can be laser micro-hole drilled?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-2\" hidden>Goodfellow Microfabrication drills polymers including polyimide (Kapton), polycarbonate, PEEK, polyamide (nylon), BoPET (Mylar), polyethylene, ABS, and silicone (PDMS); metals including stainless steel, copper, brass, tantalum, titanium, aluminium, nickel, and nitinol; and other materials such as ceramics, glass, and silicon wafers.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-3\">Which laser process is used for my material?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-3\" hidden>The drilling technology depends on the material and application. Transparent polymers are often processed with UV laser sources, while metals and ceramics typically require IR laser systems. For larger features or zero taper, Goodfellow Microfabrication also offers micro-CNC drilling, keeping multiple technologies in-house.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-4\">What factors affect a micro-hole drilling project?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-4\" hidden>Key factors include material thickness, hole diameter, edge quality, hole shape, taper, and the required centre-to-centre spacing between holes. Each parameter directly affects process selection and the achievable result.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-5\">Can you drill large arrays, or angled and shaped holes?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-5\" hidden>Yes. Goodfellow Microfabrication's capabilities include multi-axis drilling systems for angled and shaped holes, and high-speed setups designed to drill thousands of holes quickly and repeatably. Supported thicknesses range from ultra-thin films to components several millimetres thick.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-6\">Do you offer CCIT leak-test hole drilling?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-6\" hidden>Yes. Goodfellow Microfabrication provides laser drilling for container closure integrity (CCIT) leak testing, creating micro holes from 2 µm to 100 µm in glass, plastic, and metals. Its ISO 13485:2016 certified processes support high quality and rapid turnaround, often completing projects within a week.</div></div><div class=\"border-b border-line-1\"><button class=\"faq-q\" type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-mhd-7\">Can you drill probe cards and catheter micro-holes?<span class=\"gf-faq-icon\" aria-hidden=\"true\">+</span></button><div class=\"gf-faq-a pr-12 pb-6 text-base leading-[1.7] text-fg-2\" id=\"faq-mhd-7\" hidden>Yes. For probe cards, Goodfellow Microfabrication drills holes as small as 2 microns with the tight positional tolerances these applications require, in polymers, ceramics, and other engineered substrates. For catheters, high-precision NIST-traceable Aerotech stages meet tight tolerances on hole diameter and position, including thicker materials for fibre optics of 125 microns and greater.</div></div></div>\n  </div>\n</section>\n<script>/* gf2027 forms/faq.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgRkFRIHRvZ2dsZXMgKGNhbnZhcyBTZXJ2aWNlRGV0YWlsOiBvbmUgYW5zd2VyIG9wZW4gYXQgYSB0aW1lLCB0aGUgZmlyc3Qgb3BlbiBvbiBsb2FkKS4KICAgTWFya3VwOiAuZ2YtZmFxID4gZGl2ID4gYnV0dG9uLmZhcS1xW2FyaWEtY29udHJvbHNdICsgLmdmLWZhcS1hW2lkXS4gKi8KdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBkb2N1bWVudDsKKHNjb3BlLnF1ZXJ5U2VsZWN0b3JBbGwoIi5nZi1mYXE6bm90KFtkYXRhLWdmLXdpcmVkXSkiKS5sZW5ndGggPyBzY29wZSA6IGRvY3VtZW50KS5xdWVyeVNlbGVjdG9yQWxsKCIuZ2YtZmFxOm5vdChbZGF0YS1nZi13aXJlZF0pIikuZm9yRWFjaChmdW5jdGlvbiAoZmFxKSB7CiAgZmFxLmRhdGFzZXQuZ2ZXaXJlZCA9ICIxIjsKICB2YXIgYnV0dG9ucyA9IGZhcS5xdWVyeVNlbGVjdG9yQWxsKCJidXR0b24uZmFxLXEiKTsKICBmdW5jdGlvbiBzZXQoYnRuLCBvcGVuKSB7CiAgICB2YXIgYSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGJ0bi5nZXRBdHRyaWJ1dGUoImFyaWEtY29udHJvbHMiKSk7CiAgICBidG4uc2V0QXR0cmlidXRlKCJhcmlhLWV4cGFuZGVkIiwgb3BlbiA/ICJ0cnVlIiA6ICJmYWxzZSIpOwogICAgaWYgKGEpIHsgYS5oaWRkZW4gPSAhb3BlbjsgfQogICAgdmFyIGljb24gPSBidG4ucXVlcnlTZWxlY3RvcigiLmdmLWZhcS1pY29uIik7CiAgICBpZiAoaWNvbikgeyBpY29uLnRleHRDb250ZW50ID0gb3BlbiA/ICJcdTIyMTIiIDogIisiOyB9CiAgfQogIGJ1dHRvbnMuZm9yRWFjaChmdW5jdGlvbiAoYnRuKSB7CiAgICBzZXQoYnRuLCBidG4uZ2V0QXR0cmlidXRlKCJhcmlhLWV4cGFuZGVkIikgPT09ICJ0cnVlIik7CiAgICBidG4uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBvcGVuID0gYnRuLmdldEF0dHJpYnV0ZSgiYXJpYS1leHBhbmRlZCIpICE9PSAidHJ1ZSI7CiAgICAgIGJ1dHRvbnMuZm9yRWFjaChmdW5jdGlvbiAoYikgeyBzZXQoYiwgZmFsc2UpOyB9KTsKICAgICAgc2V0KGJ0biwgb3Blbik7CiAgICB9KTsKICB9KTsKfSk7Cgp9KSgpOw=='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd11c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "11-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd11h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svcmhd12c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "12-cta"
+  },
+  "elements": [
+   {
+    "id": "g7svcmhd12h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Talk to the team (canvas copy). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2 text-white\">Talk to the team.</h2><p class=\"gf-lede max-w-[60ch] text-white/78\">Share your drawings and feature requirements. Our engineers review every design and respond within 24 hours.</p></div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/contact/\">Email Us</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]

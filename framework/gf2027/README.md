@@ -14,6 +14,8 @@ Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
 | `vendor.css` | Plugin overrides (Weglot language switcher). **Unlayered on purpose**: plugin CSS is unlayered and beats any layer. Imported last in `main.css` | Hand |
 | `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON | Hand + generated |
 | `pages/` | Home, Contact, Project Quote, Thank You sections + form scripts; `build_pages.py` assembles Elementor JSON | Hand + generated |
+| `pages/gen_services.py`, `pages/gen_svcmat.py` | Generate the services index, 5 service pages, materials hub and 8 material pages (`pages/services/`, `svc-*/`, `materials/`, `mat-*/`) from the Design canvas plus `specs/pl-auto-*/spec.yaml`; run them, then `build_pages.py` | Generated |
+| `pages/forms/faq.js`, `pages/forms/tabs.js` | FAQ (one answer open at a time) and material tabs (click + arrow keys) | Hand |
 | `blog/` | `gf-blog.php` (the code of Code Snippet 20: blog index + article template) and `gf-newsletter.js` (built from `pages/forms/`) | Hand + generated |
 | `build_cache.py` | Compiles WindPress's cached front-end CSS (see below) | Hand |
 | `fonts/` | Poppins 300/400/500/700 woff2 from the DS | DS |

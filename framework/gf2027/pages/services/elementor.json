@@ -1,0 +1,274 @@
+[
+ {
+  "id": "g7servic01c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "01-hero"
+  },
+  "elements": [
+   {
+    "id": "g7servic01h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Services index (canvas Artboard-2sz7). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-col gap-5 pt-16 pb-[72px] lg:pt-20 lg:pb-[88px]\">\n    <nav class=\"flex flex-wrap items-center gap-2 text-sm text-white/72\" aria-label=\"Breadcrumb\"><a class=\"strip-link\" href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span class=\"text-white\" aria-current=\"page\">Services</span></nav>\n    <h1 class=\"gf-h1 max-w-[20ch] text-white\">Precision micromanufacturing <span class=\"text-accent\">for demanding applications</span></h1>\n    <p class=\"gf-hero-lede\">From small-hole drilling with features as small as 1 micron to aerospace components and microfluidic devices for biotech and medical diagnostics.</p>\n    <div class=\"flex flex-wrap gap-3 pt-2\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Request a Quote</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/project-quote/\">Upload CAD</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic02c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "02-stats"
+  },
+  "elements": [
+   {
+    "id": "g7servic02h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-brand-tertiary text-white\" aria-label=\"Goodfellow Microfabrication at a glance\"><div class=\"gf-wrap grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-8 py-14\"><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">12</div><div class=\"mt-2 text-sm text-white/78\">Capabilities</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1 µm</div><div class=\"mt-2 text-sm text-white/78\">Smallest feature</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">±10 µm</div><div class=\"mt-2 text-sm text-white/78\">Typical tolerance</div></div><div class=\"border-l-2 border-accent pl-[18px]\"><div class=\"text-[44px] font-bold leading-none tracking-[-0.02em]\">1982</div><div class=\"mt-2 text-sm text-white/78\">Established</div></div></div></section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic03c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "03-services"
+  },
+  "elements": [
+   {
+    "id": "g7servic03h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-page\" id=\"services\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Our services</h2><p class=\"gf-lede\">A growing list of capabilities. We keep developing new micromanufacturing methods to meet what the market needs.</p></div></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-6\"><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/rapid-prototyping-services/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-service-1.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Rapid Prototyping</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Fast prototype turnaround, with design-for-manufacturability feedback.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/cnc-micro-machining-services/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-service-2.jpeg\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">CNC Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">4-axis milling and drilling of fine features in metals and engineering plastics, to ±10 µm.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/micro-hole-drilling/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-service-3.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Laser Micro-Hole Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Holes down to 1 micron in almost any substrate: vias, nozzles, filters and dense arrays.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/laser-micromachining/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-service-4.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Laser Micromachining</h3><p class=\"m-0 text-[15px] leading-[1.6]\">UV and IR laser machining of ultra-fine features in metals, polymers, glass, ceramics and thin films.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/services/3d-printing-contract-services/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-service-5.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">3D Printing Contract Services</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micro-scale additive manufacturing for complex geometries.</p><span class=\"mt-auto pt-2 font-medium text-cta\">Learn More →</span></div></a></div>\n    <h3 class=\"mt-14 mb-4 text-[20px] font-bold text-fg-1\">More capabilities</h3>\n    <div class=\"grid grid-cols-[repeat(auto-fill,minmax(min(260px,100%),1fr))] gap-3\"><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/laser-cutting/\">Laser Cutting<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/laser-micromachining-welding/\">Laser Micro Welding<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/laser-marking-applications/\">Laser Marking<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/laser-patterning/\">Laser Patterning<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/3d-printing/\">Micro 3D Printing<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/hot-embossing/\">Hot Embossing<span class=\"text-cta\" aria-hidden=\"true\">→</span></a><a class=\"flex min-h-14 items-center justify-between gap-3 rounded-md border border-line-1 bg-page px-5 text-base font-medium text-fg-1 hover:border-brand-tertiary\" href=\"/services/bonding-assembly/\">Bonding &amp; Assembly<span class=\"text-cta\" aria-hidden=\"true\">→</span></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic04c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "04-applications"
+  },
+  "elements": [
+   {
+    "id": "g7servic04h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-subtle\" id=\"applications\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4\"><div class=\"flex max-w-[720px] flex-col gap-3\"><h2 class=\"gf-h2\">Our applications</h2><p class=\"gf-lede\">Changing the world one micron at a time, for medical device, biotech, semiconductor, automotive and aerospace customers.</p></div><a class=\"gf-btn gf-btn--secondary\" href=\"/applications/\">View All Applications</a></div>\n    <div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-6\"><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/microfluidics/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-1.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Microfluidic Device Fabrication</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micro-drilled vias, channels and ports in glass, polymers and foils, from prototype to scaled production.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/leak-test-hole-drilling/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-2.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">CCIT Leak-Test Calibration</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Laser-drilled micro-holes in glass and polymer vials for container closure integrity and leak-test validation.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/potomac-rd-notebook-invisible-hole-backlighting-applications/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-3.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Invisible Backlighting</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Precise micro-holes for concealed displays and backlit indicators.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/laser-hole-drilling/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-4.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Small-Hole Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Fast, economical small-hole drilling in most materials, down to 1 micron.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/probe-cards/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-5.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Probe Card Micro-Hole Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micro-holes in silicon nitride, polyimide, Ultem and other engineered substrates.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a><a class=\"gf-card flex flex-col overflow-hidden text-fg-2\" href=\"/application/catheter-hole-drilling/\"><img class=\"h-[180px] w-full object-cover\" src=\"/wp-content/uploads/2026/09/pl-auto-sa-app-6.webp\" alt=\"\" loading=\"lazy\"><div class=\"flex flex-1 flex-col gap-2.5 px-7 pt-6 pb-7\"><h3 class=\"gf-h3\">Catheter Micro-Hole Drilling</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Micro-holes in biocompatible catheter materials, made under ISO 13485 with fast turnaround.</p><span class=\"mt-auto pt-2 font-medium text-cta\">View Details →</span></div></a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic05c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "05-estimate"
+  },
+  "elements": [
+   {
+    "id": "g7servic05h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-page\">\n  <div class=\"gf-wrap py-16 lg:py-24\">\n    <div class=\"gf-card flex flex-wrap items-center justify-between gap-x-12 gap-y-6 p-7 shadow-[inset_0_4px_0_var(--color-accent)] sm:p-12\">\n      <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2\">Submit your drawing, get a quick estimate</h2><p class=\"m-0 text-[17px] leading-[1.6]\">Send us a CAD file or drawing. Our engineers review every design for manufacturability and reply within one business day.</p></div>\n      <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Request a Quote</a><a class=\"gf-btn gf-btn--secondary\" href=\"/contact/\">Contact Us</a></div>\n    </div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic06c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "06-features"
+  },
+  "elements": [
+   {
+    "id": "g7servic06h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"bg-subtle\">\n  <div class=\"gf-wrap py-16 lg:py-24\"><div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(400px,100%),1fr))] gap-6\"><div class=\"gf-card flex flex-col gap-2.5 p-7\"><div class=\"text-sm font-medium text-cta\">Materials</div><h3 class=\"m-0 text-[22px] font-bold leading-[1.3] text-fg-1\">Everything you need for your business</h3><p class=\"m-0 text-[15px] leading-[1.6]\">As part of the Goodfellow Group, we can supply more than 170,000 material grades for your precision microfabrication project.</p><a class=\"gf-btn gf-btn--tertiary mt-auto self-start\" href=\"/materials/\">Explore Materials →</a></div><div class=\"gf-card flex flex-col gap-2.5 p-7\"><div class=\"text-sm font-medium text-cta\">Industries</div><h3 class=\"m-0 text-[22px] font-bold leading-[1.3] text-fg-1\">Trusted since 1982</h3><p class=\"m-0 text-[15px] leading-[1.6]\">Recognised by commercial and government agencies for work in medical device manufacturing, biotech and electronics fabrication, from our facility at bwtech@UMBC Research and Technology Park in Baltimore.</p><a class=\"gf-btn gf-btn--tertiary mt-auto self-start\" href=\"/about-our-group/\">About Our Group →</a></div></div></div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic07c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "07-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7servic07h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7servic08c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "08-cta"
+  },
+  "elements": [
+   {
+    "id": "g7servic08h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2 text-white\">Have a part in mind?</h2><p class=\"gf-lede max-w-[60ch] text-white/78\">Share your CAD files and tolerance requirements. Our engineers review every design for manufacturability and respond within one business day.</p></div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Request a Quote</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/contact/\">Contact Us</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ }
+]
