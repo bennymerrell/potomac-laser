@@ -340,40 +340,6 @@
   ]
  },
  {
-  "id": "g7svclas11c",
-  "elType": "container",
-  "isInner": false,
-  "settings": {
-   "content_width": "full",
-   "padding": {
-    "unit": "px",
-    "top": "0",
-    "right": "0",
-    "bottom": "0",
-    "left": "0",
-    "isLinked": true
-   },
-   "flex_gap": {
-    "unit": "px",
-    "size": 0,
-    "column": "0",
-    "row": "0"
-   },
-   "_title": "11-newsletter"
-  },
-  "elements": [
-   {
-    "id": "g7svclas11h",
-    "elType": "widget",
-    "widgetType": "html",
-    "elements": [],
-    "settings": {
-     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
-    }
-   }
-  ]
- },
- {
   "id": "g7svclas12c",
   "elType": "container",
   "isInner": false,
@@ -403,6 +369,40 @@
     "elements": [],
     "settings": {
      "html": "<!-- Talk to the team (canvas copy). -->\n<section class=\"gf-grid text-white\">\n  <div class=\"gf-wrap flex flex-wrap items-center justify-between gap-6 py-16 lg:py-24\">\n    <div class=\"flex flex-[1_1_520px] flex-col gap-3\"><h2 class=\"gf-h2 text-white\">Talk to the team.</h2><p class=\"gf-lede max-w-[60ch] text-white/78\">Share your drawings and feature requirements. Our engineers review every design and respond within 24 hours.</p></div>\n    <div class=\"flex flex-wrap gap-3\"><a class=\"gf-btn gf-btn--primary\" href=\"/project-quote/\">Send a Drawing</a><a class=\"gf-btn gf-btn--ghost-light\" href=\"/contact/\">Email Us</a></div>\n  </div>\n</section>\n"
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7svclas11c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "padding": {
+    "unit": "px",
+    "top": "0",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": true
+   },
+   "flex_gap": {
+    "unit": "px",
+    "size": 0,
+    "column": "0",
+    "row": "0"
+   },
+   "_title": "11-newsletter"
+  },
+  "elements": [
+   {
+    "id": "g7svclas11h",
+    "elType": "widget",
+    "widgetType": "html",
+    "elements": [],
+    "settings": {
+     "html": "<!-- Newsletter (canvas copy). Submits to HubSpot \"[Potomac] Subscribe - Newsletter\"\n     986597b1 with email only, lifecycle stage \"subscriber\" (as GF feed #20 did): forms/newsletter.js. -->\n<section class=\"bg-subtle\">\n  <div class=\"gf-wrap flex flex-wrap items-center gap-x-20 gap-y-12 py-16 lg:py-[88px]\">\n    <div class=\"flex flex-[1_1_480px] flex-col gap-3\">\n      <h2 class=\"gf-h2\">Get the latest from us</h2>\n      <p class=\"gf-lede\">New articles, material spotlights and company news, sent to your inbox.</p>\n    </div>\n    <form class=\"gf-newsletter-form flex flex-[1_1_440px] flex-col gap-3\" novalidate>\n      <div class=\"flex flex-wrap items-end gap-4\">\n        <label class=\"gf-label flex-[1_1_260px]\">Email<input class=\"gf-input\" type=\"email\" name=\"email\" required autocomplete=\"email\"></label>\n        <button class=\"gf-btn gf-btn--primary\" type=\"submit\">Subscribe</button>\n      </div>\n      <div class=\"gf-form-error hidden\" role=\"alert\"></div>\n      <p class=\"gf-newsletter-done m-0 hidden text-[15px] font-medium text-success-ink\" role=\"status\">Thanks, you are subscribed.</p>\n    </form>\n  </div>\n</section>\n<script>/* gf2027 forms/newsletter.js: framework/gf2027/pages/build_pages.py */new Function(atob('KGZ1bmN0aW9uKCl7Ci8qIGdmMjAyNyBmb3Jtczogc2hhcmVkIEh1YlNwb3QgaGVscGVyLCBwcmVwZW5kZWQgdG8gZWFjaCBmb3JtIHNjcmlwdCBieSBidWlsZF9wYWdlcy5weS4KICAgTWlycm9ycyB0aGUgbGl2ZSBDb250YWN0IHBhZ2Ugc2NyaXB0IChyZWZlcmVuY2UvSFVCU1BPVC1GT1JNUy5tZCk6IFVUTSBmaXJzdC9sYXN0IHBlcnNpc3RlZCBpbgogICBsb2NhbFN0b3JhZ2UgYW5kIG1lcmdlZCBpbnRvIGZpZWxkcywgaHVic3BvdHV0ayBhcyBodXRrLCBkYXRhTGF5ZXIvZ3RhZyBsZWFkX2Zvcm1fKiBldmVudHMKICAgKFBJSSBuZXZlciBzZW50OiBjb3VudHMgb25seSksIGVtcHR5IHZhbHVlcyBkcm9wcGVkLCBvYmplY3RUeXBlSWQgMC0xLiAqLwp2YXIgR0ZfUE9SVEFMID0gIjE0MzE4MTE1MyI7CmZ1bmN0aW9uIGdmVXRtKCkgewogIHZhciBvID0ge30sIHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCk7CiAgWyJ1dG1fc291cmNlIiwgInV0bV9tZWRpdW0iLCAidXRtX2NhbXBhaWduIiwgInV0bV90ZXJtIiwgInV0bV9jb250ZW50IiwgImdjbGlkIl0uZm9yRWFjaChmdW5jdGlvbiAoaykgewogICAgdmFyIHYgPSBxLmdldChrKTsgaWYgKHYpIHsgb1trXSA9IHY7IH0KICB9KTsKICB0cnkgewogICAgaWYgKE9iamVjdC5rZXlzKG8pLmxlbmd0aCkgewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicGxfdXRtX2xhc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7CiAgICAgIGlmICghbG9jYWxTdG9yYWdlLmdldEl0ZW0oInBsX3V0bV9maXJzdCIpKSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwbF91dG1fZmlyc3QiLCBKU09OLnN0cmluZ2lmeShvKSk7IH0KICAgIH0gZWxzZSB7CiAgICAgIG8gPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwbF91dG1fbGFzdCIpIHx8ICJudWxsIikgfHwgSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgicGxfdXRtX2ZpcnN0IikgfHwgIm51bGwiKSB8fCB7fTsKICAgIH0KICB9IGNhdGNoIChlKSB7fQogIHJldHVybiBvOwp9CmZ1bmN0aW9uIGdmSHV0aygpIHsgdmFyIG0gPSBkb2N1bWVudC5jb29raWUubWF0Y2goL2h1YnNwb3R1dGs9KFteO10rKS8pOyByZXR1cm4gbSA/IG1bMV0gOiAiIjsgfQpmdW5jdGlvbiBnZlRyYWNrKGZvcm1JZCwgZXYsIGV4dHJhKSB7CiAgdmFyIHAgPSB7IGV2ZW50OiBldiwgZm9ybV9pZDogZm9ybUlkLCBwYWdlX3BhdGg6IGxvY2F0aW9uLnBhdGhuYW1lIH0sIHUgPSBnZlV0bSgpLCBrOwogIGZvciAoayBpbiB1KSB7IHBba10gPSB1W2tdOyB9CiAgaWYgKGV4dHJhKSB7IGZvciAoayBpbiBleHRyYSkgeyBwW2tdID0gZXh0cmFba107IH0gfQogIHRyeSB7ICh3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXSkucHVzaChwKTsgfSBjYXRjaCAoZSkge30KICB0cnkgeyBpZiAod2luZG93Lmd0YWcpIHsgd2luZG93Lmd0YWcoImV2ZW50IiwgZXYsIHApOyB9IH0gY2F0Y2ggKGUpIHt9Cn0KZnVuY3Rpb24gZ2ZFbWFpbE9rKHYpIHsgcmV0dXJuIC9eW15cc0BdK0BbXlxzQF0rXC5bXlxzQF17Mix9JC8udGVzdCh2KTsgfQovKiBSZXR1cm5zIHtvaywgc3RhdHVzLCBib2R5fS4gYGRhdGFgIG1hcHMgSHViU3BvdCBwcm9wZXJ0eSAtPiB2YWx1ZS4gKi8KYXN5bmMgZnVuY3Rpb24gZ2ZTdWJtaXQoZm9ybUd1aWQsIGZvcm1JZCwgZGF0YSwgd2l0aFV0bSkgewogIHZhciBkID0ge30sIGs7CiAgZm9yIChrIGluIGRhdGEpIHsgZFtrXSA9IGRhdGFba107IH0KICBpZiAod2l0aFV0bSkgeyB2YXIgdSA9IGdmVXRtKCk7IGZvciAoayBpbiB1KSB7IGRba10gPSB1W2tdOyB9IH0KICB2YXIgZmllbGRzID0gT2JqZWN0LmtleXMoZCkuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBkW2tdICE9IG51bGw7IH0pLmZpbHRlcihmdW5jdGlvbiAoaykgeyByZXR1cm4gU3RyaW5nKGRba10pICE9PSAiIjsgfSkKICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIHsgb2JqZWN0VHlwZUlkOiAiMC0xIiwgbmFtZTogaywgdmFsdWU6IFN0cmluZyhkW2tdKSB9OyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgImxlYWRfZm9ybV9zdWJtaXQiLCB7IGZpZWxkc19jb21wbGV0ZWQ6IGZpZWxkcy5sZW5ndGggfSk7CiAgdmFyIHIgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuaHNmb3Jtcy5jb20vc3VibWlzc2lvbnMvdjMvaW50ZWdyYXRpb24vc3VibWl0LyIgKyBHRl9QT1JUQUwgKyAiLyIgKyBmb3JtR3VpZCwgewogICAgbWV0aG9kOiAiUE9TVCIsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBmaWVsZHM6IGZpZWxkcywgY29udGV4dDogeyBwYWdlTmFtZTogZG9jdW1lbnQudGl0bGUsIHBhZ2VVcmk6IGxvY2F0aW9uLmhyZWYsIGh1dGs6IGdmSHV0aygpIHx8IHVuZGVmaW5lZCB9IH0pCiAgfSk7CiAgdmFyIGJvZHkgPSBhd2FpdCByLmpzb24oKS5jYXRjaChmdW5jdGlvbiAoKSB7IHJldHVybiBudWxsOyB9KTsKICBnZlRyYWNrKGZvcm1JZCwgci5vayA/ICJsZWFkX2Zvcm1fc3VibWl0X3N1Y2Nlc3MiIDogImxlYWRfZm9ybV9zdWJtaXRfZXJyb3IiLCByLm9rID8gbnVsbCA6IHsgZXJyb3I6ICJodHRwXyIgKyByLnN0YXR1cyB9KTsKICBpZiAoIXIub2spIHsgY29uc29sZS5lcnJvcigiSHViU3BvdCBzdWJtaXQgZmFpbGVkIiwgci5zdGF0dXMsIGJvZHkpOyB9CiAgcmV0dXJuIHsgb2s6IHIub2ssIHN0YXR1czogci5zdGF0dXMsIGJvZHk6IGJvZHkgfTsKfQpmdW5jdGlvbiBnZlNob3dFcnJvcihib3gsIG1zZykgeyBpZiAoIWJveCkgeyByZXR1cm47IH0gYm94LnRleHRDb250ZW50ID0gbXNnOyBib3guY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KZnVuY3Rpb24gZ2ZIaWRlRXJyb3IoYm94KSB7IGlmIChib3gpIHsgYm94LmNsYXNzTGlzdC5hZGQoImhpZGRlbiIpOyBib3gudGV4dENvbnRlbnQgPSAiIjsgfSB9CmZ1bmN0aW9uIGdmRmluZEZvcm0oY2xzKSB7CiAgdmFyIHMgPSBkb2N1bWVudC5jdXJyZW50U2NyaXB0LCBzY29wZSA9IHMgPyBzLnBhcmVudEVsZW1lbnQgOiBudWxsOwogIHZhciBmID0gc2NvcGUgPyBzY29wZS5xdWVyeVNlbGVjdG9yKGNscykgOiBudWxsOwogIHJldHVybiBmIHx8IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoY2xzICsgIjpub3QoW2RhdGEtZ2Ytd2lyZWRdKSIpOwp9CgovKiBnZjIwMjcgbmV3c2xldHRlciAtPiBIdWJTcG90ICJbUG90b21hY10gU3Vic2NyaWJlIC0gTmV3c2xldHRlciIgOTg2NTk3YjE6IGVtYWlsIG9ubHksIGxpZmVjeWNsZQogICBzdGFnZSAic3Vic2NyaWJlciIgKGFzIEdyYXZpdHkgRm9ybXMgZmVlZCAjMjAgc2VudCBpdCkuICovCnZhciBGT1JNID0gIjk4NjU5N2IxLWViY2UtNGMzOS05OGFjLWNjZmUxYTIxMzk4ZCIsIEZPUk1fSUQgPSAibmV3c2xldHRlcl9mb3JtIjsKdmFyIGYgPSBnZkZpbmRGb3JtKCIuZ2YtbmV3c2xldHRlci1mb3JtIik7CmlmIChmKSB7IGlmIChmLmRhdGFzZXQuZ2ZXaXJlZCkgeyBmID0gbnVsbDsgfSBlbHNlIHsgZi5kYXRhc2V0LmdmV2lyZWQgPSAiMSI7IH0gfQppZiAoZikgewogIHZhciBlcnJCb3ggPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1mb3JtLWVycm9yIiksIGRvbmUgPSBmLnF1ZXJ5U2VsZWN0b3IoIi5nZi1uZXdzbGV0dGVyLWRvbmUiKSwgYnRuID0gZi5xdWVyeVNlbGVjdG9yKCdidXR0b25bdHlwZT0ic3VibWl0Il0nKTsKICBmLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIGZ1bmN0aW9uIChldikgewogICAgZXYucHJldmVudERlZmF1bHQoKTsgZ2ZIaWRlRXJyb3IoZXJyQm94KTsKICAgIHZhciBlbWFpbCA9IChmLmVsZW1lbnRzLmVtYWlsLnZhbHVlIHx8ICIiKS50cmltKCk7CiAgICBpZiAoIWdmRW1haWxPayhlbWFpbCkpIHsgZ2ZTaG93RXJyb3IoZXJyQm94LCAiRW50ZXIgYSB2YWxpZCBlbWFpbCBhZGRyZXNzLiIpOyByZXR1cm47IH0KICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICB2YXIgciA9IGF3YWl0IGdmU3VibWl0KEZPUk0sIEZPUk1fSUQsIHsgZW1haWw6IGVtYWlsLCBsaWZlY3ljbGVzdGFnZTogInN1YnNjcmliZXIiIH0sIHRydWUpOwogICAgICBpZiAoci5vaykgeyBmLnJlc2V0KCk7IGRvbmUuY2xhc3NMaXN0LnJlbW92ZSgiaGlkZGVuIik7IH0KICAgICAgZWxzZSB7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgdHJ5IGFnYWluLiIpOyB9CiAgICB9IGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoZSk7IGdmU2hvd0Vycm9yKGVyckJveCwgIldlIGNvdWxkIG5vdCBzdWJzY3JpYmUgeW91IGp1c3Qgbm93LiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uLiIpOyB9CiAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9KTsKfQoKfSkoKTs='))();</script>\n"
     }
    }
   ]

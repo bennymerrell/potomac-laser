@@ -54,7 +54,7 @@ add_action('template_redirect', function () {
 
 add_action('wp_enqueue_scripts', function () {
     wp_dequeue_style('pl-blog'); // the earlier design's blog.css
-    if (is_page('blog')) {
+    if (is_page('blog') || is_singular('blog')) {
         $f = WP_CONTENT_DIR . '/uploads/gf2027/blog/gf-newsletter.js';
         wp_enqueue_script('gf-blog-newsletter', content_url('uploads/gf2027/blog/gf-newsletter.js'), array(), file_exists($f) ? filemtime($f) : '1', true);
     }
@@ -131,7 +131,7 @@ function gf_blog_cta() {
 <?php return ob_get_clean();
 }
 
-/* Newsletter (index). Email only to HubSpot "[Potomac] Subscribe - Newsletter" 986597b1: the
+/* Newsletter (index and articles, always the last block). Email only to HubSpot "[Potomac] Subscribe - Newsletter" 986597b1: the
    canvas also shows "Company (optional)" and a [CAPTCHA] placeholder; that form has no company
    property (sending one rejects the submission), so both are left out (decided 2026-12-06). */
 function gf_blog_newsletter() {
@@ -222,7 +222,7 @@ function gf_blog_index($atts = array()) {
     <?php endif; ?>
   </div>
 </section>
-<?php echo gf_blog_newsletter(); echo gf_blog_cta(); ?>
+<?php echo gf_blog_cta(); echo gf_blog_newsletter(); /* newsletter last on every page (user, 2026-12-07) */ ?>
 </div>
 <?php return ob_get_clean();
 }
@@ -280,6 +280,7 @@ function gf_blog_article($id) {
   </div>
 </section>
 <?php endif; ?>
+<?php echo gf_blog_newsletter(); /* newsletter last on every page (user, 2026-12-07) */ ?>
 </div>
 <?php return ob_get_clean();
 }

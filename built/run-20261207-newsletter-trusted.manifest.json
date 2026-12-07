@@ -1,0 +1,105 @@
+{
+ "run": "run-20261207-newsletter-trusted",
+ "what": "Newsletter (with form) last on every page; footer's Gravity Forms band replaced by the HubSpot newsletter shown only where a page has none; Trusted-by moved from home to the footer under the copyright row; footer reveal now pins only .gff-body (main footer + Trusted-by). User request 2026-12-07.",
+ "approval": "STAGING MODE entry 'DS 2027 newsletter last + Trusted-by in the footer, on wptest', approved by the user 2026-12-07",
+ "line": "staging",
+ "route": "novamira CLI --site wptest.potomac-laser.com",
+ "home_url": "https://wptest.potomac-laser.com",
+ "site_target_home_check": "exit 0",
+ "backup": {
+  "timestamp": 1796631119,
+  "nonce": "6bee76cb2214",
+  "note": "taken earlier the same day by run-20261207-footer-reveal (<24h)"
+ },
+ "rollback_files": [
+  "built/run-20261207-newsletter-trusted.rollback.json (each post's _elementor_data, footer 12550, snippet 20 code, before the write)",
+  "built/run-20261207-newsletter-trusted.rollback-windpress.json (all WindPress entries before the write)"
+ ],
+ "pre_write_check": "live _elementor_data of all 31 pages and footer 12550, and snippet 20 code, equalled git HEAD",
+ "writes": [
+  {
+   "type": "_elementor_data + Elementor CSS regenerated",
+   "posts": {
+    "12555": "home",
+    "12556": "contact",
+    "12557": "quote",
+    "12558": "thanks",
+    "12563": "services",
+    "12564": "svc-laser",
+    "12565": "svc-cnc",
+    "12566": "svc-mhd",
+    "12567": "svc-rp",
+    "12568": "svc-3dp",
+    "12569": "materials",
+    "12570": "mat-metal",
+    "12571": "mat-adhesives",
+    "12572": "mat-glass",
+    "12573": "mat-kapton",
+    "12574": "mat-plastics",
+    "12575": "mat-polymers",
+    "12576": "mat-stainless",
+    "12577": "mat-foils",
+    "12593": "about",
+    "12594": "ab-group",
+    "12595": "ab-employment",
+    "12596": "ab-quality",
+    "12597": "ab-faqs",
+    "12598": "ab-cases",
+    "12599": "ab-news",
+    "12600": "cs-wisp",
+    "12601": "cs-semi",
+    "12602": "cs-strain",
+    "12603": "cs-proto",
+    "12604": "cs-micro",
+    "12627": "gallery"
+   },
+   "source": "framework/gf2027/pages/build_pages.py",
+   "read_back": "all ok"
+  },
+  {
+   "type": "_elementor_data + Elementor CSS regenerated",
+   "post": 12550,
+   "source": "framework/gf2027/header-footer/build_hf.py",
+   "read_back": "ok"
+  },
+  {
+   "type": "code snippet",
+   "id": 20,
+   "source": "framework/gf2027/blog/gf-blog.php",
+   "read_back": "code matches",
+   "note": "save_snippet left it inactive; re-activated with activate_snippet(20) (it was active before)"
+  },
+  {
+   "type": "windpress_volume_entries",
+   "entries": [
+    "gf2027-components.css (reveal block removed; back to git HEAD)",
+    "gf2027-vendor.css (footer reveal + newsletter rules, unlayered)"
+   ],
+   "read_back": "server == local",
+   "note": "vendor.css saved twice: the first version's .elementor-location-footer selectors missed block-theme pages, where the footer is rendered by shortcode without that class"
+  },
+  {
+   "type": "file",
+   "path": "wp-content/uploads/windpress/cache/tailwind.css",
+   "after": {
+    "size": 54385,
+    "md5": "2fdd3b305938e271c9a42163287c78a2"
+   },
+   "built_with": "build_cache.py over content-gallery.txt + a fresh scan of published content + gf-blog.php/gf-newsletter.js (no utility class lost); scan file deleted from wptest after download"
+  },
+  {
+   "type": "cache_clear",
+   "calls": [
+    "Elementor files_manager->clear_cache()",
+    "rocket_clean_minify('css')",
+    "rocket_clean_domain()",
+    "rm -r wp-content/cache/min/1/wp-content/uploads/windpress"
+   ]
+  }
+ ],
+ "verified": {
+  "anonymous_curl": "31 DS pages + /blog/ + a blog article: 200, one h1, page newsletter is the last page section, footer order gff-news < gff-body < copyright < Trusted by, no Trusted by in page bodies. Old-theme pages (project thin-metal-foils, /about/leadership/): 200, footer newsletter shown.",
+  "chrome_1792x968": "home: footer news hidden, .gff-body sticky, page newsletter under the header at full reveal, Trusted by last; project page: footer newsletter shown + form wired, .gff-body sticky",
+  "chrome_frames_1440x900": "project, blog article, leadership: .gff-body sticky; every newsletter form wired"
+ }
+}

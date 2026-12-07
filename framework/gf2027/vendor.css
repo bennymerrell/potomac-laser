@@ -38,3 +38,38 @@
 
 /* The header switcher replaces Weglot's floating one wherever the header is on the page. */
 body:has(.gfh-lang .country-selector) .weglot-container.wg-default { display: none !important; }
+
+/* Footer reveal + newsletter placement (user, 2026-12-07; reveal pattern from galeguesthouses.com).
+   Unlayered because the footer's parts are Elementor containers, and Elementor's own unlayered
+   `.e-con { position: var(--position); z-index: var(--z-index); display: var(--display) }` would
+   beat any layered rule.
+   Footer template 12550 (header-footer/build_hf.py) = .gff-news (HubSpot newsletter) + .gff-body
+   (main footer, then Trusted by). Every DS 2027 page ends with its own newsletter section
+   (pages/build_pages.py), so the footer's copy shows only on pages without one (old theme pages,
+   project pages). */
+body:has(.gf-newsletter-form:not(.gff-news .gf-newsletter-form)) .elementor > .gff-news.e-con { display: none; }
+
+/* Reveal: .gff-body is stuck to the viewport bottom behind the page (z 0); everything above it
+   (page sections, and .gff-news where shown) has z 1 and a solid background, so the page slides up
+   off it at the end. The footer's wrappers become display: contents, so .gff-body sticks against
+   <body> / .wp-site-blocks rather than its own wrapper: on Elementor pages <footer
+   class="elementor elementor-location-footer">; on block-theme pages <footer
+   class="wp-block-template-part"> and the Elementor footer inside it, which the template part
+   renders by shortcode, so it lacks .elementor-location-footer (hence `.elementor > .gff-*`). Only on windows that fit the
+   whole of .gff-body under the 166px sticky header -- .gff-body is 603px at 1366+, 624px at 1280,
+   687px at 1200, 835px at 1024 (measured 2026-12-07); smaller windows keep a normal footer. */
+@media (prefers-reduced-motion: no-preference) and (min-width: 1366px) and (min-height: 780px),
+       (prefers-reduced-motion: no-preference) and (min-width: 1280px) and (min-height: 800px),
+       (prefers-reduced-motion: no-preference) and (min-width: 1200px) and (min-height: 870px),
+       (prefers-reduced-motion: no-preference) and (min-width: 1024px) and (min-height: 1020px) {
+  body > .elementor-location-footer,
+  .wp-site-blocks > footer.wp-block-template-part,
+  .wp-site-blocks > footer.wp-block-template-part > .elementor { display: contents; }
+  .elementor > .gff-body.e-con { position: sticky; bottom: 0; z-index: 0; }
+  .elementor > .gff-news.e-con { z-index: 1; box-shadow: 0 22px 48px -14px rgb(0 0 0 / .45); }
+  body > .elementor:not(.elementor-location-header):not(.elementor-location-footer),
+  .wp-site-blocks > :not(header):not(footer) {
+    position: relative; z-index: 1; background-color: var(--color-page);
+    box-shadow: 0 22px 48px -14px rgb(0 0 0 / .45);
+  }
+}

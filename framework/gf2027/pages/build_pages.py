@@ -11,6 +11,11 @@ A section may end with <script data-gf-src="forms/x.js"></script>: it is replace
 forms/_hubspot.js + forms/x.js, ASCII-escaped, base64-encoded and run as
 new Function(atob('...'))() -- the pattern the live quote page uses, because WordPress mangles
 `&&` and similar in widget scripts (memory: html-widget-script-mangling).
+
+The newsletter section (`NN-newsletter.html`) always renders LAST, after the closing CTA, so it is
+the block left showing under the header while the footer is revealed; pages without one get the
+shared copy (contact/05-newsletter.html). Decided by the user 2026-12-07. Element ids come from
+each file's number, so reordering does not rename them.
 """
 from __future__ import annotations
 
@@ -73,10 +78,25 @@ def bundle(rel: str) -> str:
     return f"<script>/* gf2027 {rel}: framework/gf2027/pages/build_pages.py */new Function(atob('{b64}'))();</script>"
 
 
+NEWSLETTER = HERE / "contact/05-newsletter.html"
+
+
+def sections(name: str) -> list[tuple[int, str, str]]:
+    """(number, title, html) per section, newsletter last; the shared one added if missing."""
+    files = sorted((HERE / name).glob("[0-9][0-9]-*.html"))
+    rest = [f for f in files if not f.stem.endswith("-newsletter")]
+    news = [f for f in files if f.stem.endswith("-newsletter")]
+    out = [(int(f.name[:2]), f.stem, f.read_text()) for f in rest + news]
+    if not news:
+        html = NEWSLETTER.read_text().replace("Contact 5/6 · Newsletter (canvas copy).", "Newsletter (canvas copy).")
+        out.append((99, "99-newsletter", html))
+    return out
+
+
 def page_data(name: str) -> list:
     out = []
-    for i, f in enumerate(sorted((HERE / name).glob("[0-9][0-9]-*.html")), start=1):
-        html = SCRIPT.sub(lambda m: bundle(m.group(1)), f.read_text())
+    for i, stem, src in sections(name):
+        html = SCRIPT.sub(lambda m: bundle(m.group(1)), src)
         # The first four pages keep their original ids (already live); later ones need more than 4
         # characters to stay distinct (svc-laser vs svc-cnc).
         base = name[:4] if name in ("home", "contact", "quote", "thanks") else re.sub(r"[^a-z0-9]", "", name)[:6]
@@ -84,7 +104,7 @@ def page_data(name: str) -> list:
         out.append({
             "id": f"g7{key}c", "elType": "container", "isInner": False,
             "settings": {"content_width": "full", "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": True},
-                         "flex_gap": {"unit": "px", "size": 0, "column": "0", "row": "0"}, "_title": f.stem},
+                         "flex_gap": {"unit": "px", "size": 0, "column": "0", "row": "0"}, "_title": stem},
             "elements": [{"id": f"g7{key}h", "elType": "widget", "widgetType": "html", "elements": [], "settings": {"html": html}}],
         })
     return out

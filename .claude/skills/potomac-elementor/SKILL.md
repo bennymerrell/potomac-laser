@@ -130,6 +130,15 @@ framework (`framework/gf2027/README.md`) and nothing else:
   image and SEO meta; move 12357 to draft with a `-pre-ds2027` slug, kept for rollback. The
   `work` post type keeps its own `project-gallery` rewrite; nothing on it changes. Snapshot every
   value first; repoint a menu item only if it targets 12357 by ID.
+- **DS 2027 newsletter last + Trusted-by in the footer, on wptest** (approved by the user
+  2026-12-07): rewrite the `_elementor_data` of the published DS 2027 pages (12555-12558 and every
+  published post carrying `_gf2027_replaces`) from `framework/gf2027/pages/build_pages.py`, which
+  renders the newsletter section last on every page (home, quote and thank-you gain one) and drops
+  the Trusted-by section from home; rewrite footer template 12550 from `header-footer/build_hf.py`:
+  its Gravity Forms newsletter band becomes the HubSpot newsletter (shown only on pages without
+  their own), and the Trusted-by band goes under the copyright row; update snippet 20 from
+  `blog/gf-blog.php` (newsletter last on the blog index and articles). Save every post's current
+  `_elementor_data` and snippet 20's code to `built/` first; regenerate Elementor CSS for each.
 
 Still forbidden on staging: theme and plugin files, plugin activation, users, roles, menus,
 widgets, Kit 11259, any `wp_options` row other than WindPress's, the caches', `siteurl` and

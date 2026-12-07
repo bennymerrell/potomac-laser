@@ -5,16 +5,24 @@
 
 Static markup lives in the sibling .html files (reviewable, classes from the Design canvas and
 the framework). Dynamic parts are real Elementor widgets: the header nav is a Nav Menu widget
-bound to "Main Menu New", the newsletter form a Shortcode widget for Gravity Form 5. Styling that
+bound to "Main Menu New". Styling that
 Elementor itself emits for its widgets (unlayered CSS) is set through widget settings, because a
 layered framework rule could not override it.
+
+Footer (decided by the user 2026-12-07): [gff-news] the HubSpot newsletter, the same block every
+DS 2027 page ends with, shown only on pages that have none of their own (vendor.css hides it
+otherwise; it replaced the Gravity Form 5 band); [gff-body] the part revealed behind the page:
+main footer, then the Trusted-by band as the last thing on the page.
 """
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "pages"))
+from build_pages import NEWSLETTER, SCRIPT, bundle  # noqa: E402
 NAVY, INK, SUBTLE, LINE1, LINE2, DARK, SOFT, ACCENT = (
     "#1D4159", "#0F1620", "#F6F8FB", "#DCE1EA", "#ECEFF4", "#0B1A2C", "#F0F4F8", "#F5821F")
 
@@ -80,17 +88,17 @@ def header() -> list:
 
 
 def footer() -> list:
-    form = {"id": "gfffrm1", "elType": "widget", "widgetType": "shortcode", "elements": [],
-            "settings": {"shortcode": '[gravityform id="5" title="false" description="false" ajax="true" tabindex="49"]'}}
-    newsletter = container("gffnews", [html("gffnewh", "footer-newsletter.html"), form],
-                           content_width="boxed", boxed_width=px(1376), flex_direction="row", flex_align_items="center",
-                           flex_justify_content="space-between", flex_wrap="wrap", padding=box(48, 32, 48, 32),
-                           flex_gap={"unit": "px", "size": 32, "column": "32", "row": "32"},
-                           background_background="classic", background_color=SOFT)
+    news_html = SCRIPT.sub(lambda m: bundle(m.group(1)), NEWSLETTER.read_text().replace(
+        "Contact 5/6 · Newsletter (canvas copy).", "Footer newsletter, shown only where the page has none (canvas copy)."))
+    news = container("gffnews", [{"id": "gffnewh", "elType": "widget", "widgetType": "html", "elements": [],
+                                  "settings": {"html": news_html}}], css_classes="gff-news")
     main = container("gffmain", [html("gffmanh", "footer-main.html")],
                      background_background="classic", background_color=DARK,
                      border_border="solid", border_width=box(3, 0, 0, 0), border_color=ACCENT)
-    return [newsletter, main]
+    trust = container("gfftrst", [html("gfftrsh", "footer-trusted.html")])
+    main["isInner"] = trust["isInner"] = True
+    body = container("gffbody", [main, trust], flex_direction="column", css_classes="gff-body")
+    return [news, body]
 
 
 def main() -> None:

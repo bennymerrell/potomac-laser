@@ -1,0 +1,25 @@
+{
+  "run": "run-20261207-footer-reveal",
+  "what": "Footer reveal effect (footer fixed behind the page, uncovered as the page scrolls off it), sitewide on wptest. User request 2026-12-07, approved ('yes go ahead and make it live on wptest'). Pattern taken from galeguesthouses.com.",
+  "line": "staging",
+  "route": "novamira CLI --site wptest.potomac-laser.com",
+  "home_url": "https://wptest.potomac-laser.com",
+  "site_target_home_check": "exit 0",
+  "backup": {"taken_by_run": true, "timestamp": 1796631119, "nonce": "6bee76cb2214", "db": "backup_2026-12-07-0311_Potomac_Laser_6bee76cb2214-db.gz", "success": 1, "errors": []},
+  "staging_mode_basis": "Existing STAGING MODE items: 'Sitewide styling changes made through those WindPress entries', WindPress compiled cache file, global cache clears. No new entry needed.",
+  "writes": [
+    {"type": "windpress_volume_entry", "entry": "gf2027-components.css", "change": "added the 'Footer reveal' block at the end of @layer components (source: framework/gf2027/components.css)", "rollback": "built/run-20261207-footer-reveal.rollback-windpress.json (full entry set before the write; server copy matched git HEAD)", "read_back": "server == local file"},
+    {"type": "file", "path": "wp-content/uploads/windpress/cache/tailwind.css", "before": {"size": 53418, "md5": "0a731bb6fac0a807f1aa8080005e0c77"}, "after": {"size": 53943, "md5": "e304e56918515bacaef88997e817b90a"}, "built_with": "framework/gf2027/build_cache.py <entries after save> twtest/scan/content-gallery.txt (old inputs reproduce the previous file byte for byte)"},
+    {"type": "cache_clear", "calls": ["rocket_clean_minify('css')", "rocket_clean_domain()", "rm -r wp-content/cache/min/1/wp-content/uploads/windpress"]}
+  ],
+  "verified": {
+    "anonymous_curl": "200 and served CSS contains the rule on /, /services/laser-micromachining/, /blog/laser-micromachining-prototype-iteration/, /project-gallery/, /about/",
+    "chrome_1792x968": "footer sticky at the viewport bottom while the page slides off it on home, laser micromachining service page, blog post, project page thin-metal-foils",
+    "chrome_frames": "normal (static) footer at 390x844, 820x1180, 1024x1366, 1280x800; sticky at 1440x900",
+    "notes": [
+      "Returning browsers keep the old stylesheet until their cache expires: WP Rocket's link keeps ?ver=1796549358 (not bumped by this run).",
+      "Pre-existing overflow on old theme-template pages now shows over the footer as it is uncovered: Leadership captions hang 39px below their block; the project page's Rapid Response image overlaps the footer."
+    ]
+  },
+  "rollback": "Restore gf2027-components.css from the rollback file (windpress/save-volume-entries), rebuild and upload the cache file, clear caches as above."
+}

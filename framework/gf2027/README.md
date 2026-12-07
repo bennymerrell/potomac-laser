@@ -11,9 +11,9 @@ Design canvas, and compiled on the site by WindPress (Tailwind v4, CSS-first).
 | `theme.css` | `@theme`: DS colours, fonts, type styles, radii, shadows → Tailwind utilities | **Generated**: `tools/build_framework.py` |
 | `base.css` | Self-hosted Poppins, element defaults, prose links, focus ring | Hand |
 | `components.css` | The canvas's shared layer (`gf-btn`, `gf-card`, `gf-grid`, `gfh-*` header, `ab-sub`, `faq-q`, `chip`, `foot-link`) on DS tokens | Hand |
-| `vendor.css` | Plugin overrides (Weglot language switcher). **Unlayered on purpose**: plugin CSS is unlayered and beats any layer. Imported last in `main.css` | Hand |
-| `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON | Hand + generated |
-| `pages/` | Home, Contact, Project Quote, Thank You sections + form scripts; `build_pages.py` assembles Elementor JSON | Hand + generated |
+| `vendor.css` | Plugin overrides (Weglot language switcher; Elementor containers for the footer reveal). **Unlayered on purpose**: plugin CSS is unlayered and beats any layer. Imported last in `main.css` | Hand |
+| `header-footer/` | Theme Builder header/footer sources: markup, `build_hf.py`, generated Elementor JSON. Footer = `.gff-news` (newsletter, only where a page has none) + `.gff-body` (main footer, then Trusted by); the reveal and newsletter rules are in `vendor.css` | Hand + generated |
+| `pages/` | Home, Contact, Project Quote, Thank You sections + form scripts; `build_pages.py` assembles Elementor JSON (newsletter section always last; added where a page has none) | Hand + generated |
 | `pages/gen_services.py`, `pages/gen_svcmat.py` | Generate the services index, 5 service pages, materials hub and 8 material pages (`pages/services/`, `svc-*/`, `materials/`, `mat-*/`) from the Design canvas plus `specs/pl-auto-*/spec.yaml`; run them, then `build_pages.py` | Generated |
 | `pages/gen_gallery.py`, `pages/forms/gallery.js` | Generate the project gallery (`pages/gallery/`) from the Design canvas and the gallery spec; category filter + Load More | Generated / Hand |
 | `pages/gen_about.py`, `pages/_data/about.json` | Generate the About section (`pages/about/`, `ab-*/`, `cs-*/`) from the Design canvas; the JSON is the live news list, job openings and case study text read 2026-12-06 | Generated |
